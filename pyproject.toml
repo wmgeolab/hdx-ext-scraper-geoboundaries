@@ -16,6 +16,7 @@ dependencies = [
   "hdx-python-api",
   "hdx-python-country",
   "hdx-python-utilities",
+  "python-slugify",
 ]
 readme = "README.md"
 

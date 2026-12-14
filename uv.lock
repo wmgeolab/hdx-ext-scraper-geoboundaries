@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.13"
 
 [[package]]
@@ -434,6 +434,7 @@ dependencies = [
     { name = "hdx-python-api" },
     { name = "hdx-python-country" },
     { name = "hdx-python-utilities" },
+    { name = "python-slugify" },
 ]
 
 [package.dev-dependencies]
@@ -449,6 +450,7 @@ requires-dist = [
     { name = "hdx-python-api" },
     { name = "hdx-python-country" },
     { name = "hdx-python-utilities" },
+    { name = "python-slugify" },
 ]
 
 [package.metadata.requires-dev]

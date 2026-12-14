@@ -18,24 +18,17 @@ This creates a .venv folder with the versions specified in the project's uv.lock
 
 ### Installing and running
 
-For the script to run, you will need to have a file called
-.hdx_configuration.yaml in your home directory containing your HDX key, e.g.:
+The connector is read-only by default and targets the HDX demo site. Use
+`HDX_SITE=stage` or `HDX_SITE=prod` to check another site. To plan against one
+country, use `--only` with its ISO3 code.
 
-    hdx_key: "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX"
-    hdx_read_only: false
-    hdx_site: prod
-
-Alternatively, you can set up environment variables: `USER_AGENT`, `HDX_KEY`,
-`HDX_SITE`, `EXTRA_PARAMS`, `TEMP_DIR`, and `LOG_FILE_ONLY`.
-
-To run, execute:
-
-```shell
-    uv run python -m hdx.scraper.geoboundaries
+```sh
+uv run --frozen python -m hdx.scraper.geoboundaries
+HDX_SITE=prod uv run --frozen python -m hdx.scraper.geoboundaries --only PER
 ```
 
-Use `--hdx-key`, `--hdx-site` (prod, stage) and `--start` (ISO3 to start from) to
-override defaults, e.g. `--start AFG`. See `--help` for all options.
+See the [HDX cutover runbook](docs/hdx-cutover.md) for the pre-rename inventory,
+the required package-ID verification, and the approved pilot and production workflow.
 
 ### Pre-commit
 

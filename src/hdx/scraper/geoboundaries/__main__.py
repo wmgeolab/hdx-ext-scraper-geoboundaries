@@ -1,101 +1,249 @@
-"""
-Top level script. Calls other functions that generate datasets that this script then creates in HDX.
+"""Check the current numbered gbOpen release and optionally publish the HDX plan."""
 
-"""
-
+import argparse
 import logging
+import re
+from collections import Counter
 from os import environ
-from os.path import join
+from pathlib import Path
 
 from hdx.api.configuration import Configuration
 from hdx.data.dataset import Dataset
-from hdx.facades.infer_arguments import facade
 from hdx.utilities.downloader import Download
-from hdx.utilities.path import progress_storing_tempdir, script_dir_plus_file
+from slugify import slugify
 
 from hdx.scraper.geoboundaries._version import __version__
 from hdx.scraper.geoboundaries.pipeline import (
+    ISO3_PATTERN,
+    Blocked,
     generate_dataset,
-    get_data,
-    get_release,
-    unchanged,
+    group_layers,
+    read_release_layers,
+    require_same_release,
+)
+from hdx.scraper.geoboundaries.publishing import (
+    LEGACY_PREFIX,
+    SCRIPT,
+    Plan,
+    apply_plan,
+    index_packages,
+    load_inventory,
+    plan_dataset,
+    save_inventory,
+    show_new,
+    verify_migration,
 )
 
 logger = logging.getLogger(__name__)
+CONFIG = Path(__file__).parent / "config"
+ACTIONS = ("create", "update", "skip", "failure")
 
-_LOOKUP = "hdx-ext-scraper-geoboundaries"
 
-
-def main(start: str = "RESET", only: str = "") -> None:
-    """Generate datasets and create them in HDX
-
-    Args:
-        start: ISO3 to start from. Defaults to starting from the beginning.
-        only: Only process this ISO3. Defaults to all countries.
-
-    Returns:
-        None
-    """
-    logger.info(f"##### {_LOOKUP} version {__version__} ####")
-    environ["WHERETOSTART"] = start if start == "RESET" else f"iso3={start}"
-    configuration = Configuration.read()
-    with Download() as downloader:
-        release, snapshot_id = get_release(
-            downloader, configuration["availability_url"]
+def build_plan(layers, release, indexed, verified, only="", start="RESET"):
+    grouped = group_layers(layers)
+    all_iso3 = sorted({layer["boundaryISO"] for layer in layers})
+    if only and only not in all_iso3:
+        raise Blocked(f"{only}: not found in the current numbered release")
+    if verified is not None and set(verified) - set(all_iso3):
+        raise Blocked(
+            "A migrated package's country is missing from the current release"
         )
-        logger.info(f"Release: {release}, snapshot: {snapshot_id}")
-        admin_boundaries = get_data(downloader, configuration["url"])
-        if any(
-            snapshot_id not in boundaryinfo["gjDownloadURL"]
-            for boundaries in admin_boundaries.values()
-            for boundaryinfo in boundaries
+    for iso3 in all_iso3:
+        if (only and iso3 != only) or (start != "RESET" and iso3 < start):
+            continue
+        if iso3 not in grouped:
+            yield Plan(iso3, "skip", "outside the connector's income-group scope")
+            continue
+        _, desired, _, provenance = generate_dataset(iso3, grouped[iso3], release.label)
+        if desired is None:
+            yield Plan(
+                iso3,
+                "skip",
+                "unsupported HDX country lookup"
+                if iso3 == "XKX"
+                else "all levels sourced from HDX",
+            )
+            continue
+        desired.update_from_yaml(CONFIG / "hdx_dataset_static.yaml")
+        desired["notes"] = f"{provenance}  \n  \n{desired['notes'].strip()}"
+        candidate = indexed.get(iso3)
+        if (
+            verified is None
+            and candidate
+            and candidate["name"].startswith(LEGACY_PREFIX)
         ):
-            raise ValueError(
-                f"Layer metadata does not match snapshot {snapshot_id}: "
-                "a new release was probably published mid-run, rerun"
-            )
-        countries = [
-            {"iso3": x}
-            for x in sorted(admin_boundaries)
-            if not only or x == only.upper()
-        ]
-        logger.info(f"Number of countries to upload: {len(countries)}")
-        for info, country in progress_storing_tempdir(_LOOKUP, countries, "iso3"):
-            countryiso3 = country["iso3"]
-            country_admin_boundaries = admin_boundaries[countryiso3]
-            _, dataset, resource_names, provenance = generate_dataset(
-                countryiso3, country_admin_boundaries, release
-            )
-            if dataset:
-                dataset.update_from_yaml(
-                    script_dir_plus_file(
-                        join("config", "hdx_dataset_static.yaml"), main
-                    )
+            # Preview the update against the old package while HDX is preparing the rename.
+            existing = Dataset(candidate)
+        elif verified is not None and iso3 in verified:
+            existing = verified[iso3]
+        else:
+            existing = show_new(iso3)
+            if candidate and (existing is None or existing["id"] != candidate["id"]):
+                raise Blocked(f"{iso3}: the new slug lookup disagrees with HDX search")
+            # Subsequent releases can include packages created after the crosswalk.
+            if (
+                existing is not None
+                and verified is not None
+                and not re.match(
+                    rf"^HDXPythonLibrary/[^ ]+-{re.escape(SCRIPT)} \(",
+                    existing.get("updated_by_script") or "",
                 )
-                dataset["notes"] = f"{provenance}  \n  \n{dataset['notes']}"
-                if unchanged(Dataset.read_from_hdx(dataset["name"]), dataset):
-                    logger.info(
-                        f"{dataset['name']}: metadata and resources unchanged, skipping"
-                    )
-                    continue
-                dataset.create_in_hdx(
-                    remove_additional_resources=True,
-                    batch=info["batch"],
+            ):
+                raise Blocked(
+                    f"{iso3}: new slug has no verified migration or connector identity"
                 )
-                existing_order = [x["name"] for x in dataset.get_resources()]
-                if existing_order != resource_names:
-                    sorted_resources = sorted(
-                        dataset.get_resources(),
-                        key=lambda x: resource_names.index(x["name"]),
-                    )
-                    dataset.reorder_resources([x["id"] for x in sorted_resources])
+            if existing is None:
+                country_name = desired["title"].split(" - geoBoundaries ", 1)[0]
+                if (
+                    Dataset.read_from_hdx(slugify(f"{LEGACY_PREFIX}{country_name}"))
+                    is not None
+                ):
+                    raise Blocked(f"{iso3}: legacy slug still exists")
+        yield plan_dataset(iso3, desired, existing)
+
+
+def run(args):
+    config_options = {
+        "user_agent": SCRIPT,
+        "hdx_site": args.hdx_site,
+        "hdx_config_dict": {"hdx_site": args.hdx_site},
+        "project_config_yaml": CONFIG / "project_configuration.yaml",
+    }
+    Configuration.create(hdx_read_only=True, **config_options)
+    configuration = Configuration.read()
+    configuration.remoteckan().get_only = True
+    writer = None
+    if args.write:
+        if args.hdx_site != "prod" or environ.get("HDX_SITE") != "prod":
+            raise Blocked("Writes require the explicit production target HDX_SITE=prod")
+        if environ.get("HDX_LEGACY_WRITER_OFF") != "true":
+            raise Blocked("The legacy writer shutdown has not been confirmed")
+        key = environ.get("HDX_KEY")
+        if not key or not args.crosswalk:
+            raise Blocked(
+                "Writes require HDX_KEY and the approved production crosswalk"
+            )
+        writer = Configuration(hdx_key_prod=key, hdx_read_only=False, **config_options)
+        writer.setup_session_remoteckan()
+
+    planned = Counter()
+    actual = Counter()
+    action_started = False
+    subject = "preflight"
+    try:
+        with Download(
+            use_env=False, full_agent=configuration.get_user_agent()
+        ) as downloader:
+            release, layers = read_release_layers(downloader, configuration)
+            logger.info("%s, snapshot %s", release.label, release.snapshot)
+            indexed = index_packages(configuration)
+            if args.inventory:
+                count = save_inventory(args.inventory, args.hdx_site, release, indexed)
+                logger.info("Recorded %d legacy packages and their resource IDs", count)
+                return
+
+            verified = None
+            if args.crosswalk:
+                verified = verify_migration(
+                    load_inventory(args.crosswalk, args.hdx_site), indexed
+                )
+                logger.info(
+                    "Verified %d migrated package UUIDs and their resource IDs",
+                    len(verified),
+                )
+            if writer and args.only and args.only not in verified:
+                raise Blocked(
+                    "A production pilot requires an existing, verified migrated package"
+                )
+
+            plans = []
+            for plan in build_plan(
+                layers, release, indexed, verified, args.only, args.start
+            ):
+                plans.append(plan)
+                planned[plan.action] += 1
+                logger.info("PLAN %s %s (%s)", plan.action, plan.iso3, plan.detail)
+
+            require_same_release(downloader, configuration, release)
+            for plan in plans:
+                subject = plan.iso3
+                if plan.action == "skip":
+                    actual["skip"] += 1
+                elif writer:
+                    action_started = True
+                    apply_plan(plan, writer)
+                    actual[plan.action] += 1
+                    action_started = False
+                    logger.info("ACTUAL %s %s", plan.action, plan.iso3)
+    except Exception as error:  # noqa: BLE001 - avoid emitting dependency errors with request details
+        actual["failure"] += 1
+        if not action_started:
+            planned["failure"] += 1
+        if action_started:
+            logger.error(
+                "Write outcome for %s is unconfirmed. Reconcile its HDX state before retrying",
+                subject,
+            )
+        if isinstance(error, Blocked):
+            logger.error("%s: %s", subject, error)
+        else:
+            logger.error("%s failed (%s)", subject, type(error).__name__)
+        raise SystemExit(1) from None
+    finally:
+        for label, counts in (("Planned", planned), ("Actual", actual)):
+            logger.info(
+                "%s %s", label, ", ".join(f"{key}={counts[key]}" for key in ACTIONS)
+            )
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--hdx-site",
+        choices=("demo", "stage", "prod"),
+        default=environ.get("HDX_SITE", "demo"),
+    )
+    parser.add_argument("--only", type=str.upper, default="", metavar="ISO3")
+    parser.add_argument("--start", type=str.upper, default="RESET", metavar="ISO3")
+    parser.add_argument(
+        "--inventory",
+        type=Path,
+        help="Save a new read-only pre-rename inventory to this path",
+    )
+    parser.add_argument(
+        "--crosswalk",
+        type=Path,
+        help="Verify the saved pre-rename inventory before planning",
+    )
+    parser.add_argument(
+        "--write", action="store_true", help="Apply a verified plan to HDX production"
+    )
+    args = parser.parse_args()
+    if args.hdx_site not in {"demo", "stage", "prod"}:
+        parser.error("HDX_SITE must be demo, stage or prod")
+    if (args.only and not ISO3_PATTERN.fullmatch(args.only)) or (
+        args.start != "RESET" and not ISO3_PATTERN.fullmatch(args.start)
+    ):
+        parser.error("Country selectors must be three-letter ISO3 codes")
+    if args.inventory and (
+        args.crosswalk or args.write or args.only or args.start != "RESET"
+    ):
+        parser.error("--inventory captures the complete site before migration")
+    if args.write and args.start != "RESET":
+        parser.error("--start is read-only")
+    logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
+    logger.info(
+        "%s %s (%s, %s)",
+        SCRIPT,
+        __version__,
+        args.hdx_site,
+        "write" if args.write else "read-only",
+    )
+    try:
+        run(args)
+    except Blocked as error:
+        parser.exit(1, f"{error}\n")
 
 
 if __name__ == "__main__":
-    facade(
-        main,
-        user_agent=_LOOKUP,
-        project_config_yaml=script_dir_plus_file(
-            join("config", "project_configuration.yaml"), main
-        ),
-    )
+    main()

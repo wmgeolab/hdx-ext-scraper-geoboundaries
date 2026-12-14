@@ -1,0 +1,47 @@
+[
+  {
+    "boundaryISO": "PER",
+    "boundaryName": "Peru",
+    "boundaryType": "ADM0",
+    "boundarySource": "Wikimedia Commons",
+    "boundarySourceURL": "https://en.wikipedia.org/wiki/Administrative_divisions_of_Peru",
+    "boundaryYearRepresented": "2008",
+    "boundaryLicense": "Public Domain",
+    "licenseSource": "https://commons.wikimedia.org/wiki/File:Peru_Provinces.png",
+    "worldBankIncomeGroup": "Upper-middle-income Countries",
+    "gjDownloadURL": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PER/ADM0/geoBoundaries-PER-ADM0.geojson",
+    "tjDownloadURL": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PER/ADM0/geoBoundaries-PER-ADM0.topojson",
+    "simplifiedGeometryGeoJSON": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PER/ADM0/geoBoundaries-PER-ADM0_simplified.geojson",
+    "staticDownloadLink": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PER/ADM0/geoBoundaries-PER-ADM0-all.zip"
+  },
+  {
+    "boundaryISO": "PER",
+    "boundaryName": "Peru",
+    "boundaryType": "ADM1",
+    "boundarySource": "Wikimedia Commons",
+    "boundarySourceURL": "https://en.wikipedia.org/wiki/Administrative_divisions_of_Peru",
+    "boundaryYearRepresented": "2008",
+    "boundaryLicense": "Public Domain",
+    "licenseSource": "https://commons.wikimedia.org/wiki/File:Peru_Provinces.png",
+    "worldBankIncomeGroup": "Upper-middle-income Countries",
+    "gjDownloadURL": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PER/ADM1/geoBoundaries-PER-ADM1.geojson",
+    "tjDownloadURL": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PER/ADM1/geoBoundaries-PER-ADM1.topojson",
+    "simplifiedGeometryGeoJSON": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PER/ADM1/geoBoundaries-PER-ADM1_simplified.geojson",
+    "staticDownloadLink": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PER/ADM1/geoBoundaries-PER-ADM1-all.zip"
+  },
+  {
+    "boundaryISO": "PER",
+    "boundaryName": "Peru",
+    "boundaryType": "ADM2",
+    "boundarySource": "Instituto Geográfico Nacional - IGN, OCHA ROLAC",
+    "boundarySourceURL": "https://data.humdata.org/dataset/limites-de-peru",
+    "boundaryYearRepresented": "2020",
+    "boundaryLicense": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+    "licenseSource": "https://data.humdata.org/dataset/limites-de-peru",
+    "worldBankIncomeGroup": "Upper-middle-income Countries",
+    "gjDownloadURL": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PER/ADM2/geoBoundaries-PER-ADM2.geojson",
+    "tjDownloadURL": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PER/ADM2/geoBoundaries-PER-ADM2.topojson",
+    "simplifiedGeometryGeoJSON": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PER/ADM2/geoBoundaries-PER-ADM2_simplified.geojson",
+    "staticDownloadLink": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PER/ADM2/geoBoundaries-PER-ADM2-all.zip"
+  }
+]

@@ -1,36 +1,122 @@
-name: pushToHDX
+name: geoBoundaries to HDX
 
 on:
   schedule:
     - cron: '0 0 * * *'
   workflow_dispatch:
+    inputs:
+      mode:
+        description: Operation
+        type: choice
+        options: [dry-run, inventory, pilot]
+        default: dry-run
+      site:
+        description: HDX target
+        type: choice
+        options: [demo, stage, prod]
+        default: demo
+      iso3:
+        description: Country ISO3 (required for pilot, optional for dry-run)
+        type: string
+
+permissions:
+  contents: read
 
 jobs:
-  build:
+  check:
+    if: >-
+      (github.event_name == 'schedule' &&
+        (vars.HDX_PRODUCTION_DAILY_WRITES != 'true' || vars.HDX_LEGACY_WRITER_OFF != 'true')) ||
+      (github.event_name == 'workflow_dispatch' && inputs.mode != 'pilot')
     runs-on: ubuntu-latest
-
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          fetch-depth: 0
+          persist-credentials: false
 
-      - name: Install uv
-        uses: astral-sh/setup-uv@07a047e608db84b3d8c06cd9a7c7dcc9c355c18e # v10.3.2
+      - uses: astral-sh/setup-uv@07a047e608db84b3d8c06cd9a7c7dcc9c355c18e # v10.3.2
         with:
-          enable-cache: true
-          cache-dependency-glob: "uv.lock"
-          python-version: "3.13"
+          version: '0.13.8'
+          python-version: '3.13'
 
-      - name: Push to HDX
+      - name: Read HDX without credentials
         env:
-          HDX_KEY: ${{ secrets.HDXKEY }}
+          HDX_SITE: ${{ github.event_name == 'schedule' && 'prod' || inputs.site }}
+          MODE: ${{ inputs.mode }}
+          ISO3: ${{ inputs.iso3 }}
         run: |
-          uv run --frozen python -m hdx.scraper.geoboundaries
+          args=()
+          if [[ "$MODE" == inventory ]]; then
+            [[ -z "$ISO3" ]] || { echo "Inventory requires the complete site."; exit 1; }
+            args+=(--inventory hdx-crosswalk.json)
+          else
+            if [[ -n "$ISO3" ]]; then args+=(--only "$ISO3"); fi
+            if [[ "$HDX_SITE" == prod && -f .github/hdx-production-crosswalk.json ]]; then
+              args+=(--crosswalk .github/hdx-production-crosswalk.json)
+            fi
+          fi
+          uv run --frozen python -m hdx.scraper.geoboundaries "${args[@]}"
 
-  workflow-keepalive:
-    if: github.event_name == 'schedule'
+      - name: Save reference crosswalk
+        if: inputs.mode == 'inventory'
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: hdx-crosswalk-${{ inputs.site }}
+          path: hdx-crosswalk.json
+          if-no-files-found: error
+
+  pilot-gate:
+    if: github.event_name == 'workflow_dispatch' && inputs.mode == 'pilot'
     runs-on: ubuntu-latest
-    permissions:
-      actions: write
     steps:
-      - uses: liskin/gh-workflow-keepalive@f72ff1a1336129f29bf0166c0fd0ca6cf1bcb38c # v1.2.1
+      - name: Check pilot inputs and cutover gate
+        env:
+          TRUSTED_TARGET: ${{ github.repository == 'wmgeolab/hdx-ext-scraper-geoboundaries' && github.ref == 'refs/heads/main' && inputs.site == 'prod' }}
+          LEGACY_OFF: ${{ vars.HDX_LEGACY_WRITER_OFF }}
+          ISO3: ${{ inputs.iso3 }}
+        run: |
+          if [[ "$TRUSTED_TARGET" != true || "$LEGACY_OFF" != true || ! "$ISO3" =~ ^[A-Za-z]{3}$ ]]; then
+            echo "Pilot requires trusted main, production, a single ISO3, and legacy writer shutdown confirmation."
+            exit 1
+          fi
+
+  write:
+    needs: pilot-gate
+    if: >-
+      always() && !cancelled() &&
+      github.repository == 'wmgeolab/hdx-ext-scraper-geoboundaries' &&
+      github.ref == 'refs/heads/main' &&
+      vars.HDX_LEGACY_WRITER_OFF == 'true' &&
+      ((github.event_name == 'schedule' && vars.HDX_PRODUCTION_DAILY_WRITES == 'true') ||
+       (github.event_name == 'workflow_dispatch' && needs.pilot-gate.result == 'success'))
+    concurrency:
+      group: geoboundaries-hdx-production-writer
+      cancel-in-progress: false
+    environment: ${{ github.event_name == 'schedule' && 'hdx-production' || 'hdx-production-pilot' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: astral-sh/setup-uv@07a047e608db84b3d8c06cd9a7c7dcc9c355c18e # v10.3.2
+        with:
+          version: '0.13.8'
+          python-version: '3.13'
+
+      - name: Install locked dependencies
+        run: uv sync --frozen --no-dev
+
+      - name: Publish verified plan
+        env:
+          HDX_SITE: prod
+          HDX_LEGACY_WRITER_OFF: ${{ vars.HDX_LEGACY_WRITER_OFF }}
+          ISO3: ${{ inputs.iso3 }}
+          HDX_KEY: ${{ secrets.HDXKEY }}
+          UV_NO_DEV: '1'
+        run: |
+          args=(--crosswalk .github/hdx-production-crosswalk.json --write)
+          if [[ -n "$ISO3" ]]; then args+=(--only "$ISO3"); fi
+          uv run --frozen python -m hdx.scraper.geoboundaries "${args[@]}"

@@ -6,78 +6,19 @@ Unit tests for cods.
 
 from os.path import join
 
-import pytest
-from hdx.api.configuration import Configuration
-from hdx.api.locations import Locations
-from hdx.data.vocabulary import Vocabulary
-from hdx.location.country import Country
 from hdx.utilities.loader import load_json
 
 from hdx.scraper.geoboundaries.pipeline import (
     generate_dataset,
-    get_data,
-    get_release,
-    unchanged,
+    group_layers,
 )
 
 alljson = load_json(join("tests", "fixtures", "apiinput.json"))
 
 
 class TestGeoBoundaries:
-    @pytest.fixture(scope="function")
-    def configuration(self):
-        Configuration._create(
-            user_agent="test",
-            hdx_key="12345",
-            project_config_yaml=join("tests", "config", "project_configuration.yaml"),
-        )
-        Locations.set_validlocations(
-            [
-                {"name": "afg", "title": "Afghanistan"},
-                {"name": "phl", "title": "Philippines"},
-            ]
-        )
-        Country.countriesdata(use_live=False)
-        tags = ("administrative boundaries-divisions", "geodata", "gazetteer")
-        Vocabulary._tags_dict = {tag: {"Action to Take": "ok"} for tag in tags}
-        Vocabulary._approved_vocabulary = {
-            "tags": [{"name": tag} for tag in tags],
-            "id": "4e61d464-4943-4e97-973a-84673c1aaa87",
-            "name": "approved",
-        }
-        return Configuration.read()
-
-    @pytest.fixture(scope="class")
-    def downloader(self):
-        class Download:
-            @staticmethod
-            def download(url):
-                pass
-
-            @staticmethod
-            def get_json():
-                return alljson
-
-        return Download()
-
-    def test_get_data(self, downloader):
-        admin_boundaries = get_data(downloader, "http://lala")
-        assert admin_boundaries == {"AFG": alljson}
-
-    def test_get_release(self):
-        class Download:
-            @staticmethod
-            def download(url):
-                pass
-
-            @staticmethod
-            def get_json():
-                return {"currentRelease": {"version": "8.0", "snapshotId": "abc"}}
-
-        assert get_release(Download(), "http://lala") == (
-            "geoBoundaries gbOpen 8.0",
-            "abc",
-        )
+    def test_group_layers(self):
+        assert group_layers(alljson) == {"AFG": alljson}
 
     def test_generate_dataset(self, configuration):
         boundarytypes, dataset, resource_names, notes = generate_dataset(
@@ -107,7 +48,7 @@ class TestGeoBoundaries:
                 },
             ],
             "dataset_date": "[2007-01-01T00:00:00 TO 2014-12-31T23:59:59]",
-            "license_other": "CC BY compatible or ODbL, depending on the layer. See the dataset description for the license of each administrative level.",
+            "license_other": "Licenses vary by layer. See the dataset description for the license of each administrative level.",
             "dataset_source": "geoBoundaries, Afghanistan Information Management Services, ArcGIS Hub, Esri Disaster Response Program, Wikimedia",
         }
         assert resource_names == [
@@ -125,6 +66,11 @@ class TestGeoBoundaries:
             "geoBoundaries-AFG-ADM2-all.zip",
         ]
         assert "8.0" in notes
+        assert "**ADM0**: source ArcGIS Hub; year represented 2014;" in notes
+        assert (
+            "**ADM2**: source Afghanistan Information Management Services, Esri Disaster Response Program; year represented 2014;"
+            in notes
+        )
         assert (
             "* **ADM1**: source Wikimedia, geoBoundaries; year represented 2007; license Public Domain ("
             in notes
@@ -206,14 +152,3 @@ class TestGeoBoundaries:
                 "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/AFG/ADM2/geoBoundaries-AFG-ADM2-all.zip",
             },
         ]
-
-    def test_unchanged(self, configuration):
-        _, dataset, _, _ = generate_dataset("AFG", alljson)
-        assert unchanged(dataset, dataset)
-        assert not unchanged(None, dataset)
-        _, changed, _, _ = generate_dataset("AFG", alljson)
-        changed["notes"] = "different"
-        assert not unchanged(dataset, changed)
-        _, changed, _, _ = generate_dataset("AFG", alljson)
-        changed.get_resources()[0]["description"] = "different"
-        assert not unchanged(dataset, changed)

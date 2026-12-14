@@ -8,6 +8,8 @@ Generates urls from the geoBoundaries website.
 
 import logging
 import re
+from dataclasses import dataclass
+from urllib.parse import urlsplit
 
 from hdx.data.dataset import Dataset
 from hdx.data.hdxobject import HDXError
@@ -18,33 +20,119 @@ from hdx.utilities.url import get_filename_from_url
 
 logger = logging.getLogger(__name__)
 
+OWNER_ORG = "8be95204-f453-4b66-a4f6-dbe84cb0bdee"
+RESOURCE_FIELDS = (
+    "gjDownloadURL",
+    "tjDownloadURL",
+    "simplifiedGeometryGeoJSON",
+    "staticDownloadLink",
+)
+ISO3_PATTERN = re.compile(r"[A-Z]{3}")
+LAYER_PATTERN = re.compile(r"ADM[0-5]")
+READ_OPTIONS = {"timeout": 45, "headers": {"Cache-Control": "no-cache"}}
+
+
+class Blocked(ValueError):
+    """A validation failure that can be reported without exposing credentials."""
+
+
+@dataclass(frozen=True)
+class Release:
+    version: str
+    snapshot: str
+    alias: str
+    generation: int
+    layer_count: int
+
+    @property
+    def label(self):
+        return f"geoBoundaries gbOpen {self.version}"
+
 
 def get_release(downloader, url):
-    """Return the release label (e.g. "geoBoundaries gbOpen 8.0") and snapshot ID of the
-    current release from the catalog availability endpoint."""
-    downloader.download(url)
-    current_release = downloader.get_json()["currentRelease"]
-    return f"geoBoundaries gbOpen {current_release['version']}", current_release[
-        "snapshotId"
-    ]
+    """Resolve the catalog's current entry to a numbered, published gbOpen release."""
+    catalog = downloader.download_json(url, **READ_OPTIONS)
+    release = catalog["currentRelease"]
+    version, snapshot = release["version"], release["snapshotId"]
+    alias = catalog["current"]
+    numbered = [entry for entry in catalog["releases"] if entry["id"] == alias]
+    availability = release["availability"]
+    if (
+        not isinstance(version, str)
+        or not re.fullmatch(r"\d+\.\d+(?:\.\d+)?", version)
+        or not isinstance(snapshot, str)
+        or not re.fullmatch(r"[a-f0-9]{64}", snapshot)
+        or not re.fullmatch(r"gb\d+", alias)
+        or len(numbered) != 1
+        or numbered[0]["version"] != version
+        or numbered[0]["snapshotId"] != snapshot
+        or numbered[0]["kind"] == "nightly"
+        or release["kind"] == "nightly"
+        or "gbOpen" not in availability["products"]
+    ):
+        raise Blocked("Catalog does not identify a consistent numbered gbOpen release")
+    return Release(
+        version, snapshot, alias, catalog["generation"], availability["metadataRecords"]
+    )
 
 
-def get_data(downloader, url):
-    downloader.download(url)
+def read_release_layers(downloader, configuration):
+    availability_url = configuration["availability_url"]
+    release = get_release(downloader, availability_url)
+    layers = downloader.download_json(configuration["url"], **READ_OPTIONS)
+    if (
+        downloader.get_header("X-GB-Version") != release.alias
+        or downloader.get_header("X-GB-Snapshot") != release.snapshot
+        or not isinstance(layers, list)
+        or not layers
+        or len(layers) != release.layer_count
+    ):
+        raise Blocked(
+            "Layer response disagrees with the catalog release, snapshot or count"
+        )
+
+    seen = set()
+    for layer in layers:
+        iso3, level = layer["boundaryISO"], layer["boundaryType"]
+        if not ISO3_PATTERN.fullmatch(iso3) or not LAYER_PATTERN.fullmatch(level):
+            raise Blocked("Release contains an invalid ISO3 or administrative level")
+        if (iso3, level) in seen:
+            raise Blocked(f"{iso3} {level}: duplicate layer")
+        seen.add((iso3, level))
+        prefix = f"/data/snapshots/{release.snapshot}/gbOpen/{iso3}/{level}/"
+        for field in RESOURCE_FIELDS:
+            url = urlsplit(layer[field])
+            if (
+                url.scheme != "https"
+                or url.netloc != "www.geoboundaries.org"
+                or not url.path.startswith(prefix)
+                or not re.fullmatch(r"[a-zA-Z0-9_.-]+", url.path.removeprefix(prefix))
+                or url.path.rsplit("/", 1)[-1] in {".", ".."}
+                or url.query
+                or url.fragment
+            ):
+                raise Blocked(
+                    f"{iso3} {level}: {field} is not pinned to the catalog snapshot"
+                )
+    require_same_release(downloader, configuration, release)
+    return release, layers
+
+
+def require_same_release(downloader, configuration, release):
+    if get_release(downloader, configuration["availability_url"]) != release:
+        raise Blocked("Catalog changed during the run. Rerun against the new catalog")
+
+
+def group_layers(layers):
     admin_boundaries = {}
-    ignored_countries = set()
-    for boundaryinfo in downloader.get_json():
+    for boundaryinfo in layers:
         if boundaryinfo["worldBankIncomeGroup"] in (
             "High-income Countries",
             "No income group available",
         ):
-            ignored_countries.add(boundaryinfo["boundaryName"])
             continue
         countryiso3 = boundaryinfo["boundaryISO"]
         dict_of_lists_add(admin_boundaries, countryiso3, boundaryinfo)
-    logger.info(
-        f"Ignoring high income/no income available countries: {', '.join(sorted(ignored_countries))}"
-    )
     return admin_boundaries
 
 
@@ -52,19 +140,25 @@ def get_name_url(url):
     return get_filename_from_url(url), url
 
 
+def dataset_slug(iso3):
+    return f"{iso3.lower()}-geoboundaries-subnational-administrative-boundaries"
+
+
 def generate_dataset(countryiso3, admin_boundaries, release=None):
-    countryname = Country.get_country_name_from_iso3(countryiso3)
-    title = f"{countryname} - geoBoundaries Subnational Administrative Boundaries"
-    logger.info(f"Creating dataset: {title}")
-    name = f"{countryiso3.lower()}-geoboundaries-subnational-administrative-boundaries"
-    dataset = Dataset({"name": name, "title": title})
-    try:
-        dataset.add_country_location(countryiso3)
-    except HDXError as e:
-        logger.error(f"{title} has a problem! {e}")
+    if countryiso3 == "XKX":
+        logger.info("XKX: skipped because the HDX country lookup is unsupported")
         return None, None, None, None
+    countryname = Country.get_country_name_from_iso3(countryiso3, use_live=False)
+    if not countryname:
+        raise Blocked(f"{countryiso3}: country name lookup failed")
+    title = f"{countryname} - geoBoundaries Subnational Administrative Boundaries"
+    dataset = Dataset({"name": dataset_slug(countryiso3), "title": title})
+    try:
+        dataset.add_country_location(countryiso3, use_live=False)
+    except HDXError:
+        raise Blocked(f"{countryiso3}: HDX country location lookup failed") from None
     dataset.set_maintainer("0ec5ff66-dc01-4087-bb82-1d01f3b1c1ce")
-    dataset.set_organization("8be95204-f453-4b66-a4f6-dbe84cb0bdee")
+    dataset.set_organization(OWNER_ORG)
     dataset.set_expected_update_frequency("As needed")
     dataset.add_tags(["administrative boundaries-divisions", "geodata", "gazetteer"])
 
@@ -139,7 +233,7 @@ def generate_dataset(countryiso3, admin_boundaries, release=None):
         ["geoBoundaries", *sorted(source_parts - {"geoBoundaries"})]
     )
     dataset["license_other"] = (
-        "CC BY compatible or ODbL, depending on the layer. "
+        "Licenses vary by layer. "
         "See the dataset description for the license of each administrative level."
     )
     notes = (
@@ -149,29 +243,3 @@ def generate_dataset(countryiso3, admin_boundaries, release=None):
         + "\n".join(provenance)
     )
     return boundarytypes, dataset, resource_names, notes
-
-
-def _comparable(dataset):
-    """Metadata fields we set, normalised so HDX-added sub-fields don't cause differences."""
-    data = {}
-    for key, value in dataset.data.items():
-        if key in ("resources", "id"):
-            continue
-        if key in ("tags", "groups"):
-            value = sorted(x["name"] for x in value)
-        data[key] = value
-    data["resources"] = sorted(
-        (x["name"], x["url"], x["description"], x["format"].lower())
-        for x in dataset.get_resources()
-    )
-    return data
-
-
-def unchanged(existing_dataset, dataset):
-    """Return True if every field we set (metadata and resources) already matches the
-    existing HDX dataset. Fields HDX adds that we don't set are ignored."""
-    if not existing_dataset:
-        return False
-    new = _comparable(dataset)
-    old = _comparable(existing_dataset)
-    return all(old.get(key) == value for key, value in new.items())
