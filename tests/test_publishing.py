@@ -370,6 +370,9 @@ def test_fixture_pilot_repeat_and_final_catalog_gate(
     existing["notes"] = "Legacy notes"
     hdx = FakeHDX(existing)
     hdx.setup_session_remoteckan = lambda: None
+    hdx.remoteckan = lambda: SimpleNamespace(
+        session=SimpleNamespace(hooks={"response": []})
+    )
 
     class Config:
         create = staticmethod(lambda **options: None)
