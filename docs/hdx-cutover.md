@@ -22,7 +22,7 @@ Record who confirmed shutdown of the legacy writer, what was stopped, and when. 
 
 Give HDX the reviewed crosswalk and ask HDX to confirm completion. Old dataset page URLs will stop resolving without redirects. Use the retained crosswalk to update external references.
 
-Review the frozen production inventory and place the approved copy at `.github/hdx-production-crosswalk.json` on protected W&M `main` before using the trusted writer. Keep the independent saved copy. Run the following check after HDX confirms the rename.
+Review the frozen production inventory and place the approved slug and ID crosswalk at `.github/hdx-production-crosswalk.json` on W&M `main` before using the trusted writer. Keep the full independent saved copy for reconciliation. Run the following check after HDX confirms the rename.
 
 ```sh
 HDX_SITE=prod uv run --frozen python -m hdx.scraper.geoboundaries \
@@ -33,15 +33,15 @@ Every new slug must resolve to the inventoried package UUID in both HDX search a
 
 ## 3. Approved Peru pilot and zero-write repeat
 
-Set up `hdx-production-pilot` with required reviewers, prevention of self-review, and deployments restricted to protected `main`. Restrict `hdx-production` to protected `main` for autonomous daily writes after cutover. The writer step maps the existing Actions secret `HDXKEY` to `HDX_KEY`. The workflow uses a shared production writer concurrency group. Demo and stage in this workflow are read-only.
+Restrict deployments to the `hdx-production-pilot` environment to W&M `main` and record explicit W&M approval for the manual Peru pilot. Restrict `hdx-production` to W&M `main` for autonomous daily writes after cutover. The writer step maps the existing Actions secret `HDXKEY` to `HDX_KEY`. The workflow uses a shared production writer concurrency group. Demo and stage in this workflow are read-only.
 
-After explicit W&M approval and legacy shutdown confirmation, set the repository variable `HDX_LEGACY_WRITER_OFF=true`. Leave `HDX_PRODUCTION_DAILY_WRITES` unset. On W&M `main`, dispatch **pilot**, select **prod**, enter `PER`, and approve the pilot environment deployment. Check the planned and actual counts. Expect an update of the existing Peru package on first publication. Confirm the package UUID and the previously recorded resource IDs, the four URLs per level, and the Public Domain entries for ADM0 and ADM1 and CC BY 3.0 IGO for ADM2. Afghanistan’s ADM0, ADM1 and ADM2 represented years are 2014, 2007 and 2014 in the reviewed release. Kosovo (`XKX`) is an explicit skip because the connector’s HDX country lookup cannot match it.
+After explicit W&M approval and legacy shutdown confirmation, set the repository variable `HDX_LEGACY_WRITER_OFF=true`. Keep the schedule commented out and leave `HDX_PRODUCTION_DAILY_WRITES` unset. On W&M `main`, dispatch **pilot**, select **prod**, and enter `PER`. The pilot workflow accepts only Peru. Check the planned and actual counts. Expect an update of the existing Peru package on first publication. Confirm the package UUID and the previously recorded resource IDs, the four URLs per level, and the Public Domain entries for ADM0 and ADM1 and CC BY 3.0 IGO for ADM2. Afghanistan’s ADM0, ADM1 and ADM2 represented years are 2014, 2007 and 2014 in the reviewed release. Kosovo (`XKX`) is an explicit skip because the connector’s HDX country lookup cannot match it.
 
 Repeat the same approved Peru pilot against the same release. Require one unchanged skip, zero creates, zero updates, and zero failures. If the release changes between pilots, redo both checks against the same release.
 
 ## 4. Enable the daily writer
 
-Review a fresh full production dry-run and obtain explicit W&M approval. Set `HDX_PRODUCTION_DAILY_WRITES=true` only after the approval. The workflow checks daily at 00:00 UTC. Confirm GitHub is delivering the scheduled workflow after cutover. Record the first scheduled result and confirm the next unchanged run produces zero writes. The logs show planned and actual counts for creates, updates, skips and failures. A failed write request can leave its outcome unconfirmed. Read the current package state before retrying it.
+Review a fresh full production dry-run and obtain explicit W&M approval. After approval, restore the 00:00 UTC schedule and set `HDX_PRODUCTION_DAILY_WRITES=true`. Confirm GitHub is delivering the scheduled workflow after cutover. Record the first scheduled result and confirm the next unchanged run produces zero writes. The logs show planned and actual counts for creates, updates, skips and failures. A failed write request can leave its outcome unconfirmed. Read the current package state before retrying it.
 
 ## Rollback
 

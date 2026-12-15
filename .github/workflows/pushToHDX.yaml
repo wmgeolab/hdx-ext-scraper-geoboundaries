@@ -1,8 +1,9 @@
 name: geoBoundaries to HDX
 
 on:
-  schedule:
-    - cron: '0 0 * * *'
+  # Enable the 00:00 UTC schedule after the production pilot and daily approval.
+  # schedule:
+  #   - cron: '0 0 * * *'
   workflow_dispatch:
     inputs:
       mode:
@@ -16,7 +17,7 @@ on:
         options: [demo, stage, prod]
         default: demo
       iso3:
-        description: Country ISO3 (required for pilot, optional for dry-run)
+        description: Country ISO3 (PER for the pilot, optional for dry-run)
         type: string
 
 permissions:
@@ -76,8 +77,8 @@ jobs:
           LEGACY_OFF: ${{ vars.HDX_LEGACY_WRITER_OFF }}
           ISO3: ${{ inputs.iso3 }}
         run: |
-          if [[ "$TRUSTED_TARGET" != true || "$LEGACY_OFF" != true || ! "$ISO3" =~ ^[A-Za-z]{3}$ ]]; then
-            echo "Pilot requires trusted main, production, a single ISO3, and legacy writer shutdown confirmation."
+          if [[ "$TRUSTED_TARGET" != true || "$LEGACY_OFF" != true || "${ISO3^^}" != PER ]]; then
+            echo "Pilot requires trusted main, production, ISO3 PER, and legacy writer shutdown confirmation."
             exit 1
           fi
 
