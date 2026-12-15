@@ -7,6 +7,7 @@ from collections import Counter
 from os import environ
 from pathlib import Path
 
+from ckanapi.errors import ValidationError
 from hdx.api.configuration import Configuration
 from hdx.data.dataset import Dataset
 from hdx.utilities.downloader import Download
@@ -37,6 +38,60 @@ from hdx.scraper.geoboundaries.publishing import (
 logger = logging.getLogger(__name__)
 CONFIG = Path(__file__).parent / "config"
 ACTIONS = ("create", "update", "skip", "failure")
+VALIDATION_FIELDS = {
+    "caveats",
+    "dataset_date",
+    "dataset_source",
+    "data_update_frequency",
+    "filter",
+    "groups",
+    "id",
+    "license_id",
+    "license_other",
+    "maintainer",
+    "match",
+    "metadata_modified",
+    "methodology",
+    "methodology_other",
+    "name",
+    "notes",
+    "owner_org",
+    "private",
+    "resources",
+    "subnational",
+    "tags",
+    "title",
+    "update",
+    "updated_by_script",
+}
+
+
+def log_writer_http_status(response, **kwargs):
+    if not response.ok:
+        logger.error("HDX writer HTTP status %d", response.status_code)
+
+
+def log_failure(subject, error):
+    if isinstance(error, Blocked):
+        logger.error("%s: %s", subject, error)
+        return
+
+    cause = error.__cause__ or error
+    logger.error("%s failed (%s)", subject, type(cause).__name__)
+    if isinstance(cause, ValidationError):
+        errors = cause.error_dict
+        fields = VALIDATION_FIELDS.intersection(errors)
+        if any(key.startswith("update__resources__") for key in errors):
+            fields.add("resource patch")
+        if fields:
+            logger.error("HDX validation fields: %s", ", ".join(sorted(fields)))
+        mismatch = errors.get("match")
+        if isinstance(mismatch, list):
+            paths = {
+                path.partition("__")[0] for path in mismatch if isinstance(path, str)
+            }
+            if fields := paths.intersection(VALIDATION_FIELDS):
+                logger.error("HDX stale match fields: %s", ", ".join(sorted(fields)))
 
 
 def build_plan(layers, release, indexed, verified, only="", start="RESET"):
@@ -125,6 +180,7 @@ def run(args):
             )
         writer = Configuration(hdx_key_prod=key, hdx_read_only=False, **config_options)
         writer.setup_session_remoteckan()
+        writer.remoteckan().session.hooks["response"].append(log_writer_http_status)
 
     planned = Counter()
     actual = Counter()
@@ -184,10 +240,7 @@ def run(args):
                 "Write outcome for %s is unconfirmed. Reconcile its HDX state before retrying",
                 subject,
             )
-        if isinstance(error, Blocked):
-            logger.error("%s: %s", subject, error)
-        else:
-            logger.error("%s failed (%s)", subject, type(error).__name__)
+        log_failure(subject, error)
         raise SystemExit(1) from None
     finally:
         for label, counts in (("Planned", planned), ("Actual", actual)):
