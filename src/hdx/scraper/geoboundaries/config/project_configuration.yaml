@@ -1,2 +1,3 @@
 # Collector specific configuration
 url: "https://www.geoboundaries.org/api/current/gbOpen/ALL/ALL/"
+availability_url: "https://www.geoboundaries.org/api/catalog/availability"

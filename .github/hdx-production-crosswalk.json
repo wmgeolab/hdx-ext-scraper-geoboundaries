@@ -1,0 +1,6133 @@
+{
+  "schema": 1,
+  "site": "prod",
+  "collected_at": "2026-12-15T00:43:29.105305+00:00",
+  "release": "8.0",
+  "snapshot": "1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc",
+  "records": [
+    {
+      "iso3": "AFG",
+      "old_slug": "geoboundaries-admin-boundaries-for-afghanistan",
+      "new_slug": "afg-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "b4d94fe2-996d-4c51-a814-82b13f0ce2ce",
+      "resources": [
+        {
+          "id": "2355ec44-2c0f-4728-ae8c-6037d0d23e52"
+        },
+        {
+          "id": "132e21ef-6e29-4f27-971e-7962d49e9379"
+        },
+        {
+          "id": "9a65f306-1357-4a14-940e-5a037f8ed17a"
+        },
+        {
+          "id": "08df16dc-288a-486e-aaf7-e6c40ad3f31a"
+        },
+        {
+          "id": "aea85331-d192-41b8-aade-10cefc1008cb"
+        },
+        {
+          "id": "e7b4858e-290d-4bbc-93a1-a5c190734585"
+        },
+        {
+          "id": "814d19c5-485c-4b17-9309-ab46b514668e"
+        },
+        {
+          "id": "9edf2973-1b78-412d-bfd7-7914c52c4cd4"
+        },
+        {
+          "id": "5ba6d034-42f7-4917-b3c3-a7f159677318"
+        },
+        {
+          "id": "90b158b3-d0b4-4bac-9f39-ac71d26115d4"
+        },
+        {
+          "id": "e2dd64e3-b3c6-4630-8725-6522d25e4691"
+        },
+        {
+          "id": "121d7386-2ef6-45e7-b7a2-31dcdf7f8829"
+        }
+      ]
+    },
+    {
+      "iso3": "AGO",
+      "old_slug": "geoboundaries-admin-boundaries-for-angola",
+      "new_slug": "ago-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "a42d4e2a-86a1-4872-ba36-7b6324c533cc",
+      "resources": [
+        {
+          "id": "5fe747f8-b76f-4bbd-81c7-98e161a39ec7"
+        },
+        {
+          "id": "16d8fe6c-8c92-4d86-99d0-c4f2ea69a6f4"
+        },
+        {
+          "id": "b2544036-78f7-4c1f-862f-b48a0c8f87e1"
+        },
+        {
+          "id": "dc80f26c-ed31-4261-ad55-c35d15f5361a"
+        },
+        {
+          "id": "0d2ef74f-5194-41c3-b885-a9e097f5b246"
+        },
+        {
+          "id": "aefdc628-af29-4d7f-956b-65d7225ae673"
+        },
+        {
+          "id": "0160675e-12d7-479a-a221-e36ef69f695a"
+        },
+        {
+          "id": "41430780-7181-45e2-8c9c-cc6c7a09aeaf"
+        },
+        {
+          "id": "8aa554c7-dfd4-449d-a41e-5baf1477c00c"
+        },
+        {
+          "id": "921a3705-be8c-49e1-846d-970a3374d5d0"
+        },
+        {
+          "id": "803ac2e7-ca11-4e01-89bd-0d6c54753289"
+        },
+        {
+          "id": "d063b807-fb88-4688-8ddf-6d9189f54293"
+        },
+        {
+          "id": "1e4e3b32-6676-4b41-8517-fd5995d65150"
+        },
+        {
+          "id": "acc58f2c-88fb-4752-a0f9-acdf7a8a09da"
+        },
+        {
+          "id": "d7cdbfeb-a689-4cfb-93d9-0757bf6c7bf3"
+        },
+        {
+          "id": "9bcb56f4-1cf6-4618-818e-608b56f8d105"
+        }
+      ]
+    },
+    {
+      "iso3": "ALB",
+      "old_slug": "geoboundaries-admin-boundaries-for-albania",
+      "new_slug": "alb-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "dd26c5ab-0afc-439a-9e23-6cc75b60af6e",
+      "resources": [
+        {
+          "id": "d039ff18-8f1d-421d-8bc3-66ed237ac992"
+        },
+        {
+          "id": "0cd39441-14c3-4d29-bc82-23d29f62e83c"
+        },
+        {
+          "id": "786f38d3-53ca-46bd-bce5-9e1f5569f81d"
+        },
+        {
+          "id": "8f6adba6-5d95-4c33-b83f-bc278b957b8b"
+        },
+        {
+          "id": "a21a795a-75b3-4777-87c9-69146b7e9c82"
+        },
+        {
+          "id": "86b5b7f8-d702-4fb9-926d-21c2f2cc2894"
+        },
+        {
+          "id": "b822cf26-e7f6-425e-9387-e86bdbbd6736"
+        },
+        {
+          "id": "67fffce7-7b2a-43da-93aa-c019030ee9a7"
+        },
+        {
+          "id": "30518a9b-53b2-4267-8a61-f6e5bd99a783"
+        },
+        {
+          "id": "0d4cb49f-e280-47eb-88dd-44a8a7c812e5"
+        },
+        {
+          "id": "e91d3dee-6936-4494-b83d-e8cf3f77f90e"
+        },
+        {
+          "id": "b7d9b42a-c461-4459-867a-37d974b48cee"
+        },
+        {
+          "id": "7f0b8348-5d77-4a66-8623-4e13d617c31a"
+        },
+        {
+          "id": "2c00d587-8d20-46bc-bca4-5f540ecd96b2"
+        },
+        {
+          "id": "f9b70e4f-fb30-4ec9-8012-41dc382598da"
+        },
+        {
+          "id": "0e2184eb-a785-4eaa-8517-fe9bf319cdbd"
+        }
+      ]
+    },
+    {
+      "iso3": "ARM",
+      "old_slug": "geoboundaries-admin-boundaries-for-armenia",
+      "new_slug": "arm-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "13e5a223-551a-4a2c-a86f-8186692dbd33",
+      "resources": [
+        {
+          "id": "0f0bf3f9-a88e-43d0-8a5f-b17d0c7d0635"
+        },
+        {
+          "id": "ee806996-9de5-452a-828e-ccb20a261242"
+        },
+        {
+          "id": "0d65bde8-f32f-45e1-8303-14664d38867b"
+        },
+        {
+          "id": "e9717c09-0544-4c2a-b5dc-00ff89346675"
+        },
+        {
+          "id": "5141c265-f819-4dd4-85d9-f5b8240e6df1"
+        },
+        {
+          "id": "964acf7f-2535-4383-9a9b-37300ca24d20"
+        },
+        {
+          "id": "1c44c207-164f-4fdd-82ca-5d0533937864"
+        },
+        {
+          "id": "3ede7b82-396b-47fd-806e-0e8cbeb714da"
+        },
+        {
+          "id": "c114dec8-cdaf-457b-94c5-9256b3779264"
+        },
+        {
+          "id": "e68ea809-d89f-41b7-8799-873a6fe1c46b"
+        },
+        {
+          "id": "60c61234-47c2-470c-94f1-459a7967052b"
+        },
+        {
+          "id": "9fb1051b-699a-46a5-b41e-1f7bb0057682"
+        }
+      ]
+    },
+    {
+      "iso3": "ASM",
+      "old_slug": "geoboundaries-admin-boundaries-for-american-samoa",
+      "new_slug": "asm-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "5402598d-df7a-40a6-aeca-42e6f6ae028d",
+      "resources": [
+        {
+          "id": "007da27f-52d4-48c3-b2ad-4b0042ce8be6"
+        },
+        {
+          "id": "3efee18c-b1e0-4073-87df-17112149e96c"
+        },
+        {
+          "id": "5ae74086-ec0c-47c5-b4dd-4cd13c22519f"
+        },
+        {
+          "id": "aa1bd93e-7f77-4068-9335-a22a8d044157"
+        },
+        {
+          "id": "b7c3388b-d7b8-492a-8ee8-7e4674e070f7"
+        },
+        {
+          "id": "60036951-20e9-4f82-ba74-286f55efb5af"
+        },
+        {
+          "id": "87949953-043c-4223-b498-5ce08a25b76b"
+        },
+        {
+          "id": "7db856d6-fdfc-495e-8c03-46d6a3b7402e"
+        }
+      ]
+    },
+    {
+      "iso3": "ATA",
+      "old_slug": "geoboundaries-admin-boundaries-for-antarctica",
+      "new_slug": "ata-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "473d0957-7f55-4e86-9de5-aa745004762a",
+      "resources": [
+        {
+          "id": "96377b10-de1f-46b0-9a76-6fa7c6b2ca97"
+        },
+        {
+          "id": "5d5f33ed-0453-402a-a7df-c027ef86357b"
+        },
+        {
+          "id": "9cfbc9bc-027e-4a7e-895f-a43152c353fe"
+        },
+        {
+          "id": "434ced09-77b2-4430-8c28-23962ab41ba0"
+        }
+      ]
+    },
+    {
+      "iso3": "AZE",
+      "old_slug": "geoboundaries-admin-boundaries-for-azerbaijan",
+      "new_slug": "aze-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "89082791-c8da-40ba-aaf6-7ee0d654118f",
+      "resources": [
+        {
+          "id": "b46e4495-d46a-4b74-88a6-0d35360508e1"
+        },
+        {
+          "id": "0454ca03-b5e4-447a-9e30-a6a41e2b4dd0"
+        },
+        {
+          "id": "80e0fa7c-3ab7-4d35-a123-30fbed7665c6"
+        },
+        {
+          "id": "58d2c3aa-f537-42b5-a1ff-6ad52c787209"
+        },
+        {
+          "id": "ba58155a-bdd1-4dc6-baa6-219acff94d92"
+        },
+        {
+          "id": "dd3d6fef-26d4-4612-b084-a1aa11b657c6"
+        },
+        {
+          "id": "e462c94c-c76a-4274-9f19-d6d660e70030"
+        },
+        {
+          "id": "7850b0d3-f40f-4e89-9e10-6af2d7fc7cf8"
+        },
+        {
+          "id": "80151fc3-eca7-43f8-a775-a89a09148f5e"
+        },
+        {
+          "id": "7901f43a-3ff5-4875-a920-cd22dbfde12c"
+        },
+        {
+          "id": "18d9290b-224e-4025-bda7-f0d3eea5783b"
+        },
+        {
+          "id": "8f4223fc-2264-4050-a5c9-3f8666c6cd4e"
+        }
+      ]
+    },
+    {
+      "iso3": "BDI",
+      "old_slug": "geoboundaries-admin-boundaries-for-burundi",
+      "new_slug": "bdi-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "a45f9aa1-dd6f-44d2-a5b9-4d4690d16321",
+      "resources": [
+        {
+          "id": "56109fc1-790d-4fd9-87e9-da39ecbb7d93"
+        },
+        {
+          "id": "7a0857f2-4e1c-499c-927c-c7a7b28c2af8"
+        },
+        {
+          "id": "cc56a577-09c3-47c9-9291-800f616eee00"
+        },
+        {
+          "id": "365be507-af24-43ae-afdc-afe1724426c9"
+        },
+        {
+          "id": "feb9a6a4-b3fa-4e90-814f-b55dcccb0a7a"
+        },
+        {
+          "id": "8c5e1ce8-eb0c-462f-bc5b-654873071ee1"
+        },
+        {
+          "id": "039c7b26-5946-4ff9-8877-1d18d504d9de"
+        },
+        {
+          "id": "c8b850b2-9fa2-4790-a108-eb623f3e6024"
+        },
+        {
+          "id": "dbc92775-6911-4b67-bd1f-d98fc5d13d38"
+        },
+        {
+          "id": "c2e3f616-7686-431a-b13a-8423dcbff09b"
+        },
+        {
+          "id": "ef6781fc-992e-4af3-a82d-5f9e7646ddda"
+        },
+        {
+          "id": "60a813a4-0ac1-4f9e-bd1e-620e69b66411"
+        },
+        {
+          "id": "e1d2bd74-909f-48d9-b3c8-b4fcf34a5177"
+        },
+        {
+          "id": "6d0017fe-4b05-4d0f-9633-5bfecb00657c"
+        },
+        {
+          "id": "c2e2a9b7-7087-4605-94e0-d5b520e22cd7"
+        },
+        {
+          "id": "166a864c-c40b-4156-a42b-29a304e8f150"
+        }
+      ]
+    },
+    {
+      "iso3": "BEN",
+      "old_slug": "geoboundaries-admin-boundaries-for-benin",
+      "new_slug": "ben-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "3fe08fc8-f4ac-4aa2-981c-7faa39ef343e",
+      "resources": [
+        {
+          "id": "6aec44b2-9a34-4424-bff3-0287df1fc0cb"
+        },
+        {
+          "id": "3f8d7297-69fa-44bc-aad4-f5eb4aa32e27"
+        },
+        {
+          "id": "f2c04c56-02e3-4419-800f-4385bbf5a501"
+        },
+        {
+          "id": "8fd88c3d-bd45-4699-92e2-595581adf6a4"
+        },
+        {
+          "id": "b599bcf5-72d3-4d77-a163-e58916305951"
+        },
+        {
+          "id": "65034fa3-d9a5-4a6b-b698-c6978feccac4"
+        },
+        {
+          "id": "466c4496-9382-4357-9bb4-2080c731c522"
+        },
+        {
+          "id": "e54e91ef-8f62-4264-9bbf-f7aba21832c6"
+        },
+        {
+          "id": "39cac41a-f878-4ee1-98d2-ae10a3f3eaa4"
+        },
+        {
+          "id": "52f5c3e0-e119-413e-8be6-5e4ae600244d"
+        },
+        {
+          "id": "98d067b8-42e5-4b7f-a512-fcd1fc28c434"
+        },
+        {
+          "id": "12f304a6-2fc6-45d1-9a73-fe34c8706a28"
+        },
+        {
+          "id": "c627f8b6-2bba-4c26-b1bc-f7f05bb5e515"
+        },
+        {
+          "id": "aa26e871-81fb-4907-a48b-0729b73f9ac9"
+        },
+        {
+          "id": "e1bbc59e-0e3e-4c3b-bc6a-99e52cb03042"
+        },
+        {
+          "id": "00fa1795-1bc7-4a88-99a2-a99c9d340b67"
+        }
+      ]
+    },
+    {
+      "iso3": "BFA",
+      "old_slug": "geoboundaries-admin-boundaries-for-burkina-faso",
+      "new_slug": "bfa-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "9050dfb9-80ff-4a62-93c1-9a0ffe649e73",
+      "resources": [
+        {
+          "id": "112f567d-4c1d-4673-a4c8-56dacc18ab2b"
+        },
+        {
+          "id": "029684de-f9ed-460e-be5c-bd405b9abef4"
+        },
+        {
+          "id": "fbcfd6e3-9401-46f3-a1ea-bb5b2178f477"
+        },
+        {
+          "id": "24c7440e-81b8-4831-8ba1-c82e469b25f7"
+        },
+        {
+          "id": "8f304ee7-d4c3-4a83-9d8a-eb2214255116"
+        },
+        {
+          "id": "416abe71-22e3-4082-b80e-9f8a9218c307"
+        },
+        {
+          "id": "af11589b-6e30-4cfa-b8b6-f4f9979aba39"
+        },
+        {
+          "id": "774db546-6af1-434b-b82e-113df4ccb5a7"
+        },
+        {
+          "id": "0762ad15-07b9-49ae-ae6d-ea069c3b791f"
+        },
+        {
+          "id": "6cdee77b-a132-4b29-96b1-58034b5e2880"
+        },
+        {
+          "id": "f9974e3e-9a77-4027-9652-55de68935b9c"
+        },
+        {
+          "id": "e002daca-8eec-4f93-8954-696bafcdded8"
+        },
+        {
+          "id": "458af8d1-cc0e-41f2-9c7f-56829e22b05a"
+        },
+        {
+          "id": "73f27db6-8412-4167-9ae0-166dddbc1c07"
+        },
+        {
+          "id": "3e7d32ad-56b8-4fa8-a80e-2af5abfb203d"
+        },
+        {
+          "id": "6dc52686-07f7-46c1-bee7-d4b193c36e2b"
+        }
+      ]
+    },
+    {
+      "iso3": "BGD",
+      "old_slug": "geoboundaries-admin-boundaries-for-bangladesh",
+      "new_slug": "bgd-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "8773bbaa-7d4e-4d9a-9e67-4714fd08fd76",
+      "resources": [
+        {
+          "id": "c0b02351-3f87-4f20-bacc-13a421796d14"
+        },
+        {
+          "id": "93b85a71-d935-4aa2-9114-a0b049da7450"
+        },
+        {
+          "id": "e8ea56d9-f338-4c2f-9d0b-e87c71753c7e"
+        },
+        {
+          "id": "3061b1bd-b180-4a03-93c5-049c419bb771"
+        },
+        {
+          "id": "133ae77a-c998-4bd2-b47a-8f7aa669f35e"
+        },
+        {
+          "id": "68061c10-8f24-4c77-8746-c1d985794df4"
+        },
+        {
+          "id": "e4767146-4ef6-4bc7-bb6b-de5804579f52"
+        },
+        {
+          "id": "98cf08ea-dfdf-461f-b4b4-e652291e770d"
+        },
+        {
+          "id": "6c0dc233-85cb-4c2d-95f1-11e4e70007ed"
+        },
+        {
+          "id": "8870c225-038c-4a59-a02b-ceef0ca663b7"
+        },
+        {
+          "id": "c3f1bacd-5d31-43d9-a546-17c3e870fb8f"
+        },
+        {
+          "id": "c846a3fb-b846-45da-b1af-0cf1cb3760f8"
+        },
+        {
+          "id": "a6ccb8ed-e520-437e-842f-7b0251fdd266"
+        },
+        {
+          "id": "36fa0e0b-e2e7-4877-a588-9802d67e89ee"
+        },
+        {
+          "id": "cec09698-9d22-4009-a12e-54905600957c"
+        },
+        {
+          "id": "555900a9-2894-4962-b947-8d6ecbc67f3e"
+        },
+        {
+          "id": "ec2ff4b7-ebf2-4d40-9c76-030970d81bc0"
+        },
+        {
+          "id": "0f77272a-7d8d-4eab-8fff-3154a0bec098"
+        },
+        {
+          "id": "ed3ae4e0-29c4-44c6-942a-af77a84f9ede"
+        },
+        {
+          "id": "6641aeb3-ec09-4c5d-a966-1371934a09ef"
+        }
+      ]
+    },
+    {
+      "iso3": "BGR",
+      "old_slug": "geoboundaries-admin-boundaries-for-bulgaria",
+      "new_slug": "bgr-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "6dc01db2-92f1-4617-a314-5f17b710abc3",
+      "resources": [
+        {
+          "id": "d7b7c815-bf9a-4cd2-aee6-fa479c3d73b2"
+        },
+        {
+          "id": "b32cf3c0-7d1e-4c40-83e6-c0c7cbea52be"
+        },
+        {
+          "id": "4a7f452c-c856-489e-8b22-a67f80897ad3"
+        },
+        {
+          "id": "bf4260ee-ec5a-47e0-891c-d69d8b882a1f"
+        },
+        {
+          "id": "95c02e6d-6b13-455c-aeb9-a1382833004b"
+        },
+        {
+          "id": "abff8a00-6f2a-4a8d-a5a5-28fe27907856"
+        },
+        {
+          "id": "d33a2e28-ab55-4132-aa7a-3ac8f9126af0"
+        },
+        {
+          "id": "cd293cee-ddb7-4a05-9f35-910b926db253"
+        },
+        {
+          "id": "f606a930-31a0-43a8-bd37-a825fb26a780"
+        },
+        {
+          "id": "30be7611-e0fb-4955-813d-cfbe696ada76"
+        },
+        {
+          "id": "c61d8951-7d24-4a09-8895-1eae18209722"
+        },
+        {
+          "id": "f3c1cbe5-c712-407e-af46-83938b21b00c"
+        }
+      ]
+    },
+    {
+      "iso3": "BIH",
+      "old_slug": "geoboundaries-admin-boundaries-for-bosnia-and-herzegovina",
+      "new_slug": "bih-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "2bcb8d66-7872-4c46-88a2-d5506512c0ab",
+      "resources": [
+        {
+          "id": "1c7ebd00-de27-4ca0-bc85-341f3992593a"
+        },
+        {
+          "id": "5506e097-ec84-4c14-8741-65bd1800aae4"
+        },
+        {
+          "id": "1d89d5e3-a10a-447d-acd6-0aa578ddd725"
+        },
+        {
+          "id": "09770c94-bf18-4c40-9678-fb8fafcddfb0"
+        },
+        {
+          "id": "65565eb6-5c8e-4451-90d6-26a23a3eecbb"
+        },
+        {
+          "id": "6580590b-fa4d-419d-aa0d-7e5320a2dd70"
+        },
+        {
+          "id": "94cf6ae9-68d5-428d-b5e1-0339d865e893"
+        },
+        {
+          "id": "94dfe707-c4c9-468f-b337-d371aa946444"
+        },
+        {
+          "id": "4d669a83-3c38-4c0d-b473-d18c37b26f2e"
+        },
+        {
+          "id": "216ba2de-39be-452d-805f-65d2810b5f7d"
+        },
+        {
+          "id": "fb2ff84d-2318-4324-ab36-05a9d2a73ac1"
+        },
+        {
+          "id": "a0608159-596b-494f-ba00-44dc6e8d955e"
+        },
+        {
+          "id": "47bf8db7-a3ca-4f8f-8ffe-7e22f6f71f0c"
+        },
+        {
+          "id": "fdad6362-1353-4c56-b4af-20757f2d5b9e"
+        },
+        {
+          "id": "b7a3c0dc-7056-4bff-b5c7-0b81091f16ce"
+        },
+        {
+          "id": "fcdf8f0f-b64d-4629-8d77-40da6698a422"
+        }
+      ]
+    },
+    {
+      "iso3": "BLR",
+      "old_slug": "geoboundaries-admin-boundaries-for-belarus",
+      "new_slug": "blr-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "85b86634-81bb-482c-abd7-a831d843bb2d",
+      "resources": [
+        {
+          "id": "e4cef3d5-0cb7-4514-9093-e6202082130f"
+        },
+        {
+          "id": "15300525-ed7e-4a5d-a94d-90d47bd6a448"
+        },
+        {
+          "id": "e2d61394-052d-4141-ad5d-8e296db0fb41"
+        },
+        {
+          "id": "c06f766f-9305-49d7-9da9-a9ed50054bf6"
+        },
+        {
+          "id": "c09b7180-3d2a-4ffd-8d8f-053915975f32"
+        },
+        {
+          "id": "5dcce8af-4a89-4370-b470-754b33da2f69"
+        },
+        {
+          "id": "d55db1e0-81d6-4db8-a8f2-c31da2e09a40"
+        },
+        {
+          "id": "cb22599e-254a-4d8d-b263-b180520486e1"
+        },
+        {
+          "id": "3d617478-c32c-4245-95f5-f43dd0fe7913"
+        },
+        {
+          "id": "1fdee8f7-06f3-412c-b1a4-abd96d2aab89"
+        },
+        {
+          "id": "9943878e-6c34-475d-8a65-9bd2e0be0f8a"
+        },
+        {
+          "id": "b7e8dc1a-5761-4202-9338-26b158d3d5c3"
+        }
+      ]
+    },
+    {
+      "iso3": "BLZ",
+      "old_slug": "geoboundaries-admin-boundaries-for-belize",
+      "new_slug": "blz-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "6110bb8d-7679-4771-9713-231360edfb75",
+      "resources": [
+        {
+          "id": "ff4c807d-4f63-4fb7-a810-beb9caabd533"
+        },
+        {
+          "id": "75f26d8f-119d-4572-92f2-d8baec51c230"
+        },
+        {
+          "id": "3b85f596-e7c7-4286-bba8-a1a09ea76e87"
+        },
+        {
+          "id": "f9ad774e-9143-4640-98d5-e45fb5f39ce2"
+        },
+        {
+          "id": "e86e97c9-25ec-441b-bf08-d952b83046de"
+        },
+        {
+          "id": "19443d5b-307f-476a-9de0-9bf0746a665f"
+        },
+        {
+          "id": "eea1b2ff-df91-46bb-aec7-d335cc365118"
+        },
+        {
+          "id": "27b838c0-e2bb-4872-979e-01206b784f21"
+        },
+        {
+          "id": "8bd43bbc-c136-47a7-84af-710b8d946e95"
+        },
+        {
+          "id": "a99332e2-31f7-4fe9-9501-55040158a8da"
+        },
+        {
+          "id": "57302120-6919-4568-9d36-eb96a5f97d18"
+        },
+        {
+          "id": "c114fc40-54ea-4010-96eb-128c3dfcc74f"
+        }
+      ]
+    },
+    {
+      "iso3": "BOL",
+      "old_slug": "geoboundaries-admin-boundaries-for-bolivia-plurinational-state-of",
+      "new_slug": "bol-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "281701c7-3fde-4cd1-b6c1-ad3e13a11c56",
+      "resources": [
+        {
+          "id": "cd41f572-d4cc-4777-a17c-294ed59c313f"
+        },
+        {
+          "id": "431a652d-9adf-46cb-b548-260efffa12d1"
+        },
+        {
+          "id": "2adb7dd5-246f-42a4-a234-8e81ee210a6b"
+        },
+        {
+          "id": "b6be3161-078d-4feb-8991-c5d3260d32b8"
+        },
+        {
+          "id": "b77952ac-a8b5-47fd-bb9a-4da10424d209"
+        },
+        {
+          "id": "3350d593-4961-42f9-b599-595463dc71b2"
+        },
+        {
+          "id": "c053a763-5150-4003-98dd-cff26f8ea6c0"
+        },
+        {
+          "id": "3eb8f165-457b-41cf-ac95-64ef2447ba5c"
+        },
+        {
+          "id": "0015556f-2ddb-43a3-bf3f-1f8184b796fe"
+        },
+        {
+          "id": "7cafeb2c-9d40-40fa-883a-6015262122fc"
+        },
+        {
+          "id": "4e801bf5-13be-4168-a4a6-59cbe4abe93f"
+        },
+        {
+          "id": "508ff1e6-627f-428d-a01b-78615b5394c9"
+        },
+        {
+          "id": "1b5985f2-d686-4384-ace0-4f2af186500c"
+        },
+        {
+          "id": "56e66c46-50b7-49c0-b6c0-d2fb01c9f9e0"
+        },
+        {
+          "id": "1569d535-063f-4316-bf22-5f9b4da3c51f"
+        },
+        {
+          "id": "d0d19a4d-a334-4876-a2bd-faa4a6b6f696"
+        }
+      ]
+    },
+    {
+      "iso3": "BRA",
+      "old_slug": "geoboundaries-admin-boundaries-for-brazil",
+      "new_slug": "bra-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "60490ae7-44e6-44f3-b0f4-e11442aac24e",
+      "resources": [
+        {
+          "id": "4d6b1e7d-e643-43ad-918c-af097e84f209"
+        },
+        {
+          "id": "bd8a7ee5-1c15-455e-9138-a9d4fcb3f52c"
+        },
+        {
+          "id": "dc4fe2f3-b12e-46c4-9180-36f4c0169ad0"
+        },
+        {
+          "id": "d51d5c76-5b02-4491-a5f9-6e620264be19"
+        },
+        {
+          "id": "b354b4e4-9bfd-4228-bd82-a877a2b96cf6"
+        },
+        {
+          "id": "61d5b726-48b4-4e54-afa3-111893fb1143"
+        },
+        {
+          "id": "69f8dfa0-b643-470a-b6ce-0dc6380b7193"
+        },
+        {
+          "id": "4e1cb84a-0e84-4565-8278-d297a0237edf"
+        },
+        {
+          "id": "6ee0a6a3-e510-40ee-9336-eed9fd298aa8"
+        },
+        {
+          "id": "51158788-59bc-49b1-8525-125e66e58252"
+        },
+        {
+          "id": "6596d0b5-0b01-4a7b-98ab-7644a85e4690"
+        },
+        {
+          "id": "e2c6ed1c-e676-44bc-b16b-183c25765bcf"
+        }
+      ]
+    },
+    {
+      "iso3": "BTN",
+      "old_slug": "geoboundaries-admin-boundaries-for-bhutan",
+      "new_slug": "btn-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "f2ac7046-b117-4347-8508-6f5dcdec211f",
+      "resources": [
+        {
+          "id": "ab1ec400-9d4a-42de-bb38-962888d8a65a"
+        },
+        {
+          "id": "2211ff20-5f00-4b63-9398-d289f55758d5"
+        },
+        {
+          "id": "07389474-61e3-4a02-891e-cfc662ce0731"
+        },
+        {
+          "id": "15f15c34-bf6b-4df6-8c6c-d35cdd9f6b1c"
+        },
+        {
+          "id": "234e4e45-e5da-4eeb-8dd6-9b694bff1b60"
+        },
+        {
+          "id": "286dd502-22ac-4c61-8063-176db336b413"
+        },
+        {
+          "id": "d67eaa53-caa0-47f5-bd65-2d0b9200c0bc"
+        },
+        {
+          "id": "b9315ad3-46fb-4d2c-b050-f7fff0989488"
+        },
+        {
+          "id": "71746143-2fe4-4cdf-acd5-98f86e03cd59"
+        },
+        {
+          "id": "140f16a6-c0d1-4df1-bafd-c91d950f4f89"
+        },
+        {
+          "id": "4ff5886e-246f-48f9-8695-9703671d85bc"
+        },
+        {
+          "id": "5fe9ff70-b6ec-4815-8a9c-5ee6dbae0eef"
+        }
+      ]
+    },
+    {
+      "iso3": "BWA",
+      "old_slug": "geoboundaries-admin-boundaries-for-botswana",
+      "new_slug": "bwa-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "39683f40-2741-4779-9137-d17e100f079d",
+      "resources": [
+        {
+          "id": "cf62d7a8-3f5d-4cbc-8e5b-8ba8f7a816e2"
+        },
+        {
+          "id": "f33a41d2-feda-4194-a06b-03fcdd216746"
+        },
+        {
+          "id": "9dc838e6-1e0f-4fd3-8f20-e9f3422b37fa"
+        },
+        {
+          "id": "a053cd51-4c9f-44f8-8579-e02566a94f90"
+        },
+        {
+          "id": "db5e249e-bb31-49bd-b681-c4708b1f4d67"
+        },
+        {
+          "id": "162246f7-824a-4a83-a6a8-8319f603a91e"
+        },
+        {
+          "id": "f73cf62c-a578-444d-8323-b844e83cda0d"
+        },
+        {
+          "id": "ce23fde9-afdb-4ecb-9142-cd0ffc38bf3d"
+        },
+        {
+          "id": "1825b4ce-7a91-48bc-8ec1-7516e69c91cb"
+        },
+        {
+          "id": "d7dfadc5-449f-45c5-a57b-029050a7c2b9"
+        },
+        {
+          "id": "4a10f53d-0018-46fd-90a1-a15e3c4d536c"
+        },
+        {
+          "id": "37cf88a2-20b1-4da5-8eb7-2227d4fb4fb2"
+        }
+      ]
+    },
+    {
+      "iso3": "CAF",
+      "old_slug": "geoboundaries-admin-boundaries-for-central-african-republic",
+      "new_slug": "caf-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "6265c09c-96dd-4034-a4d2-7b2dfd5f4db7",
+      "resources": [
+        {
+          "id": "ad7ce8e8-32e7-42fd-83f6-d369b66caaff"
+        },
+        {
+          "id": "4dd596bb-0c85-45c0-accf-6f92702334a6"
+        },
+        {
+          "id": "d11e2b9a-bbba-4b35-9d88-f80bb409596b"
+        },
+        {
+          "id": "f69d32d0-ed70-4559-a27c-abb521d89b9b"
+        },
+        {
+          "id": "487ce303-25b4-40af-875c-6579b17f710d"
+        },
+        {
+          "id": "0e711c1f-3b40-439f-a38c-c35c676a3e17"
+        },
+        {
+          "id": "c6cb684c-5eb7-4566-903a-121d6f04440b"
+        },
+        {
+          "id": "6525399c-eacc-40a1-a260-4eee18aaa7ef"
+        },
+        {
+          "id": "503fa557-0839-4f10-be5b-2fd9e225fd7e"
+        },
+        {
+          "id": "7ff4e72e-ea64-49f1-9008-1b67319e2164"
+        },
+        {
+          "id": "09b21f12-5905-4e3a-bcb1-d560aea89575"
+        },
+        {
+          "id": "68944184-6fbb-464a-9a20-9be2f0624710"
+        },
+        {
+          "id": "a4e9ca06-8779-4288-9fd9-d36cfad728b5"
+        },
+        {
+          "id": "ef82bb59-9a5e-46bc-bb4a-84e654190e02"
+        },
+        {
+          "id": "0cc26f5d-613e-4da6-8345-7a6012a2c893"
+        },
+        {
+          "id": "31ef42db-4d15-465a-8a26-277dbd26291f"
+        },
+        {
+          "id": "b4ee8b4d-8c90-4a4b-9bf7-9afee85fe13a"
+        },
+        {
+          "id": "40c8c018-fb20-42f4-bf6d-ddcf7727d738"
+        },
+        {
+          "id": "efeb49c4-1d5b-407b-842a-33c7f74b3c3e"
+        },
+        {
+          "id": "163ea1d7-f5d8-49bb-96af-14d3ece30ca8"
+        }
+      ]
+    },
+    {
+      "iso3": "CHN",
+      "old_slug": "geoboundaries-admin-boundaries-for-china",
+      "new_slug": "chn-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "70e47c80-9dd7-4786-bb23-dddf710d792f",
+      "resources": [
+        {
+          "id": "f3dee1c8-d6e8-4c50-b442-a2c539d754d0"
+        },
+        {
+          "id": "e5763856-3659-4614-ae3e-a216f883a4a2"
+        },
+        {
+          "id": "8cbfa894-5dc4-4ea0-911a-2b9d26e59091"
+        },
+        {
+          "id": "09977b4a-bafb-4763-a4ab-e94600d2e0b4"
+        },
+        {
+          "id": "6367de8d-d4ef-4452-8b9b-3edd67eae324"
+        },
+        {
+          "id": "01deb18d-d8f3-49b6-a41c-14c772f2057c"
+        },
+        {
+          "id": "e9b05f5b-fe4e-420d-a468-e50cc5d53338"
+        },
+        {
+          "id": "eb7698b9-f879-43f0-bd8b-e8f8ef04e48c"
+        },
+        {
+          "id": "937ea237-6a9c-46bf-bfb4-cd1ae71feb80"
+        },
+        {
+          "id": "d92747b3-184e-4691-b4b8-8ec954e4c584"
+        },
+        {
+          "id": "08241267-0be4-4850-8bc4-e910cae33972"
+        },
+        {
+          "id": "ec0c4235-7534-4f31-99f3-90ce5442b2b8"
+        },
+        {
+          "id": "bb2bb8b4-c882-4eb0-93e8-f0ed0e26b740"
+        },
+        {
+          "id": "7fb5d16a-2c30-4e7c-a67f-8f099f4d8263"
+        },
+        {
+          "id": "70af7f61-c7ed-4bd4-b8c7-9e23f7ce3fb2"
+        },
+        {
+          "id": "4f59ec80-a31f-45bd-b927-0700d30bdf14"
+        }
+      ]
+    },
+    {
+      "iso3": "CIV",
+      "old_slug": "geoboundaries-admin-boundaries-for-cote-d-ivoire",
+      "new_slug": "civ-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "2af1d88a-3a97-4d9d-b649-7b74e69985a1",
+      "resources": [
+        {
+          "id": "b129bd60-69a7-45b1-af55-6b2a256d9838"
+        },
+        {
+          "id": "050ed724-e1f2-4949-a15d-e28000585d1a"
+        },
+        {
+          "id": "62b4d635-c588-424c-990b-b71f930ef878"
+        },
+        {
+          "id": "10d9e72d-ef16-4647-bc9e-3d2875d80d2b"
+        },
+        {
+          "id": "67e6fd94-32a4-4a61-82d3-1c9f81c94d60"
+        },
+        {
+          "id": "6010aa8c-949c-4f7b-a1cb-5ab8fff71c2a"
+        },
+        {
+          "id": "0923bb75-13b1-49a3-b210-3300da325ed4"
+        },
+        {
+          "id": "c1dccea4-8f83-407e-9513-1fbdfa6b1b79"
+        },
+        {
+          "id": "dbc392df-6338-44b9-b4f7-cb106457ff27"
+        },
+        {
+          "id": "476f4979-942b-4c92-a73a-31c3c7ff5006"
+        },
+        {
+          "id": "e7d596ee-4d2e-4dfd-b5f2-25aa6eeb06f4"
+        },
+        {
+          "id": "00342049-3fc4-4077-87f0-5769d1acafb2"
+        },
+        {
+          "id": "1573ffb3-a56e-408b-bdf8-f7e6193c3fc0"
+        },
+        {
+          "id": "e45edaa5-691d-4e92-9cca-1a3ec5d000e9"
+        },
+        {
+          "id": "e0992ebc-a0b9-4b61-bcb5-25de494663ec"
+        },
+        {
+          "id": "3a7b098c-53c7-4d39-8a17-51740995dbdf"
+        }
+      ]
+    },
+    {
+      "iso3": "CMR",
+      "old_slug": "geoboundaries-admin-boundaries-for-cameroon",
+      "new_slug": "cmr-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "59c145a6-7ede-4021-96b0-6aff58296d34",
+      "resources": [
+        {
+          "id": "865c538b-3bac-452d-820a-9f6a5be7dd0f"
+        },
+        {
+          "id": "971c84fb-5fbb-43fa-8e38-7d69109da1f6"
+        },
+        {
+          "id": "f032e439-227c-4d1f-a163-aa832b5c1c3a"
+        },
+        {
+          "id": "d2af6be7-fcba-481f-bfa7-7ecc36c3b587"
+        },
+        {
+          "id": "73f784fa-df61-4764-bdc2-e0fe9c361df6"
+        },
+        {
+          "id": "59d014fd-c8d8-4ef0-80df-f23ee4733dba"
+        },
+        {
+          "id": "acb0bd75-79cd-40d5-b0d2-6bbd9ee86293"
+        },
+        {
+          "id": "bc891de0-42f9-4e33-9219-eb0657339c04"
+        },
+        {
+          "id": "085471f7-a5a8-43a4-9360-dcb843f7495f"
+        },
+        {
+          "id": "4330c229-de2b-4e69-a853-f48764a4bdeb"
+        },
+        {
+          "id": "2835d7b4-f122-40f3-b9a1-b21d986c5dca"
+        },
+        {
+          "id": "86c6d1a9-9f25-4430-a722-5b97e8751ddf"
+        },
+        {
+          "id": "9a8db59f-9011-4dde-9586-02f5bc27c93f"
+        },
+        {
+          "id": "3104e70e-5085-4bb6-ad26-f1420479aa6c"
+        },
+        {
+          "id": "55d72e7d-65ba-444e-bbe0-c86a3a3d482d"
+        },
+        {
+          "id": "991d0575-c5a8-45d9-bbe8-480da33b2ae8"
+        }
+      ]
+    },
+    {
+      "iso3": "COD",
+      "old_slug": "geoboundaries-admin-boundaries-for-democratic-republic-of-the-congo",
+      "new_slug": "cod-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "cb333e8a-aaac-49c7-8bd2-b795c3a586c5",
+      "resources": [
+        {
+          "id": "9005202b-191c-4f68-b942-cf68e001d6bf"
+        },
+        {
+          "id": "a0b5baa4-274e-4fc0-bd8b-671918b87a73"
+        },
+        {
+          "id": "698bfbfe-78fb-477f-ab0f-e039ef6d9ab4"
+        },
+        {
+          "id": "a6723d04-be7e-47ed-a51f-6ba801465432"
+        },
+        {
+          "id": "dab8b0ff-964e-4480-b715-7f3592ab360a"
+        },
+        {
+          "id": "97c48a5b-921a-4a7e-9299-8edfcbc7a82b"
+        },
+        {
+          "id": "8de2d2ae-2d1b-446f-9e23-55ddfb69b1b0"
+        },
+        {
+          "id": "6fac67c2-6e5d-46a8-8014-7cf9776ec31b"
+        },
+        {
+          "id": "8eb7ce52-d313-4ca0-ab91-3bd4e22b2b98"
+        },
+        {
+          "id": "14526c81-a422-4b52-becb-56358c314306"
+        },
+        {
+          "id": "fe1e4ab9-9a79-4ce0-b2f2-9cc47bfd0825"
+        },
+        {
+          "id": "0bc7b83c-249c-482d-afa1-976a6f32e435"
+        }
+      ]
+    },
+    {
+      "iso3": "COG",
+      "old_slug": "geoboundaries-admin-boundaries-for-congo",
+      "new_slug": "cog-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "cd1d8b20-c11f-4703-baec-710d43a547e5",
+      "resources": [
+        {
+          "id": "2098ddc3-38d7-4c2d-9731-01c29c2b3e5a"
+        },
+        {
+          "id": "49851073-513c-4de5-a30c-7cb6632b8b4f"
+        },
+        {
+          "id": "561fe1fe-52b9-42c6-9c6b-cd833d5aeec9"
+        },
+        {
+          "id": "c5e91ed8-eb70-4762-9a95-b891e0f5b8c3"
+        },
+        {
+          "id": "99e33f13-eb15-4403-a61c-e7680bf8cd19"
+        },
+        {
+          "id": "ac96311a-2ff3-4e5b-958c-70b8949c4925"
+        },
+        {
+          "id": "3b747544-00ed-48c1-8396-139dcc252059"
+        },
+        {
+          "id": "242f673f-c011-4a55-b6e7-4eefbedd0a0f"
+        },
+        {
+          "id": "7f8a42df-8edf-4c3a-959c-b4ef9fcec860"
+        },
+        {
+          "id": "a2645f2d-1c16-44ee-a74b-47480c48cdd3"
+        },
+        {
+          "id": "430c4202-5dbd-43e3-b7bd-7e9d97e94bf8"
+        },
+        {
+          "id": "95e92df4-c772-4da5-ac1c-093bd80ed22e"
+        }
+      ]
+    },
+    {
+      "iso3": "COL",
+      "old_slug": "geoboundaries-admin-boundaries-for-colombia",
+      "new_slug": "col-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "5e95a746-7af0-4eec-a818-ec75f87cde6d",
+      "resources": [
+        {
+          "id": "adddf017-3784-4ee1-b648-9a57c67051c0"
+        },
+        {
+          "id": "51154edc-2b6a-4848-a9ac-bd2aee26dba3"
+        },
+        {
+          "id": "4d9d74d3-372a-42bb-8888-6b9721a5729e"
+        },
+        {
+          "id": "88742078-de7d-42b9-b332-2a924a542426"
+        },
+        {
+          "id": "2168373f-7b55-4f25-b32a-2f904de82f11"
+        },
+        {
+          "id": "c621bcab-ce97-42bb-96f3-15c3507a1f53"
+        },
+        {
+          "id": "516564af-7533-47f8-9f4b-37548a64bc6a"
+        },
+        {
+          "id": "9435472e-d2e9-4390-a51c-0c5862ae4ea2"
+        },
+        {
+          "id": "03b59556-a193-467b-a235-f17a6e9f2191"
+        },
+        {
+          "id": "81281c00-e083-4d53-a7d9-a3053330345f"
+        },
+        {
+          "id": "65925b22-e883-4b35-b5ca-0f5e87f3215b"
+        },
+        {
+          "id": "5eb255aa-9df6-47a0-abba-201d73e50a42"
+        }
+      ]
+    },
+    {
+      "iso3": "COM",
+      "old_slug": "geoboundaries-admin-boundaries-for-comoros",
+      "new_slug": "com-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "bda1adea-cf4f-4e5e-b0d3-d07fabe79cae",
+      "resources": [
+        {
+          "id": "61411eb2-be6e-47f2-a07b-ba270a6f2553"
+        },
+        {
+          "id": "95e53e8c-3cb3-4db6-b012-c4e6c5838ead"
+        },
+        {
+          "id": "a4a1fcde-45cf-45b4-a5e1-701cafc6ee9c"
+        },
+        {
+          "id": "cc5c62fb-ac3f-48da-a732-a1a4386cee7b"
+        },
+        {
+          "id": "1d0c5137-7004-4e7a-a91e-9053f5f6fde6"
+        },
+        {
+          "id": "7f0a2ffe-ea2d-44c6-b116-2daa8cbbb47f"
+        },
+        {
+          "id": "b7d7afbc-7d65-47c7-9ced-a94a28ba12de"
+        },
+        {
+          "id": "74ce8dbd-4269-4f57-9648-11a50510df52"
+        },
+        {
+          "id": "3302ee0b-1d04-40df-97e3-392a7f08d5bb"
+        },
+        {
+          "id": "69fff9c7-67bf-4c7e-830b-ca7ace2c714a"
+        },
+        {
+          "id": "ee5c766e-94b6-4466-b56f-684c7c96e0dc"
+        },
+        {
+          "id": "641a9f1d-d02c-4eaa-9baa-e6bf2c433b2d"
+        },
+        {
+          "id": "99067d19-1e3c-4ad0-b820-46a4acbc1eb1"
+        },
+        {
+          "id": "e63ca107-a00e-48ed-90ea-4158b9cdcc4c"
+        },
+        {
+          "id": "92bf580b-2042-43a2-959b-cb79331e2ff1"
+        },
+        {
+          "id": "67aa400c-be99-4443-915d-e36b0b21b379"
+        }
+      ]
+    },
+    {
+      "iso3": "CPV",
+      "old_slug": "geoboundaries-admin-boundaries-for-cabo-verde",
+      "new_slug": "cpv-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "78222ecc-93ee-49ac-9145-203831acef05",
+      "resources": [
+        {
+          "id": "ddb2e0e6-c54a-434b-850a-35d8cc6f09c1"
+        },
+        {
+          "id": "0ade4b88-c39e-4b51-a6e0-0aacb0b3136f"
+        },
+        {
+          "id": "901e3b64-90f9-4bd0-b7ec-3d3c2215ba62"
+        },
+        {
+          "id": "a18b4d35-8383-4e43-ba1c-f585820127ab"
+        },
+        {
+          "id": "70889bd5-0516-4871-aac7-ff936ca64291"
+        },
+        {
+          "id": "912a4735-3f9c-4596-a20c-b08c75b682e5"
+        },
+        {
+          "id": "68554491-eed0-4aa4-b6f0-e4f3a0b653df"
+        },
+        {
+          "id": "65a87bd5-5d55-4188-939d-8421e9a802f6"
+        },
+        {
+          "id": "007ea4e0-b232-48e1-9cd4-15ac1121f4ca"
+        },
+        {
+          "id": "3101dfd2-f29e-4b5d-9dc0-538081dce2d2"
+        },
+        {
+          "id": "f631014b-a99a-4183-982f-03cb9eca587d"
+        },
+        {
+          "id": "3aa8a222-df55-49e1-b0ca-c039fa063bc2"
+        }
+      ]
+    },
+    {
+      "iso3": "CRI",
+      "old_slug": "geoboundaries-admin-boundaries-for-costa-rica",
+      "new_slug": "cri-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "b851e9b8-ac30-4679-9db3-fdb4bb0904c8",
+      "resources": [
+        {
+          "id": "e43958f0-c02c-4fa7-9730-a365f22d4b8e"
+        },
+        {
+          "id": "ec71ed81-7400-43a4-8bfa-7a4fd5ac6c7e"
+        },
+        {
+          "id": "2625af32-d491-47f2-acbc-d5d11f659118"
+        },
+        {
+          "id": "072d2f2e-ad99-434e-87ac-f49e5fe37485"
+        },
+        {
+          "id": "086f94eb-013a-4852-a330-046cb8a290ec"
+        },
+        {
+          "id": "b0f66d86-4164-4c19-85e1-7c4b516b62e5"
+        },
+        {
+          "id": "ce2dc6ca-e33c-4c16-bd28-c798d5f72e20"
+        },
+        {
+          "id": "05462e82-6d10-4148-bce8-a95cb0e3d779"
+        },
+        {
+          "id": "8aff395a-683b-4e3c-a7fb-2067e699c775"
+        },
+        {
+          "id": "01d80e15-1e1a-4ff5-86dd-0bd637fdacdc"
+        },
+        {
+          "id": "2e0e120d-9046-4e89-8012-4eb4ba27e376"
+        },
+        {
+          "id": "c61c0a15-0042-4d21-bb67-d31e3c7f5617"
+        },
+        {
+          "id": "13b9e41d-d5fc-4e38-91af-4a45f7c44945"
+        },
+        {
+          "id": "c3360ede-0af2-46c3-8a1b-d1347dce87fb"
+        },
+        {
+          "id": "98fe6552-2bf1-4095-95ba-b11a6d283299"
+        },
+        {
+          "id": "ede25b1a-2b8c-4545-b4f5-a81e3ef333a1"
+        }
+      ]
+    },
+    {
+      "iso3": "CUB",
+      "old_slug": "geoboundaries-admin-boundaries-for-cuba",
+      "new_slug": "cub-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "f8d1d3dd-e1d0-4505-a593-81d00b00d098",
+      "resources": [
+        {
+          "id": "f83921a4-e59d-439a-b630-e3ae983bb6e3"
+        },
+        {
+          "id": "9fb3b8d6-120a-477d-8a10-d09320989c4c"
+        },
+        {
+          "id": "b48be431-b6c1-4458-b0d4-f5d89b5cce05"
+        },
+        {
+          "id": "d61c1b20-4644-40bf-b9b0-9dd547669ceb"
+        },
+        {
+          "id": "69bf6edf-02fd-4c41-82f2-fd0f32872fa6"
+        },
+        {
+          "id": "a286b096-6caa-4077-9f7e-933c3e2c8dbd"
+        },
+        {
+          "id": "46d6aa8a-c519-4808-b0cd-5cfd96943cfb"
+        },
+        {
+          "id": "ed29741f-9161-4428-bb67-42929610b2f4"
+        },
+        {
+          "id": "e8a23a6d-31e8-47a6-99b0-6f7a55f51de0"
+        },
+        {
+          "id": "5bb52272-cf0b-4a0a-be1e-af020fd438c8"
+        },
+        {
+          "id": "d4e11eaf-3159-45a5-a08c-17603897f223"
+        },
+        {
+          "id": "888f417a-ca07-4255-8521-7b8514ed6368"
+        }
+      ]
+    },
+    {
+      "iso3": "DJI",
+      "old_slug": "geoboundaries-admin-boundaries-for-djibouti",
+      "new_slug": "dji-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "9eaa69c2-84b8-40db-ba94-179f54007925",
+      "resources": [
+        {
+          "id": "233abd25-2a8c-460e-9654-19115ff76b92"
+        },
+        {
+          "id": "570d1276-f467-4f35-b192-6304c47db33d"
+        },
+        {
+          "id": "18e780d2-8e19-4a2d-a095-fc4d816da843"
+        },
+        {
+          "id": "f6db1467-4945-4aea-9217-e5fbcbefda2d"
+        },
+        {
+          "id": "17975642-e4e2-4423-94fc-9a2e3552f58f"
+        },
+        {
+          "id": "995d2887-0fde-44e8-85a5-e2aad0844d21"
+        },
+        {
+          "id": "27f3bac3-62e1-46ff-b183-a1d465e449ab"
+        },
+        {
+          "id": "f9159d5b-18d5-4d49-82b2-5f41d074fa98"
+        },
+        {
+          "id": "d704f8e7-e22c-4d1a-aadb-a396c0b47d7d"
+        },
+        {
+          "id": "56b0b856-7018-4196-99a2-44a8eee424b1"
+        },
+        {
+          "id": "fb866282-744d-461b-9a8c-460ca07732a0"
+        },
+        {
+          "id": "9026c7e3-bb09-4803-9f90-2f65d670c14e"
+        }
+      ]
+    },
+    {
+      "iso3": "DMA",
+      "old_slug": "geoboundaries-admin-boundaries-for-dominica",
+      "new_slug": "dma-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "11c1863b-4b0c-4160-a610-f6600c9e4a26",
+      "resources": [
+        {
+          "id": "3f2d33a0-f7f4-4024-a219-5c98bd780ceb"
+        },
+        {
+          "id": "3eb92668-acbc-42d8-b196-5efd9daa0b9b"
+        },
+        {
+          "id": "cea2fc46-e4a6-4af9-acde-6f443ded00b3"
+        },
+        {
+          "id": "9fe36fe8-9711-447a-88bf-2efa3df734ae"
+        },
+        {
+          "id": "86612954-a622-492b-9468-78b8c9c59639"
+        },
+        {
+          "id": "f3ad1f4e-232e-4b91-9c97-5ac9486d45de"
+        },
+        {
+          "id": "f9a7e4a5-1edd-4f13-b71c-870d9af6d243"
+        },
+        {
+          "id": "59a73e4c-be74-4b15-82a6-f625daa44417"
+        }
+      ]
+    },
+    {
+      "iso3": "DOM",
+      "old_slug": "geoboundaries-admin-boundaries-for-dominican-republic",
+      "new_slug": "dom-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "5cf3cd38-8998-442e-b108-c77eaf2dabd1",
+      "resources": [
+        {
+          "id": "37416750-620b-4576-a75a-c7c00cdb7669"
+        },
+        {
+          "id": "bf38f262-2054-43dd-a866-0199ac33e94d"
+        },
+        {
+          "id": "6d74c220-44ca-4ac6-9966-9b3b15341eeb"
+        },
+        {
+          "id": "f67cb9d4-3719-448c-b7d3-c13eb0e61f07"
+        },
+        {
+          "id": "dcd5bbef-e9ff-4de5-8f16-4e15b5b8d88c"
+        },
+        {
+          "id": "5b163ce3-f940-4f07-b197-ffbd7c0104c8"
+        },
+        {
+          "id": "1dca6206-352d-4f23-a420-19a50a6f3801"
+        },
+        {
+          "id": "d1658ec9-8529-48d0-8442-29f16e263878"
+        },
+        {
+          "id": "fb2057da-eeda-4c30-9280-c1108ecd9744"
+        },
+        {
+          "id": "92b48ee6-0fae-45ef-b1c6-cca8b9ff8458"
+        },
+        {
+          "id": "5c1e18cc-1491-484d-a80f-1cc7e8b352b6"
+        },
+        {
+          "id": "ef4ea845-ae1b-4bfc-878a-929f6ebc2db0"
+        }
+      ]
+    },
+    {
+      "iso3": "DZA",
+      "old_slug": "geoboundaries-admin-boundaries-for-algeria",
+      "new_slug": "dza-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "b78aadc8-dca1-472e-8543-6b7396437129",
+      "resources": [
+        {
+          "id": "da9fe9c7-782f-44dc-a959-52acf7c52156"
+        },
+        {
+          "id": "857a2b07-bb33-40d2-9ae4-a43460c218d2"
+        },
+        {
+          "id": "4b8449fe-3b55-4e72-bbaa-eafe3a9f30da"
+        },
+        {
+          "id": "eb2a3b42-4fcb-40ab-9266-cb4539961aba"
+        },
+        {
+          "id": "65041d93-30f6-440a-a5a2-04d949de0687"
+        },
+        {
+          "id": "5785125e-abec-4a79-a248-18b2dea68134"
+        },
+        {
+          "id": "4bfa1607-ceb7-44f1-9dce-cee8584f827c"
+        },
+        {
+          "id": "01d14c9b-8206-4e68-bc66-bc71e8ee85b3"
+        },
+        {
+          "id": "0ead2158-15b7-4861-883a-1fb0e480c3cb"
+        },
+        {
+          "id": "4e217f9f-f121-4e3c-9fbe-460d1acb361c"
+        },
+        {
+          "id": "0605ff08-b784-416e-ac7a-9502894f3cae"
+        },
+        {
+          "id": "5b099b08-f1cf-4731-abd8-4c34aa276c09"
+        },
+        {
+          "id": "ab53785c-3170-4687-a355-e89d22e5bd04"
+        },
+        {
+          "id": "6f1e2760-48b1-4c50-8158-0ef3e3824c63"
+        },
+        {
+          "id": "48c1545f-cb64-469c-8b37-9b771e059571"
+        },
+        {
+          "id": "23ca90e4-5a29-4c2a-9306-ef24d122f5da"
+        }
+      ]
+    },
+    {
+      "iso3": "ECU",
+      "old_slug": "geoboundaries-admin-boundaries-for-ecuador",
+      "new_slug": "ecu-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "632bfc69-59c0-435e-9f2a-1de4fe0cdf0e",
+      "resources": [
+        {
+          "id": "3d592b5e-1fbb-45ae-9169-c51445079b2a"
+        },
+        {
+          "id": "8d48e47c-3d88-430d-bd56-05bd5dfc3255"
+        },
+        {
+          "id": "58356817-5876-4cc2-b8db-59a6a1ef98fd"
+        },
+        {
+          "id": "c99dc83c-6460-4e5b-b02d-36ae3f5b2183"
+        },
+        {
+          "id": "58424730-16de-4793-b4db-56c878d682e9"
+        },
+        {
+          "id": "24e97635-b72c-48a9-9768-1eabfaa649f8"
+        },
+        {
+          "id": "e2cd49fe-dcbd-4774-8724-251e1d3a788c"
+        },
+        {
+          "id": "a48d3f09-95cd-4339-bc9c-e43a6f297699"
+        },
+        {
+          "id": "7ab47a32-a785-477c-9b82-873051dd5b34"
+        },
+        {
+          "id": "4dafea63-d39c-458d-8b95-1ce13b4f571d"
+        },
+        {
+          "id": "06413532-a81b-439c-87e1-3e9158e35115"
+        },
+        {
+          "id": "8bba96eb-95fa-45ac-84e6-290134db18cc"
+        }
+      ]
+    },
+    {
+      "iso3": "EGY",
+      "old_slug": "geoboundaries-admin-boundaries-for-egypt",
+      "new_slug": "egy-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "d7a71252-5c9f-462e-b373-d9951cc3ff1e",
+      "resources": [
+        {
+          "id": "61ace7cb-a6d5-4ad3-846f-76012d446067"
+        },
+        {
+          "id": "07c8d7d6-bff6-41b2-afcb-0708ee3bea86"
+        },
+        {
+          "id": "29296a78-a7f4-433b-ad12-7a0d3dcaac19"
+        },
+        {
+          "id": "24b7b5b7-db43-4f13-9159-da705d365421"
+        },
+        {
+          "id": "614e4580-1d8f-4151-a730-9abb6b9427ea"
+        },
+        {
+          "id": "b433d0e6-ef3f-4657-bded-e12b00b66a64"
+        },
+        {
+          "id": "33a37903-bb03-4df2-a666-ca96a00e7dcb"
+        },
+        {
+          "id": "cda613e0-30df-4721-8804-cd9b2143dfde"
+        },
+        {
+          "id": "b6d963e0-04e6-49a1-b1c4-e04a00c2597a"
+        },
+        {
+          "id": "9c97bba5-f84c-48fc-95de-2152d596087a"
+        },
+        {
+          "id": "6355020c-d63a-4ea6-92b7-3b5ef4d47d7f"
+        },
+        {
+          "id": "920c7328-f6d1-4882-86f7-45e283cee521"
+        }
+      ]
+    },
+    {
+      "iso3": "ERI",
+      "old_slug": "geoboundaries-admin-boundaries-for-eritrea",
+      "new_slug": "eri-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "787c57e0-42dc-4384-9a73-f3456a6e03c0",
+      "resources": [
+        {
+          "id": "17d51004-e81a-4366-a168-83a0b70f6635"
+        },
+        {
+          "id": "c81d234c-7286-4ba9-a669-a23022295ee2"
+        },
+        {
+          "id": "08425b1e-961f-4bcc-9871-c8aa78d0ccf2"
+        },
+        {
+          "id": "a525c94e-3334-4808-97c8-92c1bb15d7f3"
+        },
+        {
+          "id": "5317af73-5fea-4987-b45e-0db885464d79"
+        },
+        {
+          "id": "8762e399-97d1-45e1-858d-b84589f145a2"
+        },
+        {
+          "id": "e2d7ddfd-d8d1-4e6a-a50f-fbcd57b2b8b5"
+        },
+        {
+          "id": "260c87b6-7cef-43bc-b05b-af57a4a0313b"
+        },
+        {
+          "id": "6cb8214b-b754-4b97-b5b7-a994cf7b0eef"
+        },
+        {
+          "id": "36913cc5-77ee-4d3a-bb9b-a25d32083246"
+        },
+        {
+          "id": "2c3ae090-40aa-458d-ac95-153206d75119"
+        },
+        {
+          "id": "22a31d1c-4185-47ac-b77b-bce77778b98b"
+        }
+      ]
+    },
+    {
+      "iso3": "ETH",
+      "old_slug": "geoboundaries-admin-boundaries-for-ethiopia",
+      "new_slug": "eth-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "8c280ef9-b61a-431d-a617-0004ee288cf0",
+      "resources": [
+        {
+          "id": "37c9877b-b06a-489a-a0d0-9e5f2f90e7d3"
+        },
+        {
+          "id": "e4195254-5153-4972-b3a5-264c267446d7"
+        },
+        {
+          "id": "b9fe1573-a68e-4544-91b0-78f39e25e789"
+        },
+        {
+          "id": "d507fcca-9c13-4fbe-a463-9a76e8c95ba6"
+        },
+        {
+          "id": "8ab01868-a222-4f3f-a5c7-55dbabd0d3a9"
+        },
+        {
+          "id": "bf5844b4-ee64-4dea-afd1-ec91b13b6f8c"
+        },
+        {
+          "id": "f58eea87-6dd5-487b-93b8-79fb1bea655d"
+        },
+        {
+          "id": "125b9fec-8c15-4537-b3b3-f82b140bb4bb"
+        },
+        {
+          "id": "cc0b3114-0d6d-49bd-8c39-b5033c1278ad"
+        },
+        {
+          "id": "993ef451-5193-4dc9-87d6-e808c39a51d0"
+        },
+        {
+          "id": "859e55d2-0db3-4b15-8785-623d33b7bd49"
+        },
+        {
+          "id": "05c66c87-f0ca-4030-ad51-9784fbede0bc"
+        },
+        {
+          "id": "106453f2-6930-4141-a26e-3726ab9e8382"
+        },
+        {
+          "id": "431f35ee-6d3e-4720-9166-5133ac51e31f"
+        },
+        {
+          "id": "80dde446-548e-43bd-8d7b-fecb28391b7e"
+        },
+        {
+          "id": "eb56103b-7b91-4934-89d9-e0954afb230b"
+        }
+      ]
+    },
+    {
+      "iso3": "FJI",
+      "old_slug": "geoboundaries-admin-boundaries-for-fiji",
+      "new_slug": "fji-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "2bab4673-7e0b-48d2-86b2-5c0aa8e7160a",
+      "resources": [
+        {
+          "id": "4609c6ce-da42-4736-b1e2-7e47bb1cd9d9"
+        },
+        {
+          "id": "4886b9ef-c7b6-46b0-b4d5-3a86904bba33"
+        },
+        {
+          "id": "5485fc31-eb74-452b-91c1-1213d09beb9f"
+        },
+        {
+          "id": "97e56628-f4bc-4da2-b0cb-1831af67097e"
+        },
+        {
+          "id": "ce92c0e5-2650-4f39-9831-fb06b881d06c"
+        },
+        {
+          "id": "c318c188-b9a5-4a5f-bace-53b1b3e32b8e"
+        },
+        {
+          "id": "b6dbe5bf-09a9-4aea-8c3a-24b9599c6d95"
+        },
+        {
+          "id": "72dc2912-f433-42e1-a30f-07bc2b7a07c9"
+        },
+        {
+          "id": "b9b1edf6-ce33-4efb-aba9-da9c982b3257"
+        },
+        {
+          "id": "3b404762-3f03-4af7-8486-4152183a1b1c"
+        },
+        {
+          "id": "c907fc2c-1d0a-414c-a8f3-b66342008213"
+        },
+        {
+          "id": "f446f9c5-0291-4c94-9bab-8546af84c3b3"
+        },
+        {
+          "id": "8750933b-20d2-4715-a093-199d33f4de63"
+        },
+        {
+          "id": "0f8000ec-1626-4701-a434-d1a3f41d747e"
+        },
+        {
+          "id": "23e066e9-fda8-4990-81c8-3b0ced8e0794"
+        },
+        {
+          "id": "13c4bc9a-ee61-48c9-b166-f56e28e76482"
+        },
+        {
+          "id": "911208f4-6ed0-400a-babf-2433289f4c2e"
+        },
+        {
+          "id": "fa1e8ddd-0149-413b-8804-87f0438d589b"
+        },
+        {
+          "id": "d9146fe3-8ab6-4f81-a9e0-5cd8b1588004"
+        },
+        {
+          "id": "843ad1fe-1fce-43a0-aef2-4f4b70b874ab"
+        }
+      ]
+    },
+    {
+      "iso3": "GAB",
+      "old_slug": "geoboundaries-admin-boundaries-for-gabon",
+      "new_slug": "gab-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "630a0552-fd41-464d-b28c-11d74449f66e",
+      "resources": [
+        {
+          "id": "a0fd0535-1aa5-4587-94ca-3ef0e18bfa13"
+        },
+        {
+          "id": "cc31c9b9-d928-481e-bc0d-bde2e82b98ea"
+        },
+        {
+          "id": "579afd83-a009-4130-9921-ad2334df4c98"
+        },
+        {
+          "id": "9de3ddf1-28ee-4d70-80a7-a9d95896f818"
+        },
+        {
+          "id": "de1977ca-64e9-407e-9e77-ae4da1527b86"
+        },
+        {
+          "id": "1ae500e0-3d25-4f2f-a61d-77c1156e274c"
+        },
+        {
+          "id": "a16590fb-0829-418f-b58f-81f87007af4e"
+        },
+        {
+          "id": "6e14a374-eb87-4a0e-9c70-f15bc4508b2a"
+        },
+        {
+          "id": "e7005454-5570-4b80-b3cd-b6541f3604b8"
+        },
+        {
+          "id": "79f1f5f7-bd0a-4f4d-b618-ff938c233f18"
+        },
+        {
+          "id": "c8077cf5-7b07-45b2-baf1-f781048d06e0"
+        },
+        {
+          "id": "ad494f16-78b3-496b-b02b-6d9bd44e1929"
+        }
+      ]
+    },
+    {
+      "iso3": "GEO",
+      "old_slug": "geoboundaries-admin-boundaries-for-georgia",
+      "new_slug": "geo-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "5197ba78-ce8d-4843-b775-885fcf0a6f6e",
+      "resources": [
+        {
+          "id": "24e88a7e-3e4b-4e71-bc25-7bdb30da630d"
+        },
+        {
+          "id": "55d183dd-4c2d-48cc-9866-abfea3b7e6ed"
+        },
+        {
+          "id": "0fa368ab-d636-41c4-ba62-7719d1e9799a"
+        },
+        {
+          "id": "aa62d9ae-a230-41f7-a920-2959f26ed19b"
+        },
+        {
+          "id": "b2f9f8a5-5b2a-4175-8ac9-c586239a6946"
+        },
+        {
+          "id": "8c567933-5c5b-4446-8dbb-16341f89c961"
+        },
+        {
+          "id": "e0c3ccb5-3b68-46dd-ac1a-ccf517cec8be"
+        },
+        {
+          "id": "ae88e882-8371-4e8b-923c-661aa3a15218"
+        },
+        {
+          "id": "38eb87c2-62fe-4bee-a699-7b4593627de9"
+        },
+        {
+          "id": "26d7fdd9-e3f1-45fc-8e70-3be2dccf7368"
+        },
+        {
+          "id": "0d7a0ae0-056f-4527-acad-b1024a39a00d"
+        },
+        {
+          "id": "d156712c-ff05-414a-b9e2-416e5485e9c2"
+        }
+      ]
+    },
+    {
+      "iso3": "GGY",
+      "old_slug": "geoboundaries-admin-boundaries-for-guernsey",
+      "new_slug": "ggy-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "57cc42f2-9bdb-4925-b3b5-23c934fb8dfc",
+      "resources": [
+        {
+          "id": "4aff55fa-4db9-49ae-8175-5b81e04c39de"
+        },
+        {
+          "id": "cc146c8b-0a42-481a-88f9-88ba049fa4ce"
+        },
+        {
+          "id": "08a37c9c-3829-46fa-b8dc-54e256bb075e"
+        },
+        {
+          "id": "e6f0d4e0-1431-442b-969f-0082c1cacf1c"
+        }
+      ]
+    },
+    {
+      "iso3": "GHA",
+      "old_slug": "geoboundaries-admin-boundaries-for-ghana",
+      "new_slug": "gha-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "69ecb49f-65d3-49a7-991a-a444f97b40f5",
+      "resources": [
+        {
+          "id": "614f942b-3b05-405c-8bcf-3e1beaffa7e5"
+        },
+        {
+          "id": "9439ab45-111f-4306-917b-936d103bae5b"
+        },
+        {
+          "id": "40e5b0ff-cd06-4cc8-a32b-af334975d2da"
+        },
+        {
+          "id": "cfd1e1e9-249b-4795-8663-e25805d2e6cc"
+        },
+        {
+          "id": "8137658f-9bf7-4ad4-8a33-6128e2f931a2"
+        },
+        {
+          "id": "e7565800-e7f0-44ab-9186-a6c881e7c64e"
+        },
+        {
+          "id": "60442fab-56b4-400a-ad9d-1b0ad96dbdf7"
+        },
+        {
+          "id": "e324acb9-fd6b-4f5b-96ee-e2bb11917942"
+        },
+        {
+          "id": "cc8dcc88-5812-4131-8bfa-a20f5cb92d31"
+        },
+        {
+          "id": "314aec6d-391e-42a7-ae6a-92a737a835fc"
+        },
+        {
+          "id": "299898d9-f115-4f12-ac87-c7f9c5984186"
+        },
+        {
+          "id": "ef529859-19a6-4f0d-aa4e-127ab476359b"
+        }
+      ]
+    },
+    {
+      "iso3": "GIN",
+      "old_slug": "geoboundaries-admin-boundaries-for-guinea",
+      "new_slug": "gin-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "229ac57a-dd16-4ad5-9741-70403f7128df",
+      "resources": [
+        {
+          "id": "66116e61-878f-4b49-81a2-b377bcc587bc"
+        },
+        {
+          "id": "9ed3e01d-f74e-4b98-b463-1401db9925b9"
+        },
+        {
+          "id": "660411f8-e8bf-47c9-a5ff-953860deb89e"
+        },
+        {
+          "id": "52634ad2-114e-4de3-9daa-1e4dc4b62ca1"
+        },
+        {
+          "id": "3742cba1-d3cc-4960-becc-0c4845cdf5ab"
+        },
+        {
+          "id": "3d50b57b-0d4f-46c0-8c33-24c3f15ac712"
+        },
+        {
+          "id": "cbefe088-a625-45bd-a50f-a9b0314ac7ec"
+        },
+        {
+          "id": "cfe43979-fc9d-4b45-a2fe-298aa402245a"
+        },
+        {
+          "id": "f27f6613-e283-4b80-bda2-73c801259972"
+        },
+        {
+          "id": "f8383a27-aa21-4516-a876-1f166612d92d"
+        },
+        {
+          "id": "d76ca4dc-e708-4a37-bbf9-848f22efb866"
+        },
+        {
+          "id": "bcb3deca-d6b7-4cc4-bf40-2470b21c01aa"
+        },
+        {
+          "id": "f29bc8eb-93f9-4d2d-b261-87078196d5ab"
+        },
+        {
+          "id": "5c5758cc-89ed-44d4-8539-39dce1e26bf1"
+        },
+        {
+          "id": "99cc9549-f554-4f0c-9d9c-09894167be60"
+        },
+        {
+          "id": "f09f302f-5db0-4c9f-8b25-948eed91e98c"
+        }
+      ]
+    },
+    {
+      "iso3": "GMB",
+      "old_slug": "geoboundaries-admin-boundaries-for-gambia",
+      "new_slug": "gmb-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "cb58d0d3-f531-47f3-9973-b69e9de1b6b0",
+      "resources": [
+        {
+          "id": "a644a53a-43eb-4af0-8afb-ea1293305ae6"
+        },
+        {
+          "id": "5e5bf6e8-71c8-4b0b-b5b0-3244a9ec4a7c"
+        },
+        {
+          "id": "cd7d0566-4794-4c03-b9d0-13eb019d9410"
+        },
+        {
+          "id": "0200748b-88a4-4dc8-85eb-2fb5424a686a"
+        },
+        {
+          "id": "154141a9-31c1-4fc4-b0a5-66b8d40b1716"
+        },
+        {
+          "id": "55d37f81-a87f-4fdc-84e6-052994491449"
+        },
+        {
+          "id": "1ddda6de-99a6-4dc4-8deb-caed0c5439ea"
+        },
+        {
+          "id": "f2f0caee-2521-434b-8da0-c2466ed97455"
+        },
+        {
+          "id": "0f0d25f1-c91b-4f58-b0a2-14f70debbdc8"
+        },
+        {
+          "id": "ca9bb8fd-d474-4060-a5d1-48b3694c388e"
+        },
+        {
+          "id": "b5cd5ca0-ae8b-4b81-a116-d125329fc078"
+        },
+        {
+          "id": "f6c7eab3-2a20-44f2-adba-885965065968"
+        },
+        {
+          "id": "887f3eb9-4642-4703-8fa9-5644509bdd06"
+        },
+        {
+          "id": "fb1e0e1f-dc2b-475a-bc58-ea5ec0fb549a"
+        },
+        {
+          "id": "43d867fb-e77d-4a4f-a129-5793cf96b72b"
+        },
+        {
+          "id": "a13202b1-0d6e-46e0-ab37-8ad58c36b93c"
+        }
+      ]
+    },
+    {
+      "iso3": "GNB",
+      "old_slug": "geoboundaries-admin-boundaries-for-guinea-bissau",
+      "new_slug": "gnb-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "cfaaa8fb-3ec8-48cc-96a5-593014d526a6",
+      "resources": [
+        {
+          "id": "ac35a6f4-b259-44eb-80be-c4426ed29c68"
+        },
+        {
+          "id": "62ffe419-43e9-4fda-9b77-e70633b74f09"
+        },
+        {
+          "id": "c0d70610-8222-4a72-8d9c-73db90f0aeef"
+        },
+        {
+          "id": "1f4b2167-bd72-4b37-bac5-256ccc1d078a"
+        },
+        {
+          "id": "07ff19b9-096b-4de0-8536-43bbdba837ec"
+        },
+        {
+          "id": "54c4ceeb-29d8-4904-829d-645ca2993f26"
+        },
+        {
+          "id": "c7d3009d-f4de-401d-ba16-859a4f97d805"
+        },
+        {
+          "id": "7923289e-2685-465f-9152-72f752f73311"
+        },
+        {
+          "id": "50448d74-abb5-4181-80d0-a1bd8014eda7"
+        },
+        {
+          "id": "a8fc02a2-7e1a-4599-a475-53c685686743"
+        },
+        {
+          "id": "3c3044bc-5414-40a3-8dc7-ce83b3f1d6f0"
+        },
+        {
+          "id": "4f1ccc43-f6ba-48b6-9b49-2018ebd6d67e"
+        }
+      ]
+    },
+    {
+      "iso3": "GNQ",
+      "old_slug": "geoboundaries-admin-boundaries-for-equatorial-guinea",
+      "new_slug": "gnq-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "ecef09a1-1f5b-437a-aa3f-bef1388b139d",
+      "resources": [
+        {
+          "id": "c44e2c09-45eb-4889-b7ea-eb5aa2be0dc5"
+        },
+        {
+          "id": "2c886450-2856-4524-b4cf-e7e77c8095f4"
+        },
+        {
+          "id": "00eeb1d4-afda-4256-bf55-1dc19fa8b24f"
+        },
+        {
+          "id": "2a8bc797-1749-44b2-bfba-07907fa757c6"
+        },
+        {
+          "id": "e2ed4f55-9264-435d-86c8-82348d356004"
+        },
+        {
+          "id": "31c996f1-03e7-48f8-8d8e-200dc1ee19eb"
+        },
+        {
+          "id": "26125a7f-86f7-4a42-ae1c-443e91ef4f92"
+        },
+        {
+          "id": "2bf31546-c32c-4e19-a841-57bb1b40a90f"
+        },
+        {
+          "id": "4124ac20-cbb8-4fcf-aac2-7124edfcdd3c"
+        },
+        {
+          "id": "7213864e-f1b3-46c9-b686-11768c9171fe"
+        },
+        {
+          "id": "52def4ae-6e4f-4968-a4e3-84354e00a1df"
+        },
+        {
+          "id": "bf9a0459-1210-4120-9f69-e81bb6b9b50b"
+        }
+      ]
+    },
+    {
+      "iso3": "GRD",
+      "old_slug": "geoboundaries-admin-boundaries-for-grenada",
+      "new_slug": "grd-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "a1f4f27a-9db7-4cb1-a89e-6de1b4789c71",
+      "resources": [
+        {
+          "id": "6577dc68-a18a-492a-aaa4-0c8b9960f838"
+        },
+        {
+          "id": "5f375501-ca41-4187-99ca-e60bdc86efde"
+        },
+        {
+          "id": "0cf67b65-82c5-4908-8839-33e2d27ac153"
+        },
+        {
+          "id": "0cf5f82c-a8d9-40f4-bd33-62503dbdcb76"
+        },
+        {
+          "id": "3f770f06-f00b-48c4-ade0-01317c26dac7"
+        },
+        {
+          "id": "f6360ba1-f0b2-4a36-86ae-81f1e806bcbe"
+        },
+        {
+          "id": "f291619e-6462-4681-a1c5-0afdad70e253"
+        },
+        {
+          "id": "4d35b599-7295-402b-a8e2-d5aa9391d678"
+        }
+      ]
+    },
+    {
+      "iso3": "GTM",
+      "old_slug": "geoboundaries-admin-boundaries-for-guatemala",
+      "new_slug": "gtm-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "cab89b13-168b-4938-a034-2c5dbab2f72d",
+      "resources": [
+        {
+          "id": "d0bc621f-80ff-4f92-9311-4cd20505a137"
+        },
+        {
+          "id": "1e16cff8-390e-4ab7-abce-7e5dfc4d8447"
+        },
+        {
+          "id": "4bef63cc-392b-441a-a135-0d7caa47a144"
+        },
+        {
+          "id": "30dd3b44-d773-4882-8288-bcb5473711b9"
+        },
+        {
+          "id": "ab523cd6-6d4d-484a-9151-159cfbce3a1d"
+        },
+        {
+          "id": "2f4d30d7-1ead-4e10-9338-f57b088cb834"
+        },
+        {
+          "id": "ad192abd-d59b-4652-a11c-2c3fabd2f080"
+        },
+        {
+          "id": "155e809f-01e8-42ab-acec-2136b78111a9"
+        },
+        {
+          "id": "e233a48e-9b50-4500-942d-6929eb41b56b"
+        },
+        {
+          "id": "75d294ed-b4b9-42bf-b652-3fb85b546916"
+        },
+        {
+          "id": "6d7ff171-9a56-4a3a-ab05-7266bbef5bbe"
+        },
+        {
+          "id": "064a521d-cf18-4e4d-be03-20ef403de244"
+        }
+      ]
+    },
+    {
+      "iso3": "GUY",
+      "old_slug": "geoboundaries-admin-boundaries-for-guyana",
+      "new_slug": "guy-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "9a353d9e-fffa-4295-8f75-636f33906731",
+      "resources": [
+        {
+          "id": "fc95a09b-1d4e-4539-abac-1f7ecc43da8a"
+        },
+        {
+          "id": "fd0bd389-cc20-4f5a-853d-86edf4e0a918"
+        },
+        {
+          "id": "52cdb17c-e7a8-4467-8629-70885523ebf2"
+        },
+        {
+          "id": "a6dbe4fa-d7c2-4a74-a9fd-4a087b61b1e0"
+        },
+        {
+          "id": "def93724-7585-49cb-a9b8-853171750e82"
+        },
+        {
+          "id": "24768aef-4fb8-4506-99ec-1c21cc9e563b"
+        },
+        {
+          "id": "a83d3aec-ece8-4439-baf2-7bf532bff9d9"
+        },
+        {
+          "id": "38c7721d-420a-427a-a793-1f19086079ee"
+        },
+        {
+          "id": "3b3bad0e-ad99-4ced-a256-664634236d2a"
+        },
+        {
+          "id": "49c2177c-d568-4b1d-ac4d-24b5269fc8e9"
+        },
+        {
+          "id": "a03d0b61-ac89-4c34-a5d7-a561fe7104b2"
+        },
+        {
+          "id": "0c238c73-f507-411f-a755-0e4a897dfcc0"
+        }
+      ]
+    },
+    {
+      "iso3": "HND",
+      "old_slug": "geoboundaries-admin-boundaries-for-honduras",
+      "new_slug": "hnd-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "f6e89e45-1ac2-44ba-b0ac-5749137a236e",
+      "resources": [
+        {
+          "id": "ee9d9597-30e6-4a26-a6da-b792450d31ef"
+        },
+        {
+          "id": "f887505d-f524-4d09-b4bb-23b498810262"
+        },
+        {
+          "id": "90a2edca-0681-49c1-9b4e-03610200740c"
+        },
+        {
+          "id": "07a26e38-3ba4-49ab-ac39-1b71074426c3"
+        },
+        {
+          "id": "c1765671-9b33-4d4b-a4df-d7f9a534a454"
+        },
+        {
+          "id": "1733dee1-2117-4faf-87a3-8667806fd580"
+        },
+        {
+          "id": "04082874-e703-4bf2-948a-2d2ab9c3def8"
+        },
+        {
+          "id": "8b921b20-384b-4e2b-b7bf-b379634da943"
+        },
+        {
+          "id": "251a9a1d-dae7-4824-b2ce-66ca10a1205b"
+        },
+        {
+          "id": "e0e437db-645a-41d6-b6e0-dd0126af7bbe"
+        },
+        {
+          "id": "a7e208f4-3253-43b3-a13a-1413e21566ba"
+        },
+        {
+          "id": "c3864e67-68a5-42b6-944b-212e7f4cd7e3"
+        }
+      ]
+    },
+    {
+      "iso3": "HTI",
+      "old_slug": "geoboundaries-admin-boundaries-for-haiti",
+      "new_slug": "hti-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "a527b7a5-6cbf-4586-a885-d7804513c47b",
+      "resources": [
+        {
+          "id": "026726f3-24f2-492c-87ca-9be75aad2b72"
+        },
+        {
+          "id": "dd736ded-ea90-4b92-9f3c-bb5b9284c696"
+        },
+        {
+          "id": "f3866e57-85bc-48cf-ba71-4d3ca13876cf"
+        },
+        {
+          "id": "e46a9ccf-2143-494e-a976-38b669e9fa86"
+        },
+        {
+          "id": "53d5853d-66d9-40c4-9c49-14ef45ad0ae5"
+        },
+        {
+          "id": "7eec8fe8-e9aa-407e-82be-33fcc06c2e29"
+        },
+        {
+          "id": "7459dff2-9d96-49a9-b809-15664e8cf2c0"
+        },
+        {
+          "id": "e2acf41e-0bc1-4d87-8e1a-607912b10f5f"
+        },
+        {
+          "id": "99d34c55-b2b8-4595-8b53-e73aa78a9ac1"
+        },
+        {
+          "id": "f9991be1-dff1-463e-8c7f-8166f7ae73d5"
+        },
+        {
+          "id": "b929f719-f49c-49fc-85fd-5b0f4eafa6cb"
+        },
+        {
+          "id": "eecdb092-0110-49cd-a2f2-1bfce5a79ee9"
+        },
+        {
+          "id": "0dc06cfa-f225-4411-861a-f08225e3b5e3"
+        },
+        {
+          "id": "459a265d-cf3a-44d4-8cf9-93bbafaf2cf9"
+        },
+        {
+          "id": "f1277785-5319-4d74-85c0-8b4b0133959e"
+        },
+        {
+          "id": "9a1573c6-943f-4c98-bbab-bafaf6c5c9a9"
+        }
+      ]
+    },
+    {
+      "iso3": "IDN",
+      "old_slug": "geoboundaries-admin-boundaries-for-indonesia",
+      "new_slug": "idn-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "27c65d03-c110-47fb-8bf7-e84679668c34",
+      "resources": [
+        {
+          "id": "64592214-f713-4a45-ab37-bb8d4a0d491d"
+        },
+        {
+          "id": "f7a4bdc8-a4c8-49a0-a950-283b39c2a022"
+        },
+        {
+          "id": "6b91d1d0-c731-4bb0-898b-d77f909fbacf"
+        },
+        {
+          "id": "b566e220-62da-4bb9-96f4-b95fc803be51"
+        },
+        {
+          "id": "f192c4e8-34a0-48c3-8c2e-a086996f476b"
+        },
+        {
+          "id": "7524f483-b3b9-4e31-86ea-174349b93ee6"
+        },
+        {
+          "id": "f2c62172-08e0-4a72-acd5-737d5b07034c"
+        },
+        {
+          "id": "a0fdd4d6-d156-46cd-874b-5fdd29034a75"
+        },
+        {
+          "id": "aad5b97d-8534-45a4-919f-8b22b0212763"
+        },
+        {
+          "id": "8eabecaf-0c4d-49fe-91d8-c20deed069a4"
+        },
+        {
+          "id": "fcdf07ff-200c-46ce-b07d-1939c1815418"
+        },
+        {
+          "id": "4690b0eb-a0c4-4693-a872-f47bd3ad6474"
+        }
+      ]
+    },
+    {
+      "iso3": "IND",
+      "old_slug": "geoboundaries-admin-boundaries-for-india",
+      "new_slug": "ind-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "ce3efcd6-7a23-41c1-b463-5a46125b0bc5",
+      "resources": [
+        {
+          "id": "ea26c035-0e30-425c-b2f8-204d7f0ec53a"
+        },
+        {
+          "id": "82dc0f1f-d39d-4a78-84a1-a52a65843f3b"
+        },
+        {
+          "id": "0b7bee98-0c20-4e48-9d2d-2c2cad608738"
+        },
+        {
+          "id": "82af21f3-bf14-42ae-9344-9b9a50facfa1"
+        },
+        {
+          "id": "a2d0ffa9-7a96-4625-a320-1a9d42702182"
+        },
+        {
+          "id": "7e24af95-85b3-46f0-a290-8e47df9fae34"
+        },
+        {
+          "id": "19f29d0e-a467-46ef-8e94-788623d71a42"
+        },
+        {
+          "id": "2847220c-2957-4c1a-8741-649b02c37764"
+        },
+        {
+          "id": "03135ee5-fc16-411c-b804-8bfc8fd25d4c"
+        },
+        {
+          "id": "d7544927-005f-42b2-8eaf-f2b4c370619d"
+        },
+        {
+          "id": "f8716822-a2ed-47a1-b16f-a28c54072be0"
+        },
+        {
+          "id": "70937a2f-8010-40de-b223-7c3c0264bd66"
+        },
+        {
+          "id": "7a787fcc-9df9-461b-8812-6342e7bc0625"
+        },
+        {
+          "id": "f1ee4637-ae4b-4189-942e-730a0e42463d"
+        },
+        {
+          "id": "29d06a78-676f-4aaa-af39-5607f227e021"
+        },
+        {
+          "id": "44c0a651-40d6-4238-983c-48489b318e10"
+        },
+        {
+          "id": "1564a450-e60c-48ab-bfbf-83c98d226177"
+        },
+        {
+          "id": "35fb637b-3196-4471-a366-7146e580d800"
+        },
+        {
+          "id": "d2e14d2a-6f4c-45de-9f3e-f3e61eb045eb"
+        },
+        {
+          "id": "68a09941-b015-424b-b3d1-4b7c9b4c4a98"
+        }
+      ]
+    },
+    {
+      "iso3": "IRN",
+      "old_slug": "geoboundaries-admin-boundaries-for-iran-islamic-republic-of",
+      "new_slug": "irn-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "09c2c869-44c5-4e92-8252-d1215b4e85c8",
+      "resources": [
+        {
+          "id": "e8368432-ebdc-4f5c-96d8-1e668d4645f4"
+        },
+        {
+          "id": "d27f2879-56ab-4665-ae52-939a9d73c4db"
+        },
+        {
+          "id": "ad07d2f8-a983-4984-887f-ffaad5f53b0d"
+        },
+        {
+          "id": "848cf0e1-049d-448d-97df-a0c6e374a5e8"
+        },
+        {
+          "id": "36fbadc6-d5ba-4c69-ab32-fa589768300e"
+        },
+        {
+          "id": "a2b58f31-3337-4559-8fd3-a516a7a5f6aa"
+        },
+        {
+          "id": "25b6e9f0-966e-41d8-b128-8f504038290c"
+        },
+        {
+          "id": "0c337628-155a-479d-8b88-0583e4121d78"
+        },
+        {
+          "id": "3e30451c-ad80-41e0-9d32-07f344545dd3"
+        },
+        {
+          "id": "a2eb1a96-1aab-40aa-aeef-62df9bd47abc"
+        },
+        {
+          "id": "92d95f20-fffa-4fdb-bc7f-9f8367efdafd"
+        },
+        {
+          "id": "9f3c95b4-dcfd-4932-9143-4cf5be903fdc"
+        },
+        {
+          "id": "82bf4b06-afc2-4299-87d6-e69598b662a7"
+        },
+        {
+          "id": "5fee8b20-c9c5-4e59-8a75-b6df330a34de"
+        },
+        {
+          "id": "e70839a1-94ee-430d-a0b4-6420b080bc1f"
+        },
+        {
+          "id": "6c7fdc41-df41-4d32-b856-46f71b9f2909"
+        },
+        {
+          "id": "d4066d64-1766-49ce-aba0-268fc1274dc9"
+        },
+        {
+          "id": "f2df7726-2403-4909-9cdb-907a2fc22a0c"
+        },
+        {
+          "id": "05115cc8-ef2d-4a17-8c2c-706aff3f388b"
+        },
+        {
+          "id": "912b31de-a5ee-4926-ab5d-82364cb88e20"
+        }
+      ]
+    },
+    {
+      "iso3": "IRQ",
+      "old_slug": "geoboundaries-admin-boundaries-for-iraq",
+      "new_slug": "irq-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "ce9f0af3-ca93-408f-839a-a509bb1ab20b",
+      "resources": [
+        {
+          "id": "8a91069d-1765-4b20-afc0-e2700aeaf77b"
+        },
+        {
+          "id": "777e5cb1-c147-4adc-9967-d2c77c5b02a2"
+        },
+        {
+          "id": "3a0361a6-119f-45a4-b46a-1e6a8016a461"
+        },
+        {
+          "id": "7f2c467d-abfe-42df-bcd0-de461b52a941"
+        },
+        {
+          "id": "8e9017f1-7c52-4493-90ed-85f0fbc316e7"
+        },
+        {
+          "id": "c02bdad9-6332-448f-82bb-ecfa6222fcaf"
+        },
+        {
+          "id": "5806fddb-d9b9-44ed-8fbf-cdfce899e4f0"
+        },
+        {
+          "id": "a1613051-5c5a-4995-b23f-4060015d1668"
+        },
+        {
+          "id": "16b8a2f8-edcc-40ad-b7e0-66f04847b29d"
+        },
+        {
+          "id": "09579b9d-047f-4857-be7a-79389f9a74ec"
+        },
+        {
+          "id": "ebff0f8b-563f-492a-9684-0d56f34961ad"
+        },
+        {
+          "id": "ee1a13dc-f865-4455-b8fb-1b92eab2229a"
+        }
+      ]
+    },
+    {
+      "iso3": "JAM",
+      "old_slug": "geoboundaries-admin-boundaries-for-jamaica",
+      "new_slug": "jam-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "176f5287-34ae-44a7-9246-653185f293ff",
+      "resources": [
+        {
+          "id": "a908703e-0fc9-4151-8ce9-b065a366f1f4"
+        },
+        {
+          "id": "c1bf2543-6183-478e-840e-422bb89d519d"
+        },
+        {
+          "id": "7201acef-912f-4d5a-b17d-59a53dd16a00"
+        },
+        {
+          "id": "a1b33547-a3e4-4774-9673-46dbdf6ad9bc"
+        },
+        {
+          "id": "42c2e5db-5395-4cc9-a467-bed7c124f936"
+        },
+        {
+          "id": "2dbd7a9e-93c5-449f-876e-5248af76a717"
+        },
+        {
+          "id": "dbdf6a53-c3bb-4a43-8e29-b25006dc6210"
+        },
+        {
+          "id": "f9460868-9e73-4ca1-8851-4e198a7d8d62"
+        },
+        {
+          "id": "50fde333-95fa-439a-b956-fa6e353b9d9d"
+        },
+        {
+          "id": "347fe98b-2dcf-4660-873e-67b27891441b"
+        },
+        {
+          "id": "046f931e-ae4c-41ac-ba2f-4ae9619dafe6"
+        },
+        {
+          "id": "88fd5c9c-8aa2-44cc-a020-507fe41b87fa"
+        },
+        {
+          "id": "fa57b8c1-cedb-4c38-beb6-4fd4beac88d3"
+        },
+        {
+          "id": "2a73ca59-2157-4a14-aefb-7d693e09beb6"
+        },
+        {
+          "id": "3e99274e-5992-448a-ab4a-44e4c7eb6177"
+        },
+        {
+          "id": "f72d92ef-7ed2-41d6-9125-0d7359d440bf"
+        }
+      ]
+    },
+    {
+      "iso3": "JOR",
+      "old_slug": "geoboundaries-admin-boundaries-for-jordan",
+      "new_slug": "jor-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "df877bf4-fbf7-4879-9066-0965b469225e",
+      "resources": [
+        {
+          "id": "950ec66d-d6f9-4921-b56e-7db55cc8a6c7"
+        },
+        {
+          "id": "2afa8883-2efb-4471-ba66-b6a6f7de40ea"
+        },
+        {
+          "id": "2ed25655-38b4-4732-8278-a4960a439f89"
+        },
+        {
+          "id": "b47eba45-18b9-4102-bc75-7bf507bbfc50"
+        },
+        {
+          "id": "92d7be73-c853-4e22-82e7-86e3ae274fa7"
+        },
+        {
+          "id": "fc1caea8-2f70-4b45-9709-9dcfbb2305a2"
+        },
+        {
+          "id": "1e63d103-822f-4e63-99a2-c2d4263b0c50"
+        },
+        {
+          "id": "893cab5c-3baf-411f-b221-6f07be8cf94f"
+        },
+        {
+          "id": "18046dac-ae1c-42dd-a180-6a8a9d4b4e52"
+        },
+        {
+          "id": "2a03ad9e-9a77-4387-99b8-f65b8a9c688e"
+        },
+        {
+          "id": "680fdc13-63ff-493a-854e-6c48a6ad1b4c"
+        },
+        {
+          "id": "3bca8843-e0c0-48cf-9e9d-16ff62e8ffbf"
+        }
+      ]
+    },
+    {
+      "iso3": "KAZ",
+      "old_slug": "geoboundaries-admin-boundaries-for-kazakhstan",
+      "new_slug": "kaz-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "159564e8-ba74-4202-a36a-77f3302218f8",
+      "resources": [
+        {
+          "id": "43bb3f2e-fb04-44c2-bf3a-10a77bf76927"
+        },
+        {
+          "id": "d03babf4-321e-4288-ac36-b4e481affe33"
+        },
+        {
+          "id": "b32633fb-8946-4c9c-801f-b9b21f4e0653"
+        },
+        {
+          "id": "9040f426-7ee9-480c-8c4d-999c08fe2d4e"
+        },
+        {
+          "id": "9e69349c-875a-4657-8c1d-ced96f35bb58"
+        },
+        {
+          "id": "3d2bd8c8-f14b-49a5-a6b1-a9dabbaa4384"
+        },
+        {
+          "id": "0598f729-c5ff-4eca-9748-9f744cfdf55d"
+        },
+        {
+          "id": "007fd098-3dbb-4766-8c8e-4817b5ee80c9"
+        },
+        {
+          "id": "d1647d5e-853d-4538-bbe9-360270158bb8"
+        },
+        {
+          "id": "922bd5cb-834a-44db-a90a-b92d352fb978"
+        },
+        {
+          "id": "6299cf2e-1f85-4301-8ac9-c8fa7a66b79f"
+        },
+        {
+          "id": "3fc3d4b6-e298-4405-ae90-e5ddd3f1d2b9"
+        }
+      ]
+    },
+    {
+      "iso3": "KEN",
+      "old_slug": "geoboundaries-admin-boundaries-for-kenya",
+      "new_slug": "ken-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "fa59a3bc-7a5b-45ef-b1b3-7f6a3dd35f1a",
+      "resources": [
+        {
+          "id": "f33492a0-c56f-4d74-a22f-695019435dea"
+        },
+        {
+          "id": "ccfb8b41-3f59-4a64-8dd4-439cd3616cde"
+        },
+        {
+          "id": "eba50d77-3031-4656-a227-ac8b434996a0"
+        },
+        {
+          "id": "16837f27-642e-4ed5-b097-fb0c40ea6deb"
+        },
+        {
+          "id": "af8b7b2d-bc30-4733-9c7b-b3cf5cbe9d05"
+        },
+        {
+          "id": "131419b7-30ea-4d7d-a72b-e9cf6dcb4fb1"
+        },
+        {
+          "id": "f31d70c1-1257-482b-8932-3209578aff45"
+        },
+        {
+          "id": "79f926c7-6e9e-4cf2-8228-4177a1e15e6d"
+        },
+        {
+          "id": "32058330-ba4b-40c2-95ca-b39b94aeb6c5"
+        },
+        {
+          "id": "cd91de6f-4413-4709-90db-aa3109362b64"
+        },
+        {
+          "id": "02108d0a-6e9b-46e1-adda-f3a321556fbc"
+        },
+        {
+          "id": "e3c0c5ed-eb5f-40cc-8aa0-adb516f96c89"
+        },
+        {
+          "id": "7cc332ab-c648-421c-91ce-13ee8464bb57"
+        },
+        {
+          "id": "4c590ce6-07a1-42db-9423-b78b385323cb"
+        },
+        {
+          "id": "c9fa64ea-9b64-4c1c-a290-d9f37ec3e784"
+        },
+        {
+          "id": "4e99f68f-4383-400a-9bb0-cdc0570d8c2a"
+        }
+      ]
+    },
+    {
+      "iso3": "KGZ",
+      "old_slug": "geoboundaries-admin-boundaries-for-kyrgyzstan",
+      "new_slug": "kgz-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "efc7efda-baac-4f91-82a5-12bd3b06fea1",
+      "resources": [
+        {
+          "id": "37724487-e898-4347-9c30-c718c4aaf484"
+        },
+        {
+          "id": "b7e95c3b-2e22-4bfc-8533-97ac408abcd4"
+        },
+        {
+          "id": "5ad58c92-5b41-4ff8-9c08-d65821184387"
+        },
+        {
+          "id": "baca291f-5ff6-4c59-a620-c47d9fe12131"
+        },
+        {
+          "id": "1fe869bd-2720-4f7d-9613-a9c0bee68a8e"
+        },
+        {
+          "id": "188b6e9a-72b3-4e4f-95b0-b400b5b61428"
+        },
+        {
+          "id": "5308d13e-692d-4e29-a340-ed008dbe7282"
+        },
+        {
+          "id": "1f8329dd-d804-4ada-af83-df3e1e0dba99"
+        },
+        {
+          "id": "08e26e93-4b90-4adc-b486-d132e9efec81"
+        },
+        {
+          "id": "e14a4805-8045-4eb8-ab9e-c1368985260a"
+        },
+        {
+          "id": "8bd4a5e4-5fc4-4fe7-a930-2d52c9bdc020"
+        },
+        {
+          "id": "76d76ad1-81a3-48b1-a22d-06b62d865048"
+        }
+      ]
+    },
+    {
+      "iso3": "KHM",
+      "old_slug": "geoboundaries-admin-boundaries-for-cambodia",
+      "new_slug": "khm-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "bf56001b-33b8-45c8-9a41-f08c50ac3045",
+      "resources": [
+        {
+          "id": "0e9c98d4-99cd-4fce-9bb8-c2305d6047cc"
+        },
+        {
+          "id": "5005a16b-30ac-41c7-b3d8-528e9e2f4ab8"
+        },
+        {
+          "id": "9b872eff-28c4-426f-bfb6-a1022de52eb3"
+        },
+        {
+          "id": "031c522d-746d-48bd-83b0-900f1d2c1078"
+        },
+        {
+          "id": "9f9cffe3-3df1-4f01-81a0-2699a818d698"
+        },
+        {
+          "id": "8c992839-bd02-4703-b703-3eed358571b0"
+        },
+        {
+          "id": "0d69caea-d677-43df-80b2-46a55ddf0d9f"
+        },
+        {
+          "id": "9cc29a2b-9f0a-411c-8818-41867973c943"
+        },
+        {
+          "id": "57496460-35e8-469e-ab93-0ca597c6a552"
+        },
+        {
+          "id": "715906ab-e12f-4fc1-8485-def90290f2eb"
+        },
+        {
+          "id": "37235e7c-4e1c-4faa-babc-164f9f04c915"
+        },
+        {
+          "id": "17a9b6dc-04ee-414a-bf89-758681491833"
+        },
+        {
+          "id": "0f1f6ca3-070d-480e-96fd-5aa3aae8efd1"
+        },
+        {
+          "id": "c9cc12f5-3546-468d-b1f0-87db5e14d0ed"
+        },
+        {
+          "id": "853a8aee-1e6c-4e73-83e0-dc16e55adcd1"
+        },
+        {
+          "id": "45640d81-a7bc-4070-b9da-9480f7edf88b"
+        }
+      ]
+    },
+    {
+      "iso3": "KIR",
+      "old_slug": "geoboundaries-admin-boundaries-for-kiribati",
+      "new_slug": "kir-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "7397d954-f7db-4e52-87ac-6215704328c7",
+      "resources": [
+        {
+          "id": "18cde194-c310-4bd2-aa44-3b51247f2fc8"
+        },
+        {
+          "id": "f9ce8d7d-eb42-4c78-aae3-8dbaac170399"
+        },
+        {
+          "id": "f228fec7-efd5-4fb4-8d90-d6f51c96be24"
+        },
+        {
+          "id": "7f89a6a7-3a31-467f-beb8-a326b2bedfcf"
+        },
+        {
+          "id": "017b8a15-70cf-4839-bda2-4319877cca88"
+        },
+        {
+          "id": "018b9778-50b1-4359-85d0-e4b73ddb92be"
+        },
+        {
+          "id": "35674910-6c47-437b-86f4-9cd740f2b66b"
+        },
+        {
+          "id": "b2931c38-0f02-40d8-af9c-28f775b60fae"
+        },
+        {
+          "id": "80c70b7f-2215-4e74-a670-c8c7d28389fd"
+        },
+        {
+          "id": "62e2f659-0aa9-4d3e-9203-f35e6f3dfaf1"
+        },
+        {
+          "id": "39a08a85-0170-4eb0-bdf8-3111a5939a36"
+        },
+        {
+          "id": "d00e3637-82cc-4a0c-a7bf-34f68fb512bb"
+        }
+      ]
+    },
+    {
+      "iso3": "LAO",
+      "old_slug": "geoboundaries-admin-boundaries-for-lao-people-s-democratic-republic",
+      "new_slug": "lao-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "60f7342d-c5d5-46e8-a8e8-ca4e993e9e06",
+      "resources": [
+        {
+          "id": "b228de00-0926-463b-8876-dedadde07c91"
+        },
+        {
+          "id": "d8aba540-31d1-40b1-a88f-31a8ea6d7939"
+        },
+        {
+          "id": "cd3faf13-6819-4b27-955e-07434901ca60"
+        },
+        {
+          "id": "f8b1fe80-b223-4bbd-9dbf-9d25501698c7"
+        },
+        {
+          "id": "e137c3c8-6a3f-4902-b329-a121d652c724"
+        },
+        {
+          "id": "a8329e99-5cb9-4156-a45e-fca9d1ab37aa"
+        },
+        {
+          "id": "d6d358b2-c604-4d77-af6e-0b0c8185f71e"
+        },
+        {
+          "id": "4119a0cf-b3b3-447b-9b8a-04342a9c5505"
+        },
+        {
+          "id": "46a7d892-e1a6-41de-a202-55034787d97c"
+        },
+        {
+          "id": "0f8ef57c-ad21-4317-9208-3b06b0d20564"
+        },
+        {
+          "id": "628db057-d207-4188-b075-fd9fa7e8c223"
+        },
+        {
+          "id": "a38e3b02-d9f4-4403-88f7-92391b984591"
+        }
+      ]
+    },
+    {
+      "iso3": "LBN",
+      "old_slug": "geoboundaries-admin-boundaries-for-lebanon",
+      "new_slug": "lbn-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "f0d76db2-5fec-46ea-9c0b-c6c1318ac902",
+      "resources": [
+        {
+          "id": "117c05c2-f837-4083-8949-7ff11fb28d2e"
+        },
+        {
+          "id": "22a6ec18-1be3-43d8-88a4-c8429098945e"
+        },
+        {
+          "id": "4eaea77c-dc8d-4cee-8dd6-cba2002d690d"
+        },
+        {
+          "id": "5eac8380-9354-47e2-962c-ea0654ffb02a"
+        },
+        {
+          "id": "f7fe963d-636b-426d-8190-ea78d071a5dc"
+        },
+        {
+          "id": "32207517-8298-44c5-8450-cb9a476e891b"
+        },
+        {
+          "id": "bba29d1d-b596-4289-9b8b-c64fe76e21ea"
+        },
+        {
+          "id": "cb4f3ca4-3325-4e73-a2d5-896830b9a425"
+        },
+        {
+          "id": "d4953d6d-f9ed-42cb-85f4-a5b0e7ca8c9b"
+        },
+        {
+          "id": "82a6d2c0-5b4e-4955-a8c9-9cfcf20d9640"
+        },
+        {
+          "id": "e9441c23-0d97-4081-bbc8-fc53234a3963"
+        },
+        {
+          "id": "b24ae156-5fa0-487f-98f1-8305edd771d6"
+        }
+      ]
+    },
+    {
+      "iso3": "LBY",
+      "old_slug": "geoboundaries-admin-boundaries-for-libya",
+      "new_slug": "lby-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "a2652176-0192-4070-8181-22c1153b5944",
+      "resources": [
+        {
+          "id": "4950ce07-cd29-4c04-9999-86047a1f5a6c"
+        },
+        {
+          "id": "4b2c793f-7c60-47f8-9627-6cccec1bafa3"
+        },
+        {
+          "id": "1780dab2-ab46-4d98-97aa-643ff21eed70"
+        },
+        {
+          "id": "d1f00669-e7bc-406e-9743-5118f0eba74b"
+        },
+        {
+          "id": "d0799c40-831a-4be5-9934-235d990e45e5"
+        },
+        {
+          "id": "e8b0fa20-00a6-4c9b-b999-5e85285662be"
+        },
+        {
+          "id": "947dfc00-ba81-4270-93fc-46936c750778"
+        },
+        {
+          "id": "5f404e44-c5d9-4b6f-a883-99f43a46e3c2"
+        }
+      ]
+    },
+    {
+      "iso3": "LCA",
+      "old_slug": "geoboundaries-admin-boundaries-for-saint-lucia",
+      "new_slug": "lca-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "1610ca45-eec3-447b-b981-37f533a9637a",
+      "resources": [
+        {
+          "id": "d3f8f93d-7ab9-44f1-bfa3-63337f2e2c6c"
+        },
+        {
+          "id": "287ce86f-68b9-41ad-8883-2d6a2f9e0b79"
+        },
+        {
+          "id": "a99126ae-f4b7-4aea-a98c-36340c483ace"
+        },
+        {
+          "id": "b545bc1e-9097-4aa4-afe3-51cca68c0ae1"
+        },
+        {
+          "id": "4c926bff-20d7-4edb-9ee4-fff2e169990b"
+        },
+        {
+          "id": "4e626486-88fa-43a6-b8bb-f093c2a1e9c1"
+        },
+        {
+          "id": "af5120d2-091f-4810-94aa-a8ab562e83ba"
+        },
+        {
+          "id": "4dae2011-b46a-4196-9dc8-cd34305af166"
+        },
+        {
+          "id": "50be1464-9368-4123-993a-1a503adfc123"
+        },
+        {
+          "id": "0c927b34-1cbe-44e5-b0e5-efba8420bb71"
+        },
+        {
+          "id": "e5a0307e-ba9f-41f1-8513-41ab92d8cd67"
+        },
+        {
+          "id": "00ba3a04-5969-42de-8fe4-bea3d6648edb"
+        }
+      ]
+    },
+    {
+      "iso3": "LKA",
+      "old_slug": "geoboundaries-admin-boundaries-for-sri-lanka",
+      "new_slug": "lka-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "a61f6cbe-f779-4d22-9ae6-73afce6177da",
+      "resources": [
+        {
+          "id": "c82d0191-8d23-4d9e-a8b3-292b7b186762"
+        },
+        {
+          "id": "89713db1-7170-438c-9f2a-9fc000c29e35"
+        },
+        {
+          "id": "9307432c-466f-4e68-be37-d884346b26f6"
+        },
+        {
+          "id": "394e0c81-fe20-48ba-a4f7-e73e7306bd03"
+        },
+        {
+          "id": "3abfc1a4-b62e-4245-b663-e31b61dd696e"
+        },
+        {
+          "id": "6c62f4fd-5b76-4f9e-bbd7-64c79af9fad3"
+        },
+        {
+          "id": "6beff151-8190-43b4-9d6f-69198f0cba1d"
+        },
+        {
+          "id": "ab36b31c-ea44-4b15-8a7e-007a4a201027"
+        },
+        {
+          "id": "cca7c3b0-425d-4c00-9b22-56af27a491ba"
+        },
+        {
+          "id": "0a2aebb7-ab91-4eae-9b90-012dd6a49d08"
+        },
+        {
+          "id": "1ff7d8a2-445b-40c7-94a3-cafc39a67b31"
+        },
+        {
+          "id": "ec250445-85d3-43ce-bd64-1fd315e9006b"
+        },
+        {
+          "id": "269040e7-7bfe-4023-b249-4e9544c9a4d7"
+        },
+        {
+          "id": "54562c3f-9d67-45b9-87f7-fff4f8bcd8e8"
+        },
+        {
+          "id": "1115ec6a-29ca-47df-b454-f04724bd7d6d"
+        },
+        {
+          "id": "35bec76f-c0f6-4ad2-b28b-b6fdfcce01c6"
+        },
+        {
+          "id": "b31faae4-d167-4b1f-b155-ac9fc8407af8"
+        },
+        {
+          "id": "da9f8681-6cd6-4de9-be2d-a8727d7babf1"
+        },
+        {
+          "id": "283c8bdc-6b93-426d-8a03-32496f95ba31"
+        },
+        {
+          "id": "f7c9e6d2-f5a6-4250-9c83-2379d33f3bab"
+        }
+      ]
+    },
+    {
+      "iso3": "LSO",
+      "old_slug": "geoboundaries-admin-boundaries-for-lesotho",
+      "new_slug": "lso-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "7943eb03-bc26-48f0-8d68-46cfed572764",
+      "resources": [
+        {
+          "id": "740356e6-18df-4316-b725-15f3fe735a29"
+        },
+        {
+          "id": "1ee0d52c-3cbc-442c-ad98-d74716f0feb0"
+        },
+        {
+          "id": "f2d51b85-1769-48d1-b40e-1155c9c5b3d7"
+        },
+        {
+          "id": "79d995fb-1a2f-4251-b57b-4368779ee1eb"
+        },
+        {
+          "id": "8962a701-a646-4f9b-a104-5849fc6589aa"
+        },
+        {
+          "id": "bbd570ca-ae30-4815-b702-2378e0ef0e38"
+        },
+        {
+          "id": "28e90062-0613-4b1a-85a5-2fea79b30202"
+        },
+        {
+          "id": "a46349e4-93fc-47d0-bb9f-2759110b0060"
+        },
+        {
+          "id": "e34d1a1e-cd91-4dae-84db-ea5a2d934380"
+        },
+        {
+          "id": "4a499db5-1518-4875-9ca5-787749aa3269"
+        },
+        {
+          "id": "600def3c-0bdb-4722-9949-fcbf081e3e7f"
+        },
+        {
+          "id": "7460ae96-afd1-4e0e-b36c-4ba9ea5acd9e"
+        }
+      ]
+    },
+    {
+      "iso3": "MAR",
+      "old_slug": "geoboundaries-admin-boundaries-for-morocco",
+      "new_slug": "mar-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "be1328d1-60b3-4d0d-aade-049c0b3d9be2",
+      "resources": [
+        {
+          "id": "53e08503-9067-4742-a98b-9e4a645c9cb0"
+        },
+        {
+          "id": "0694b705-9c9d-4e2d-baf4-6cd7ea99d652"
+        },
+        {
+          "id": "9f9603cd-d493-4059-a846-aefa05c3cde0"
+        },
+        {
+          "id": "4ba8349e-b565-4507-bda1-643bfae6d527"
+        },
+        {
+          "id": "2210444d-0c22-4a0c-afa9-cedc34cca732"
+        },
+        {
+          "id": "b0b721fb-56bd-4c81-a0ed-6b68844751b6"
+        },
+        {
+          "id": "7220e81e-129d-4564-8399-a2dcff728968"
+        },
+        {
+          "id": "55a3eba7-3536-44ac-b4ee-e09bcb723d6d"
+        },
+        {
+          "id": "a9e1b8e5-4aaf-4bd2-baa3-996c0146ef9a"
+        },
+        {
+          "id": "75177470-6eed-489d-9ceb-1af53542487c"
+        },
+        {
+          "id": "227dc40c-b0f4-4cbc-b441-c0395684d149"
+        },
+        {
+          "id": "93299e11-26d2-4d0a-b9e3-9724539e9a3e"
+        }
+      ]
+    },
+    {
+      "iso3": "MDA",
+      "old_slug": "geoboundaries-admin-boundaries-for-republic-of-moldova",
+      "new_slug": "mda-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "bbaecca6-bb66-47ee-994c-4b15e504b2e8",
+      "resources": [
+        {
+          "id": "634a369c-9fa7-4b38-bbc5-3a200840ff49"
+        },
+        {
+          "id": "f7928d13-5d23-4b00-bdcf-fd8af5adcc3e"
+        },
+        {
+          "id": "8d625b61-28f6-48f2-91c2-3c32079ca09d"
+        },
+        {
+          "id": "4ecebe1b-ed28-45a3-ab39-d04e65850d4c"
+        },
+        {
+          "id": "1b9cd016-2e48-43cd-9379-2c1acb8f9b11"
+        },
+        {
+          "id": "7734ab5d-0eb1-418e-8ea2-8db92601b94c"
+        },
+        {
+          "id": "53455ce4-dc6f-4650-a7b1-bb87cdb914ad"
+        },
+        {
+          "id": "47618df6-5658-46db-bae9-cbc3e62896c5"
+        }
+      ]
+    },
+    {
+      "iso3": "MDG",
+      "old_slug": "geoboundaries-admin-boundaries-for-madagascar",
+      "new_slug": "mdg-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "06d1e2bb-a8e6-472b-a34e-3953d620aff6",
+      "resources": [
+        {
+          "id": "13b4afaa-dd02-49a5-a320-6c6a4f69438f"
+        },
+        {
+          "id": "28c5abe6-68ba-4ed8-8f19-6359b5a36236"
+        },
+        {
+          "id": "aa081984-4054-47ec-8a86-74d6cc9a41a7"
+        },
+        {
+          "id": "6c36d7f5-7697-4751-8332-4a0012b172f6"
+        },
+        {
+          "id": "0784fa8d-ec63-433f-9fd6-c27bcf71b598"
+        },
+        {
+          "id": "fca27185-d828-4318-b6a6-3ef06376618f"
+        },
+        {
+          "id": "80bacb85-cc65-441d-baee-884ab539ec01"
+        },
+        {
+          "id": "2012cf31-2488-47a9-a895-5490b1e724fb"
+        },
+        {
+          "id": "5b008f58-140e-4813-a7a8-d8d3b7a18dce"
+        },
+        {
+          "id": "27c46aa8-14b6-446d-8e5c-e04c6a4914eb"
+        },
+        {
+          "id": "e5f9e7a7-6836-4c34-abb5-599f1c4f7990"
+        },
+        {
+          "id": "623c8a98-d4aa-4418-8556-f65828571ae5"
+        },
+        {
+          "id": "6b644f16-f571-46e1-b359-e855daa136cd"
+        },
+        {
+          "id": "9abdcf8f-3b48-4524-852e-a5fdad9f298a"
+        },
+        {
+          "id": "86091a70-5514-4ee7-bc0c-26e0bbe745cb"
+        },
+        {
+          "id": "39244d06-1734-4c9f-a1f6-143e1aa45aa2"
+        },
+        {
+          "id": "c138fd46-d982-4402-b584-e308aadc401f"
+        },
+        {
+          "id": "78f5edae-040a-4857-a6fb-90fecc9edac7"
+        },
+        {
+          "id": "4e9f9a8d-0821-4e7d-bb6a-cfa14dfd064c"
+        },
+        {
+          "id": "a19038de-a9ce-43e2-a4b7-5ad46c9e70b4"
+        }
+      ]
+    },
+    {
+      "iso3": "MDV",
+      "old_slug": "geoboundaries-admin-boundaries-for-maldives",
+      "new_slug": "mdv-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "c7f14d3f-bcb6-45ed-889e-ac494e344ae6",
+      "resources": [
+        {
+          "id": "a7d2a4fe-e98e-4324-a812-83b341e5d798"
+        },
+        {
+          "id": "ef5c0b16-908e-4354-95c4-bb1356c5d85b"
+        },
+        {
+          "id": "e5276259-9493-4239-addf-8dd9039fd039"
+        },
+        {
+          "id": "ce1d6d39-0544-478b-97c7-96e82edbf99e"
+        },
+        {
+          "id": "af003c08-d41e-4f36-b584-632b127911bb"
+        },
+        {
+          "id": "cbc2a94d-b87f-4c9e-8de6-2d943f856676"
+        },
+        {
+          "id": "50e7b0d1-2592-4f3a-91a3-cf23adb1e521"
+        },
+        {
+          "id": "ee1b3fd8-7c59-4916-972e-2008c99ecf24"
+        },
+        {
+          "id": "914e63af-d5db-4b7f-8cc5-260398c916b4"
+        },
+        {
+          "id": "ea67f62e-b466-4e62-b035-204b0f7a9edb"
+        },
+        {
+          "id": "15c6429e-29d8-4366-bd4f-26c60872524b"
+        },
+        {
+          "id": "0503b250-14e1-4dd9-b162-4d9d60c6c994"
+        }
+      ]
+    },
+    {
+      "iso3": "MEX",
+      "old_slug": "geoboundaries-admin-boundaries-for-mexico",
+      "new_slug": "mex-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "c002a3bd-6015-4a6b-a604-944817ae90aa",
+      "resources": [
+        {
+          "id": "5d95337f-59b2-43a5-b598-7247fb7dedfe"
+        },
+        {
+          "id": "73bf0f10-7e59-4fea-b10a-26390e269630"
+        },
+        {
+          "id": "62d4a58e-2656-4632-8f50-0a1481eae226"
+        },
+        {
+          "id": "3e0152eb-3001-447f-aad9-e7a57dd0c60a"
+        },
+        {
+          "id": "4aa6981b-f3b4-4ad9-9a2e-3a2877839c40"
+        },
+        {
+          "id": "db66c93a-472f-4c4f-89d5-692b9f3002f2"
+        },
+        {
+          "id": "a97a76f9-fbaf-4adc-85a3-4ed784dabc14"
+        },
+        {
+          "id": "72790942-830f-41e6-909f-fca4672962df"
+        },
+        {
+          "id": "b04f8a31-6b15-4f9f-930a-44374bd4058c"
+        },
+        {
+          "id": "01245dae-63db-4cf1-b4f1-ba78a7308951"
+        },
+        {
+          "id": "068d1ac8-324c-48c5-b42b-73fcefe891f5"
+        },
+        {
+          "id": "c6ce9494-48cc-4731-a2fd-b91fec758229"
+        }
+      ]
+    },
+    {
+      "iso3": "MHL",
+      "old_slug": "geoboundaries-admin-boundaries-for-marshall-islands",
+      "new_slug": "mhl-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "d26170ef-b562-432c-8f4f-e5cbffbc254a",
+      "resources": [
+        {
+          "id": "bbdbe141-c3a7-4004-aec9-bf2314d14803"
+        },
+        {
+          "id": "ba5cdf6f-8223-44e1-959c-7bbb74d9ee9a"
+        },
+        {
+          "id": "a05d0e1f-4160-40c1-b4c6-d4c5ca8f67f5"
+        },
+        {
+          "id": "d37ff662-066a-4de5-8a88-a4e2986d31d2"
+        },
+        {
+          "id": "fb6c06f8-7259-422b-9489-8e73f86e459c"
+        },
+        {
+          "id": "d87f955a-5a48-4133-96c3-5d5acb6c36af"
+        },
+        {
+          "id": "fb208fa3-95e6-425f-a0b2-f79b68df36f1"
+        },
+        {
+          "id": "f51e011b-82ed-4766-9a8d-4e85194e60cd"
+        }
+      ]
+    },
+    {
+      "iso3": "MMR",
+      "old_slug": "geoboundaries-admin-boundaries-for-myanmar",
+      "new_slug": "mmr-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "8621777d-2762-40a2-8ca4-93e06835a7e3",
+      "resources": [
+        {
+          "id": "85d574c9-7998-4228-ba34-3706aa03cd48"
+        },
+        {
+          "id": "cef865c7-1a63-44c2-bced-409a5a6bb2ab"
+        },
+        {
+          "id": "cf0a7cee-3e90-411c-85df-97e27c641ed7"
+        },
+        {
+          "id": "ab729a80-4bf3-4d28-b5ef-48f74d5303de"
+        },
+        {
+          "id": "9941414e-a5cb-46d7-b5e0-649c27e534d2"
+        },
+        {
+          "id": "c5a6df26-6043-4910-88c4-5140dda0c03d"
+        },
+        {
+          "id": "9a0f2c8b-0dcb-4a5e-a0b4-dde225f32c54"
+        },
+        {
+          "id": "4aa7c6f4-3b2a-42d5-8f41-2e07bc3ec46b"
+        },
+        {
+          "id": "7f32e2fa-8387-410e-a129-1b106e730aa8"
+        },
+        {
+          "id": "7db9f9d2-60b3-487d-b7a3-0b7df5917543"
+        },
+        {
+          "id": "75a9b741-c905-471c-a228-d7755e60606c"
+        },
+        {
+          "id": "9a5b7822-24c2-4d68-b1a9-a5637b56b3ba"
+        },
+        {
+          "id": "6cd2414f-b4cf-49fc-9e08-1bcc6941b9af"
+        },
+        {
+          "id": "a5fd8250-041f-4918-8e30-76b040665716"
+        },
+        {
+          "id": "ac917290-e766-4ba2-858d-62d7cfe6efe2"
+        },
+        {
+          "id": "68bd93f3-a0af-476b-b7f1-b0cd7bd814e4"
+        }
+      ]
+    },
+    {
+      "iso3": "MNE",
+      "old_slug": "geoboundaries-admin-boundaries-for-montenegro",
+      "new_slug": "mne-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "15c53644-46e1-4f64-9839-081ef09ff03e",
+      "resources": [
+        {
+          "id": "26860ad3-15aa-431d-8b06-cbaf9d08f78f"
+        },
+        {
+          "id": "9e301a67-38b6-47c8-a3f9-223f549d1e54"
+        },
+        {
+          "id": "b436bbc3-41f6-43d8-81a8-a92eac2c5656"
+        },
+        {
+          "id": "2c51cf6f-6507-4694-ab76-008e554a4420"
+        },
+        {
+          "id": "24bdfa1c-a113-40af-a33f-a30f7e97ae3b"
+        },
+        {
+          "id": "27b0fef2-15dc-49c5-bbd4-16e02ded0129"
+        },
+        {
+          "id": "f428ab7d-0c2c-468d-9e01-e7ef4f3429fd"
+        },
+        {
+          "id": "1f68e62d-3a82-413f-8535-42f33148306c"
+        }
+      ]
+    },
+    {
+      "iso3": "MNG",
+      "old_slug": "geoboundaries-admin-boundaries-for-mongolia",
+      "new_slug": "mng-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "652f31a9-5b22-4825-a6e5-1df039102f22",
+      "resources": [
+        {
+          "id": "42d4bb74-5d26-46fa-b193-0ce0327538d2"
+        },
+        {
+          "id": "c5565a60-95dd-471d-b2e9-60545578d658"
+        },
+        {
+          "id": "186fdb03-805d-4742-a668-293c4df6d38d"
+        },
+        {
+          "id": "f4d842a7-a378-48c2-b246-4fdc9a040840"
+        },
+        {
+          "id": "9c1d39e1-7289-4254-a3a5-dc9490f9c6b7"
+        },
+        {
+          "id": "f15c39d1-c5a9-4126-a02f-5493e551c1d5"
+        },
+        {
+          "id": "b2e564ff-a76b-44c2-838b-bc77914d660a"
+        },
+        {
+          "id": "4cefeac3-aff7-4437-889b-bd35b163bfcd"
+        },
+        {
+          "id": "2aafe817-47cf-48c7-a959-0d7483848452"
+        },
+        {
+          "id": "4ed4b386-874a-47a3-b957-df76f0ff45eb"
+        },
+        {
+          "id": "1e9574b4-b9b3-4ae0-9d6f-60ca52cfe9cd"
+        },
+        {
+          "id": "5c2e08f1-5b36-44c2-a78b-8731dc179e81"
+        }
+      ]
+    },
+    {
+      "iso3": "MOZ",
+      "old_slug": "geoboundaries-admin-boundaries-for-mozambique",
+      "new_slug": "moz-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "47a971fa-f285-4103-a783-5d12add7aef8",
+      "resources": [
+        {
+          "id": "02e983df-f992-462d-b1a1-898fa959434d"
+        },
+        {
+          "id": "e98c18e6-a5d4-4e36-8cfe-946839699a5f"
+        },
+        {
+          "id": "59a9c83b-152a-4479-b8e2-0e1ab97af394"
+        },
+        {
+          "id": "471fc6ad-9569-4794-8268-56c81882363f"
+        },
+        {
+          "id": "e7af1bcd-c622-4f8c-b029-51fb17c7cc23"
+        },
+        {
+          "id": "309ee6ce-5d58-40cf-94ac-8d9e57f43b46"
+        },
+        {
+          "id": "210dc7c0-c9a0-4857-b8ab-9c9ba64f66df"
+        },
+        {
+          "id": "2ddc637a-952b-4726-ad9a-d4db5a9d749e"
+        },
+        {
+          "id": "41b59b6d-99bd-41c8-a676-55260f04054c"
+        },
+        {
+          "id": "96713e4f-e016-4feb-b9e5-222991ed8512"
+        },
+        {
+          "id": "376bf400-08de-4d72-978c-2e64f0b4688f"
+        },
+        {
+          "id": "b44cd13d-1cf5-4b5b-ac7e-f46da49437e2"
+        },
+        {
+          "id": "d618ec7a-88f0-40f5-9924-4b75af2cbc7f"
+        },
+        {
+          "id": "8458ef38-e8ad-4fbb-a2d5-8d8f56283472"
+        },
+        {
+          "id": "66006d0b-2fd9-45e4-a21c-95e0633cd932"
+        },
+        {
+          "id": "cc34c13d-2ece-495b-8b25-763fac0050e8"
+        }
+      ]
+    },
+    {
+      "iso3": "MRT",
+      "old_slug": "geoboundaries-admin-boundaries-for-mauritania",
+      "new_slug": "mrt-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "db40799e-e1fb-4277-a17c-46c15b30e5f2",
+      "resources": [
+        {
+          "id": "5a370cce-252a-4045-8ee9-ff04b36377ea"
+        },
+        {
+          "id": "7092260d-3085-4dde-9930-4188123c4bf1"
+        },
+        {
+          "id": "06613c36-4fc0-448a-b7db-f9f52629a62b"
+        },
+        {
+          "id": "7ab522fb-5ff8-44e6-872c-ba31d0d317ed"
+        },
+        {
+          "id": "a14fdc67-511e-4932-9021-e39843b7b894"
+        },
+        {
+          "id": "3091b4a0-632e-45a4-90cc-bca18c9a8e6e"
+        },
+        {
+          "id": "ca33f584-0ada-4d45-9788-5da194cd5ad5"
+        },
+        {
+          "id": "c98a0e91-6537-44ef-9b91-413cc3627fc3"
+        },
+        {
+          "id": "98e9a02f-ebed-4e36-bdb4-ccd32e055d8f"
+        },
+        {
+          "id": "130fd75a-7fa5-4f72-ba6e-4c4acb2ba22b"
+        },
+        {
+          "id": "39620277-2cbd-4ba4-bd68-617d30029ae8"
+        },
+        {
+          "id": "943dad4b-9ad5-403d-80a9-b7559b7fdd24"
+        }
+      ]
+    },
+    {
+      "iso3": "MUS",
+      "old_slug": "geoboundaries-admin-boundaries-for-mauritius",
+      "new_slug": "mus-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "c8545c61-a436-40d7-9f38-5916062b9f53",
+      "resources": [
+        {
+          "id": "e7ecbd5b-4f25-4f0a-ad82-349128fabbe9"
+        },
+        {
+          "id": "d8734135-3947-431f-a19d-86201218cfc0"
+        },
+        {
+          "id": "27830724-7dcf-4845-aa06-4e71968fc42d"
+        },
+        {
+          "id": "3f5525cc-9a9a-455a-be4e-563b3757321d"
+        },
+        {
+          "id": "f6c88532-0715-46bd-9c98-4d14d220a315"
+        },
+        {
+          "id": "29ad5707-93e3-463f-b052-eb4a650f3bb8"
+        },
+        {
+          "id": "ec5380cf-f279-407a-88b8-0446f2b4d3ad"
+        },
+        {
+          "id": "b1fbf5a1-874a-4cb7-957a-76606205cd51"
+        }
+      ]
+    },
+    {
+      "iso3": "MWI",
+      "old_slug": "geoboundaries-admin-boundaries-for-malawi",
+      "new_slug": "mwi-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "bc9d9984-c980-4b45-b275-b1e637a017a3",
+      "resources": [
+        {
+          "id": "6c124771-ba1c-4037-8054-8062e8b76126"
+        },
+        {
+          "id": "cd5c3604-17ac-412b-87f2-7d3c344da9fa"
+        },
+        {
+          "id": "e4ad308c-d92c-4d44-b909-1ab1fbe0bfbe"
+        },
+        {
+          "id": "112c184c-d4a2-44ab-a956-ab5c9309fecb"
+        },
+        {
+          "id": "7d2dc7da-e3a9-4f31-a09d-3715ae4a8ba2"
+        },
+        {
+          "id": "6f50ffb5-9d05-4fb5-beaa-12595a1a0c30"
+        },
+        {
+          "id": "8bb7af62-8f79-4903-b229-47cc8aa2e91c"
+        },
+        {
+          "id": "e7d1d98a-e321-4eab-8e8c-44e1fcd67621"
+        },
+        {
+          "id": "536dbc7a-0179-43b5-ae66-66d2dee7549f"
+        },
+        {
+          "id": "effffea9-0a9f-4750-a155-97437cfdf5ea"
+        },
+        {
+          "id": "45947bd5-c786-4b64-89e5-e8a6ca27407d"
+        },
+        {
+          "id": "d99729b4-430d-4539-8d06-80eafc31ac01"
+        },
+        {
+          "id": "297017dc-9085-436b-968f-0e3538044d1b"
+        },
+        {
+          "id": "dea74fed-cd78-4b6f-8def-fd5f05536511"
+        },
+        {
+          "id": "cfd57ba1-3d2f-4b9e-b4f3-e1fe81c29eef"
+        },
+        {
+          "id": "daaba2e9-6760-44c3-9960-ec8b5af0d2b9"
+        }
+      ]
+    },
+    {
+      "iso3": "MYS",
+      "old_slug": "geoboundaries-admin-boundaries-for-malaysia",
+      "new_slug": "mys-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "7c249fe4-19da-4f7c-840c-df621ebb8213",
+      "resources": [
+        {
+          "id": "51a1f58f-08f2-4d98-b97a-9a53a4421506"
+        },
+        {
+          "id": "e1ec6ce8-d93e-4579-a030-9a7ec09e779e"
+        },
+        {
+          "id": "0ec70d3c-a643-4c26-b7dd-cb368a909bbb"
+        },
+        {
+          "id": "5ec0f699-4da9-4a35-b947-95388edd3a89"
+        },
+        {
+          "id": "55b3dd6f-5786-4dce-b32f-5eca9bc8c16d"
+        },
+        {
+          "id": "2cdff526-c485-41f1-88e8-05245b2e86dd"
+        },
+        {
+          "id": "75176815-1222-4e0d-a309-31dc0a8f1f4f"
+        },
+        {
+          "id": "3a67e4d5-320a-4350-9bc2-6aed3ec928e4"
+        },
+        {
+          "id": "a4e665c7-4db7-4087-b3d8-2c93ed8dfac2"
+        },
+        {
+          "id": "bee65372-7720-466e-a11e-7197bd7a6be6"
+        },
+        {
+          "id": "ede4640f-42ee-4914-963f-7eafdb00c24e"
+        },
+        {
+          "id": "2561658f-aac6-4aab-b916-21d2f061ab53"
+        },
+        {
+          "id": "658d0a45-f7e0-48d2-bcf8-85244aa5eb21"
+        },
+        {
+          "id": "ec59cb12-93e0-4af2-aad2-730fd409c627"
+        },
+        {
+          "id": "0f98e036-33d3-4756-82a8-f7d80cd09208"
+        },
+        {
+          "id": "5098f4c4-90f8-4d62-992c-9a5b7b29f19e"
+        }
+      ]
+    },
+    {
+      "iso3": "NAM",
+      "old_slug": "geoboundaries-admin-boundaries-for-namibia",
+      "new_slug": "nam-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "3a17d4ed-9dfb-4ada-a1c1-02b2a89b8514",
+      "resources": [
+        {
+          "id": "9e7fd160-1793-4364-97f7-a1252ce93db7"
+        },
+        {
+          "id": "5383f5d5-72a3-40a1-98e7-eddff94af4aa"
+        },
+        {
+          "id": "954fa42d-e9de-4eb8-9176-2da09919c3e7"
+        },
+        {
+          "id": "4b53d0f2-4b79-464d-9afd-a3b016469f85"
+        },
+        {
+          "id": "7060fd71-61d3-4c08-bea6-818bca53a46c"
+        },
+        {
+          "id": "e2ad81bc-a5f7-43cf-a83b-8f197a5cbb95"
+        },
+        {
+          "id": "33759889-8656-4037-b483-1167e11b43ce"
+        },
+        {
+          "id": "fdb8c74d-20af-4da6-802d-3f8e4710a9ce"
+        },
+        {
+          "id": "9899484b-870f-48bc-b7be-8eda1a0edbb0"
+        },
+        {
+          "id": "b6fdb816-e7cb-4050-a908-240838333372"
+        },
+        {
+          "id": "e7aaf3c8-54f4-4de7-9ddc-690e2c16b101"
+        },
+        {
+          "id": "0a84fa01-f2ba-452b-9d79-6236dbb4cc4b"
+        }
+      ]
+    },
+    {
+      "iso3": "NER",
+      "old_slug": "geoboundaries-admin-boundaries-for-niger",
+      "new_slug": "ner-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "231893f9-faea-4836-8ea3-7cbe91994547",
+      "resources": [
+        {
+          "id": "cc5aff37-74bb-4b12-b79a-93f85aba42a9"
+        },
+        {
+          "id": "eb7969d3-66c5-4a02-9f2b-8d5abdacb7e3"
+        },
+        {
+          "id": "357f3af5-377e-4dbc-81e9-9e64c0ffc1c4"
+        },
+        {
+          "id": "cd8f9566-bade-40c1-95dc-151922584128"
+        },
+        {
+          "id": "918c6616-1e81-4b35-b4bb-f4e11a85259c"
+        },
+        {
+          "id": "dea7a2ab-c826-437d-87a6-5b0f0cf19d9c"
+        },
+        {
+          "id": "e900df55-dd4f-4b7e-b38f-7fd676bca573"
+        },
+        {
+          "id": "d08eb2e1-8c76-4e37-b2b2-9cd8ca3ffa7a"
+        },
+        {
+          "id": "56bda5bb-f607-42cd-9cec-cd5fd26c80a5"
+        },
+        {
+          "id": "79fb313e-6aa2-4359-bf74-61dc9dbe7759"
+        },
+        {
+          "id": "f8f409b8-a6b5-45fa-857c-495cf3ce9371"
+        },
+        {
+          "id": "b59963cb-b564-4186-a7c7-120e8195b59c"
+        },
+        {
+          "id": "999d6ba5-41f9-4cef-a9f2-513271ec898a"
+        },
+        {
+          "id": "b9185133-e8d0-48e1-bf38-d8ee5a3d335e"
+        },
+        {
+          "id": "16d9acca-1f8e-45f9-be5c-053c4249fba2"
+        },
+        {
+          "id": "dcba09ac-c57d-44ee-8f14-c6e1bb452f2e"
+        }
+      ]
+    },
+    {
+      "iso3": "NGA",
+      "old_slug": "geoboundaries-admin-boundaries-for-nigeria",
+      "new_slug": "nga-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "b505556e-1b18-4541-9160-78e8d0776311",
+      "resources": [
+        {
+          "id": "616c4cdb-0d18-4975-b9c8-34aa687c235a"
+        },
+        {
+          "id": "22063150-7395-455f-95ee-f323650c788d"
+        },
+        {
+          "id": "d46cc25f-6d4d-4c07-844b-83de955549b7"
+        },
+        {
+          "id": "07cc1478-ec55-44f6-a350-7845c157da88"
+        },
+        {
+          "id": "3a198c00-bb58-45e2-b6ce-ca625eb0246a"
+        },
+        {
+          "id": "c787fcac-4432-4f66-a247-42736413e639"
+        },
+        {
+          "id": "5908e261-5213-417c-8cfa-0a431f1d1f31"
+        },
+        {
+          "id": "285afa1a-747e-4f1a-8557-b2e1d642e499"
+        },
+        {
+          "id": "331860a8-aef1-4d1a-86d7-04d5e084f43e"
+        },
+        {
+          "id": "7c62f829-5b06-4ed1-982e-1c0a626525b8"
+        },
+        {
+          "id": "7078f5c5-ba0f-42d7-95d0-62308f87bc61"
+        },
+        {
+          "id": "31997f0d-e6cf-404f-b122-32fb3099e2aa"
+        }
+      ]
+    },
+    {
+      "iso3": "NIC",
+      "old_slug": "geoboundaries-admin-boundaries-for-nicaragua",
+      "new_slug": "nic-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "b657a5a4-0cf8-45dd-b137-ff1eb315510e",
+      "resources": [
+        {
+          "id": "618fe495-8669-4994-9ace-e84d10ad1126"
+        },
+        {
+          "id": "de28fc10-9b83-43e9-9700-dd30c65b3e4c"
+        },
+        {
+          "id": "f471b77c-1546-4947-a9e0-86627e94ce19"
+        },
+        {
+          "id": "99876414-b5a7-441a-aa54-ed0cfe1a5573"
+        },
+        {
+          "id": "1ca55d83-1c8b-499c-8dd8-5c5f27531ba4"
+        },
+        {
+          "id": "6ec971a8-6bcb-4048-b957-da70a6e5774d"
+        },
+        {
+          "id": "4eafa008-ceec-4743-a377-4b56fd6484be"
+        },
+        {
+          "id": "aa34e1c8-fb4b-40a6-b1cc-28539be9db78"
+        },
+        {
+          "id": "3bfeb222-0342-4257-a27a-4e03faf20705"
+        },
+        {
+          "id": "160b471a-c867-49f7-9081-c4c489209823"
+        },
+        {
+          "id": "947d18df-02c7-46e9-88e5-a8704088b0f8"
+        },
+        {
+          "id": "12d00e36-43d5-4546-97e9-59212017036c"
+        }
+      ]
+    },
+    {
+      "iso3": "NPL",
+      "old_slug": "geoboundaries-admin-boundaries-for-nepal",
+      "new_slug": "npl-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "55f9596c-a33d-4c7f-a6fb-163e2a3423e8",
+      "resources": [
+        {
+          "id": "27146dc9-dd5e-4770-a323-59d04a1295e9"
+        },
+        {
+          "id": "b8791dd5-b08f-44e9-bb25-47fe2fea8e57"
+        },
+        {
+          "id": "fe157d6d-02f8-47b7-9ded-4fef5d0df5af"
+        },
+        {
+          "id": "23d2fe8a-bb1d-4618-9c50-596da7d7b60c"
+        },
+        {
+          "id": "8c85e68b-ed35-48d0-847d-cf47eb4bb6d6"
+        },
+        {
+          "id": "2e9967f9-b74d-42cb-b268-f79216346dce"
+        },
+        {
+          "id": "6bb44f2d-ae64-497e-ba17-d21014e30ca4"
+        },
+        {
+          "id": "13362299-8161-4227-88a8-62a1548ef3b4"
+        },
+        {
+          "id": "b0142a14-9518-41b9-b82f-5fe3d9e75e90"
+        },
+        {
+          "id": "7457a2e4-b646-4430-a98a-c9e1da0ea8aa"
+        },
+        {
+          "id": "6fb0d792-347a-4835-a07d-27cddc771ee7"
+        },
+        {
+          "id": "b7f062a7-4d8f-49fb-bbc2-4dd6fd30771d"
+        },
+        {
+          "id": "51a0f06c-0cb7-4f7b-be13-78339975816d"
+        },
+        {
+          "id": "379398d1-3d32-43d8-827d-20a94763bd4a"
+        },
+        {
+          "id": "33b7d6f8-fe1d-4193-9fb2-9d7368fc02a3"
+        },
+        {
+          "id": "c96343b6-ddaf-4f12-8596-8c05d01b8260"
+        }
+      ]
+    },
+    {
+      "iso3": "NRU",
+      "old_slug": "geoboundaries-admin-boundaries-for-nauru",
+      "new_slug": "nru-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "296ac395-2365-45dd-aa60-16150865f4ec",
+      "resources": [
+        {
+          "id": "3ec01524-af78-4e60-82cc-9d02e7d5d260"
+        },
+        {
+          "id": "2cd9d605-a045-4714-9524-fd05d814d7f3"
+        },
+        {
+          "id": "b0eecd18-3a67-4258-86ca-073f64bcb2d0"
+        },
+        {
+          "id": "044b7882-7ffe-40d1-93b0-1c8c9a87740a"
+        },
+        {
+          "id": "e3a08d57-f25b-4a16-b421-0ac3cc4023cc"
+        },
+        {
+          "id": "abcf3871-1299-430d-8f7c-1e32d4075510"
+        },
+        {
+          "id": "4dfaf443-d75a-4fb7-9d30-ab578354487a"
+        },
+        {
+          "id": "0ceab6e4-dc1c-455c-8ecf-4dfdde330229"
+        }
+      ]
+    },
+    {
+      "iso3": "PAK",
+      "old_slug": "geoboundaries-admin-boundaries-for-pakistan",
+      "new_slug": "pak-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "89718b94-b1a0-43c8-80a2-6244c3923f4b",
+      "resources": [
+        {
+          "id": "d32b09dd-e5a1-42e0-b4f5-f7d10a3fc003"
+        },
+        {
+          "id": "5e9a01d8-2753-4daf-b365-c658d3d4aaf7"
+        },
+        {
+          "id": "917b9b6d-4274-448b-b861-2858d514e265"
+        },
+        {
+          "id": "7e3160e9-5810-4d1d-82db-b369152a8820"
+        },
+        {
+          "id": "8af1ee51-0c22-49ab-9c3b-1818e2b52494"
+        },
+        {
+          "id": "7f0e394e-0cf3-433b-b94b-cf37458e0667"
+        },
+        {
+          "id": "f2828645-ea48-4c72-a573-7e69033b4c65"
+        },
+        {
+          "id": "09ef711e-5964-4e27-8aec-f4154749777f"
+        },
+        {
+          "id": "974cd3c3-f4be-4132-930f-2061bf52bc14"
+        },
+        {
+          "id": "3d86d1b5-90f1-4a47-a747-4ceb63e2a52b"
+        },
+        {
+          "id": "6848abd9-2f37-438c-85ed-4baa91337f9a"
+        },
+        {
+          "id": "8ab577d9-ddd0-4005-9b41-7f93d6aa9e8c"
+        },
+        {
+          "id": "d9a39c4d-8af8-40da-904d-ff0d2ce5336f"
+        },
+        {
+          "id": "57ae9f20-f600-42d3-92d7-ac409097bc92"
+        },
+        {
+          "id": "c54d2365-9671-48d0-b6fe-878d12e6bbfc"
+        },
+        {
+          "id": "d4a81a04-0089-4f71-ae72-4da4395afb87"
+        }
+      ]
+    },
+    {
+      "iso3": "PCN",
+      "old_slug": "geoboundaries-admin-boundaries-for-pitcairn",
+      "new_slug": "pcn-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "a72c35be-0ea1-4806-ab40-542ddf0592b3",
+      "resources": [
+        {
+          "id": "5f004dbb-277d-4525-af92-29a1680a72ba"
+        },
+        {
+          "id": "6cad790b-f106-4961-a64a-661bd38a9486"
+        },
+        {
+          "id": "a549cbf0-a1e4-44a0-ac4d-7a5b0783d980"
+        },
+        {
+          "id": "a3df4689-7eaf-4905-9a65-b86d963b1188"
+        }
+      ]
+    },
+    {
+      "iso3": "PER",
+      "old_slug": "geoboundaries-admin-boundaries-for-peru",
+      "new_slug": "per-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "e66877c3-a0ad-4a2c-bc76-ed2dfc57c9e7",
+      "resources": [
+        {
+          "id": "7cca7828-9c13-486b-aadf-aa1d67a6e92d"
+        },
+        {
+          "id": "8194751d-b024-4d57-beeb-198d271dd66e"
+        },
+        {
+          "id": "c77b5189-20db-47da-83fd-bc7805498c38"
+        },
+        {
+          "id": "c6881ef1-1cf2-49fa-80d2-4780d6287b01"
+        },
+        {
+          "id": "2cee2f5e-9b16-4b60-9f1b-339b88d634d4"
+        },
+        {
+          "id": "55cf5a1f-4e5f-4fed-86a0-b231fe0068d8"
+        },
+        {
+          "id": "3d3f12ea-ec85-4968-89c9-dad85b91b73f"
+        },
+        {
+          "id": "ec82d812-a3a6-419b-8708-bcd98d8677b1"
+        },
+        {
+          "id": "cd697162-8310-44f7-92a0-72b0bc5f17d6"
+        },
+        {
+          "id": "6499403a-c2d7-453e-a696-4d4a6e9ffbe2"
+        },
+        {
+          "id": "16bd8c39-da30-482e-a783-61c18a633b5b"
+        },
+        {
+          "id": "7f8b583f-4df7-4d42-8d75-4a7e75683c12"
+        }
+      ]
+    },
+    {
+      "iso3": "PNG",
+      "old_slug": "geoboundaries-admin-boundaries-for-papua-new-guinea",
+      "new_slug": "png-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "168ea66f-c7f6-4c40-8873-3031136459b0",
+      "resources": [
+        {
+          "id": "c1c33b98-6871-47fb-af03-f3534aa5a8a4"
+        },
+        {
+          "id": "f478e4bf-dc3a-4685-b435-52490914bb44"
+        },
+        {
+          "id": "45c74434-c6d8-4366-bda1-4a6d017a2886"
+        },
+        {
+          "id": "4d78bf74-a50c-45d7-8018-7d296cc2a713"
+        },
+        {
+          "id": "ce162f85-6029-47d8-8888-3de35d2a46a6"
+        },
+        {
+          "id": "cf6c5eae-c31e-4693-ad52-cd8c4985fb22"
+        },
+        {
+          "id": "b67942f6-5486-4f24-9df2-6fb230d3be0e"
+        },
+        {
+          "id": "9ff54197-ee65-418c-a0a9-6753098ad485"
+        },
+        {
+          "id": "65465eb5-38fb-49ad-983b-330b100745d5"
+        },
+        {
+          "id": "5e08131c-4e07-44e8-a636-fae58a386146"
+        },
+        {
+          "id": "95e7c162-92dd-4ec2-933d-e23be7da28c7"
+        },
+        {
+          "id": "9e1dc524-fd42-43e0-9b57-134332fa3472"
+        },
+        {
+          "id": "f64dfb1b-7afe-42e0-8a72-1a15ef3aaa04"
+        },
+        {
+          "id": "dde2fa67-cf2f-47ff-9fd4-2a2498cfb4bf"
+        },
+        {
+          "id": "3004f855-633e-470c-86b2-63b43da383ce"
+        },
+        {
+          "id": "5384d6eb-bb3c-415f-b783-0d2024c56f5d"
+        }
+      ]
+    },
+    {
+      "iso3": "PRY",
+      "old_slug": "geoboundaries-admin-boundaries-for-paraguay",
+      "new_slug": "pry-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "e993ebf0-0ccb-4b9c-a5d0-00f3d8839989",
+      "resources": [
+        {
+          "id": "2e6e4af3-7a83-4cad-91f1-37d6f256a5a3"
+        },
+        {
+          "id": "251c1343-d64b-4e9e-9b81-3c520ddf12b9"
+        },
+        {
+          "id": "e6779bbb-93cb-4cdd-83f1-9b17b1a84e81"
+        },
+        {
+          "id": "d5e26a69-9818-4405-ac68-0d282726f43b"
+        },
+        {
+          "id": "91597f9d-d4c0-4e25-aaad-f990223398b7"
+        },
+        {
+          "id": "efa11889-d3c1-4f22-9028-fe5e37efac86"
+        },
+        {
+          "id": "d1e45223-2926-4c9b-907c-77b421ba47ab"
+        },
+        {
+          "id": "41f9c8a2-53eb-4a34-9f2d-47a04bbb2d90"
+        },
+        {
+          "id": "f207dec0-1078-49f1-97c6-40d0b8c15235"
+        },
+        {
+          "id": "1f140535-e5a1-4fa8-b94f-8c86860d5785"
+        },
+        {
+          "id": "426ac064-4314-45ed-908b-77a8f380829f"
+        },
+        {
+          "id": "1833ed83-0636-4277-879d-d58387293b35"
+        }
+      ]
+    },
+    {
+      "iso3": "PSE",
+      "old_slug": "geoboundaries-admin-boundaries-for-state-of-palestine",
+      "new_slug": "pse-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "03a70a5b-ef9f-43b3-8d20-181e68af2832",
+      "resources": [
+        {
+          "id": "08b694f5-97fc-41e3-9f64-129a04029768"
+        },
+        {
+          "id": "0e04aae9-9704-4875-ac51-7ef9bb75de57"
+        },
+        {
+          "id": "149e59ec-3ac6-48d3-9dd7-2c79fe3bf284"
+        },
+        {
+          "id": "f4f74750-a6c6-4771-91e6-ff16f97e1f4b"
+        },
+        {
+          "id": "c4e59ed6-4b81-4a36-9489-ce6b7d61f759"
+        },
+        {
+          "id": "add7d856-ab14-45d1-ad33-c886344dde2d"
+        },
+        {
+          "id": "88e08c74-1123-4575-9b81-ff448b5a4975"
+        },
+        {
+          "id": "b75e4179-f163-4d1c-b132-6d0985c1018f"
+        },
+        {
+          "id": "8ca7c518-beac-435c-bc26-eb02d15ec947"
+        },
+        {
+          "id": "ddf97352-ba81-4d51-83a5-9e9fe315b957"
+        },
+        {
+          "id": "35982b7f-d49e-49fd-8e32-2997c8edb490"
+        },
+        {
+          "id": "fd1fcfac-6b95-4cee-b811-c2271a828e2e"
+        }
+      ]
+    },
+    {
+      "iso3": "ROU",
+      "old_slug": "geoboundaries-admin-boundaries-for-romania",
+      "new_slug": "rou-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "d22704e2-25b9-4f1d-ac46-1a6233ece016",
+      "resources": [
+        {
+          "id": "8e511969-e73d-4237-810b-fdaff620ac35"
+        },
+        {
+          "id": "2c222bf6-1456-40ec-9a8f-a2eff1f68389"
+        },
+        {
+          "id": "3c2b1e84-31c6-4a4d-9731-798ab4a8c309"
+        },
+        {
+          "id": "9af8061b-9c81-42a3-ac52-b897cf3f3192"
+        },
+        {
+          "id": "bd559745-759e-4ff3-99ee-f6f54f18988a"
+        },
+        {
+          "id": "5907766e-1e44-49f1-a764-6a49da7b43c3"
+        },
+        {
+          "id": "8ada9997-38ab-4db8-957b-b10364c4aba4"
+        },
+        {
+          "id": "3690b5ff-9848-469c-9cb8-fc34d51cb36f"
+        },
+        {
+          "id": "ac354026-4fdc-4f3f-910c-304e5f031930"
+        },
+        {
+          "id": "a627f662-aa53-4688-a816-1d03d9557bb2"
+        },
+        {
+          "id": "aeec9d2b-620b-4a71-b4f5-6cb2235e0289"
+        },
+        {
+          "id": "8b658591-130d-4f03-87b2-864601bc2e51"
+        }
+      ]
+    },
+    {
+      "iso3": "RUS",
+      "old_slug": "geoboundaries-admin-boundaries-for-russian-federation",
+      "new_slug": "rus-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "af7f2770-0027-41aa-a4f1-c3314f8a61d4",
+      "resources": [
+        {
+          "id": "e961d085-602f-4820-8684-0ee93c9170ea"
+        },
+        {
+          "id": "ce22f7c6-e463-403d-b814-a008b30fbba6"
+        },
+        {
+          "id": "16ba5604-b656-4342-8c4c-a4da2a857469"
+        },
+        {
+          "id": "02b4e3ca-4e5d-4433-96b7-8f907e754711"
+        },
+        {
+          "id": "47993bb4-a60f-4b7e-b89b-2a1e36c50b42"
+        },
+        {
+          "id": "6bd954b2-5967-4398-ace4-a7fa42f11de0"
+        },
+        {
+          "id": "64ad5149-0d24-4372-a52d-ba029059770f"
+        },
+        {
+          "id": "84591567-6a27-4bbd-9246-b2bdcc7847bf"
+        },
+        {
+          "id": "28783f38-9e47-417a-bd99-9946d08e4c5c"
+        },
+        {
+          "id": "e309fcd9-f02e-4456-ab44-6b3d5d8a02bf"
+        },
+        {
+          "id": "9cc5bab2-97ba-4cd8-bb2e-97e17b89ce94"
+        },
+        {
+          "id": "ed14cfb0-3380-4522-b028-de37e5814816"
+        }
+      ]
+    },
+    {
+      "iso3": "RWA",
+      "old_slug": "geoboundaries-admin-boundaries-for-rwanda",
+      "new_slug": "rwa-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "2c9a672b-12df-40f4-8d8c-c4da541b51c6",
+      "resources": [
+        {
+          "id": "4b667672-f448-478c-8f82-664c8c80d8a9"
+        },
+        {
+          "id": "aea3ae12-d472-4a2a-a7ba-a18113339510"
+        },
+        {
+          "id": "6d8c5357-b4f8-420d-83b2-5f726cd5b332"
+        },
+        {
+          "id": "8c50bf2f-b24c-4487-9910-817039cc889f"
+        },
+        {
+          "id": "688db306-9a46-4cdb-827f-ddcfdc322fd0"
+        },
+        {
+          "id": "926a51be-6ac8-470e-9be7-c96eae58ac4c"
+        },
+        {
+          "id": "ed9b7bd8-e51b-4878-82c0-742f612a4e7a"
+        },
+        {
+          "id": "cbc141d8-759a-4903-ba1b-f06e49dd03fd"
+        },
+        {
+          "id": "942abc01-84e5-489d-81a1-e80fb038517c"
+        },
+        {
+          "id": "90508cea-aef3-40dc-9df1-308608e122da"
+        },
+        {
+          "id": "e11d094c-8475-49a2-897f-6ef8ff73dbc8"
+        },
+        {
+          "id": "994ee62b-fb15-4fdf-98c8-7a12091d1414"
+        },
+        {
+          "id": "7007cbf2-260f-459b-8d82-38178f96b445"
+        },
+        {
+          "id": "0176e6ff-c96a-454f-a40a-00d512897e69"
+        },
+        {
+          "id": "98ff7ace-a300-44f4-b36c-73c7431f71a2"
+        },
+        {
+          "id": "ab0ab212-caf6-46a9-8489-51ea2e113326"
+        },
+        {
+          "id": "fe99ae5a-583d-4c0a-adc3-c1fc06df957b"
+        },
+        {
+          "id": "d6a6394a-8fff-4423-9c6b-01affe5aaaa9"
+        },
+        {
+          "id": "ad3e4947-e5ad-4dce-93c8-1010a9c77ca1"
+        },
+        {
+          "id": "ccb557a9-84c4-4414-a6d8-bb1d3e4e8347"
+        },
+        {
+          "id": "b98d4471-8f5a-4ba0-b52a-163842b00e0c"
+        },
+        {
+          "id": "f3a77a0f-026f-4f66-a46e-afd195ca33b6"
+        },
+        {
+          "id": "2a8642d4-5b85-4332-8be3-01165977535e"
+        },
+        {
+          "id": "cb3cf66b-e113-4e41-b2e6-667a42c9a735"
+        }
+      ]
+    },
+    {
+      "iso3": "SLB",
+      "old_slug": "geoboundaries-admin-boundaries-for-solomon-islands",
+      "new_slug": "slb-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "f15d7849-f5e7-4abe-936d-a3c2dd22762e",
+      "resources": [
+        {
+          "id": "c3c16c5e-fc56-46ee-959c-6a58eed55ad1"
+        },
+        {
+          "id": "e448c8ce-3df4-48f4-a614-8fef4667b613"
+        },
+        {
+          "id": "d49b9288-db59-498f-80ad-6bbc626dc583"
+        },
+        {
+          "id": "b1cd2cd6-67ee-480a-af01-1eecc4020240"
+        },
+        {
+          "id": "439b56c0-829d-425d-8ac2-303977794e05"
+        },
+        {
+          "id": "cd0913e9-4696-4863-a38b-fe3a282124a2"
+        },
+        {
+          "id": "b2a8c9f5-1d1b-46e2-8486-6edb44e1cb3a"
+        },
+        {
+          "id": "4629082d-9e1f-4340-b841-47f2b8ec92a2"
+        },
+        {
+          "id": "be0cecfe-5738-4ada-997d-3c4cb032be8f"
+        },
+        {
+          "id": "b8e4c075-8d01-4a72-bb22-401576ac3bc9"
+        },
+        {
+          "id": "f1a60917-fa31-4cc1-bd4a-caebc20fcaef"
+        },
+        {
+          "id": "f46d5956-b443-4523-8109-9d82ebbf95b4"
+        },
+        {
+          "id": "470a5ec3-23ae-4ed5-be5d-e850f51d480d"
+        },
+        {
+          "id": "6e9f830e-1ee6-48a0-b9ea-12edd2465d92"
+        },
+        {
+          "id": "cf33a9b9-0c9f-47be-a953-bd41f7630dcb"
+        },
+        {
+          "id": "9e9779cf-fd85-4062-8376-194eed0e30a4"
+        },
+        {
+          "id": "7d26fdcd-33f3-40f1-aff6-a62ed75fdb4f"
+        },
+        {
+          "id": "d14ccd70-6d44-463f-882f-b01570a7a9a8"
+        },
+        {
+          "id": "c1a48404-d9ef-47ee-8269-21c78ef597a7"
+        },
+        {
+          "id": "bde1ccc2-af0d-438f-83e1-2efc568a7acb"
+        }
+      ]
+    },
+    {
+      "iso3": "SLE",
+      "old_slug": "geoboundaries-admin-boundaries-for-sierra-leone",
+      "new_slug": "sle-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "fe2b8edf-d881-4531-bebc-13692b095f42",
+      "resources": [
+        {
+          "id": "6c23d9b3-3d37-4589-99ee-a106382895f2"
+        },
+        {
+          "id": "8cf203aa-717a-4e57-a995-e8c83176a38b"
+        },
+        {
+          "id": "ffeb0622-5cd7-4902-a988-dc4c255c8292"
+        },
+        {
+          "id": "806522ec-d0ca-4655-b37a-0f4a0e18c284"
+        },
+        {
+          "id": "f30e3ba4-4194-4d6d-8f75-c59be72b29cf"
+        },
+        {
+          "id": "e12d5386-4c60-46e6-b254-5d09d840710c"
+        },
+        {
+          "id": "9d7bc32a-c8bd-4af9-9f48-85c082a4fdce"
+        },
+        {
+          "id": "53d42de8-b1b2-4060-8461-cd6e0c836426"
+        },
+        {
+          "id": "6e5c9cca-971d-451d-ad0f-fb53c9e5fd11"
+        },
+        {
+          "id": "4f861626-6ee4-4c1f-8578-93192e3f0879"
+        },
+        {
+          "id": "c669688a-9e56-44bd-8908-bfa55b8e6f16"
+        },
+        {
+          "id": "7b28c051-13c6-44ab-85af-75c4ec86f099"
+        },
+        {
+          "id": "63441380-d391-4ffa-b0aa-a1cbbaaeff67"
+        },
+        {
+          "id": "653473bb-e7a1-40b6-8e99-9c94bb0e3a19"
+        },
+        {
+          "id": "ee4a7908-0ce5-4a88-a4cd-e9d643d2b3ec"
+        },
+        {
+          "id": "2eba11af-092d-434d-b2ac-2c9327279e32"
+        },
+        {
+          "id": "3b161538-3f82-48e8-8aed-de4b88d62a8b"
+        },
+        {
+          "id": "40ac90b8-e1ac-4649-a146-72d49b50c14f"
+        },
+        {
+          "id": "77698b48-5d45-40fe-868f-9ab5abb5f7e9"
+        },
+        {
+          "id": "7816b0f0-8d42-4407-842c-5e64c08c5147"
+        }
+      ]
+    },
+    {
+      "iso3": "SLV",
+      "old_slug": "geoboundaries-admin-boundaries-for-el-salvador",
+      "new_slug": "slv-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "9fb09c35-2c8c-4334-8039-1d6908b9be01",
+      "resources": [
+        {
+          "id": "b9b83e6d-ac79-40dd-9b8d-bd00449fc001"
+        },
+        {
+          "id": "d762c0c0-9f8b-4414-bfbc-c38ba2a500e9"
+        },
+        {
+          "id": "30d77155-fe6e-4c41-9bfb-0e427041ff82"
+        },
+        {
+          "id": "5ad954a4-626c-4b72-91d1-e60cfd07d33d"
+        },
+        {
+          "id": "05ec663e-de91-4a4f-aa77-7da60e8f129d"
+        },
+        {
+          "id": "a2a01eb5-f7ef-4101-8d0f-787341dc28e2"
+        },
+        {
+          "id": "3e70ba08-4455-4a63-9d19-451f61475ea1"
+        },
+        {
+          "id": "828580b1-5990-4ef2-9e9c-8e73f9793c3a"
+        },
+        {
+          "id": "84fc03a5-4695-41cc-bbdc-0800d6e39830"
+        },
+        {
+          "id": "ab436281-0cf4-4135-b3a4-3e03c9a787c9"
+        },
+        {
+          "id": "6204bc68-20ff-4868-956f-fea1c8534db0"
+        },
+        {
+          "id": "1f21cab8-c4bb-4204-b42d-aecf2f029dab"
+        }
+      ]
+    },
+    {
+      "iso3": "SOM",
+      "old_slug": "geoboundaries-admin-boundaries-for-somalia",
+      "new_slug": "som-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "2f7908ab-2a0a-4374-874a-fe2ef0857787",
+      "resources": [
+        {
+          "id": "d3a98164-4689-4526-8248-aa8287abf3f8"
+        },
+        {
+          "id": "a7c288c4-8223-4a11-a3f5-20c8b3dc9376"
+        },
+        {
+          "id": "80b499f8-31cb-4ac1-87f0-5efccddc21d6"
+        },
+        {
+          "id": "cce79d00-645e-4e22-9bf1-53ee9cc596f8"
+        },
+        {
+          "id": "9fa80a8a-f12a-4083-bc04-40f26655b49d"
+        },
+        {
+          "id": "72a61c1a-f617-4bb8-92ee-f69d23418054"
+        },
+        {
+          "id": "0d45861c-4281-4e5f-b04b-7743c4956419"
+        },
+        {
+          "id": "98e2e1d2-bb1e-4d3b-b7b5-f203b5f1a452"
+        },
+        {
+          "id": "30e60c3a-399a-4175-9e7e-02fc5a064e7c"
+        },
+        {
+          "id": "9a22d023-acac-4cf2-a05d-dc75d2e5fe7c"
+        },
+        {
+          "id": "c1c66ab7-76dc-4ab2-98e3-f524cfa8b643"
+        },
+        {
+          "id": "cd901316-58c3-4f2a-a901-9454b6cbb474"
+        }
+      ]
+    },
+    {
+      "iso3": "SRB",
+      "old_slug": "geoboundaries-admin-boundaries-for-serbia",
+      "new_slug": "srb-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "d896e365-0d27-42de-b627-ceba00cc259b",
+      "resources": [
+        {
+          "id": "6cf36cef-e5a1-4777-bcb4-7f8c0dc7c9c7"
+        },
+        {
+          "id": "2eff593f-b1f9-47ce-9e6e-e3bee47383f6"
+        },
+        {
+          "id": "edad76bf-4a14-47e1-85aa-676fa3fd6632"
+        },
+        {
+          "id": "c2ebaad0-fe4a-49b6-a317-be64a78d0b90"
+        },
+        {
+          "id": "83603fa8-d697-4cc5-8b3b-e94b1baa093e"
+        },
+        {
+          "id": "d3d97f73-d423-4c75-8954-098568af7e02"
+        },
+        {
+          "id": "1fc6bf5f-aca8-4796-8fb4-d728fac1fc2a"
+        },
+        {
+          "id": "ba44034d-0d40-4721-866a-c1b0b5527622"
+        },
+        {
+          "id": "43591ae1-c9dc-4c8d-8558-ec829fb15378"
+        },
+        {
+          "id": "f040ed04-0ddf-4cec-856a-2721aa41b65d"
+        },
+        {
+          "id": "bfff2b2a-cc8b-43f9-9cda-d25fc7913338"
+        },
+        {
+          "id": "9f2aa03c-aada-428c-af30-7d6b106ddc04"
+        }
+      ]
+    },
+    {
+      "iso3": "STP",
+      "old_slug": "geoboundaries-admin-boundaries-for-sao-tome-and-principe",
+      "new_slug": "stp-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "4c4d18f2-7259-427b-bae2-6ee05e7c7e4c",
+      "resources": [
+        {
+          "id": "65f8ec4d-4fce-47f3-8945-5a599ef4647a"
+        },
+        {
+          "id": "2b840520-bc22-4c99-ada1-f6d8876ccad3"
+        },
+        {
+          "id": "8d3b96d0-8950-4549-a509-74ce53d85a1b"
+        },
+        {
+          "id": "8a009650-f28b-48ab-8d86-983fd82a6a43"
+        },
+        {
+          "id": "a560152d-807c-4571-a52d-b4777e1af61d"
+        },
+        {
+          "id": "e2bd566b-1114-47d3-a83b-e67d46920c4c"
+        },
+        {
+          "id": "9ed57b30-7476-4bf5-8f6a-8676da156636"
+        },
+        {
+          "id": "9cf8038d-6331-4e50-9de1-a25b27231f5c"
+        },
+        {
+          "id": "4dccd1ae-29df-4dc6-b71f-ea6fe7958d2e"
+        },
+        {
+          "id": "66c690f1-eeb4-4dcd-8ca9-e6ef2dff3537"
+        },
+        {
+          "id": "75fbfabe-5b09-48ce-9c68-91eae3fee0ae"
+        },
+        {
+          "id": "831a9aeb-1cca-4edb-a021-134f4ac27365"
+        }
+      ]
+    },
+    {
+      "iso3": "SUR",
+      "old_slug": "geoboundaries-admin-boundaries-for-suriname",
+      "new_slug": "sur-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "9686d32c-5d0f-4ef0-bf5f-9d7df2a9fa4c",
+      "resources": [
+        {
+          "id": "ed608d8c-b815-45e7-be66-83d63d8ecc6a"
+        },
+        {
+          "id": "e686fc06-ac5a-4095-874b-dedbe22f59b4"
+        },
+        {
+          "id": "688542dc-cf8c-41ef-bebd-b960a26f9f4e"
+        },
+        {
+          "id": "e653bb60-6bdc-477c-a28f-d665ecf5af2c"
+        },
+        {
+          "id": "a1479655-791c-4b6d-a1b1-93121f217c07"
+        },
+        {
+          "id": "97902e74-a9ca-42f5-a812-3f7d00e09227"
+        },
+        {
+          "id": "a3759427-a03b-4a36-a57b-f27911a29eab"
+        },
+        {
+          "id": "c6798da8-bba8-4d39-81e7-34741f059883"
+        },
+        {
+          "id": "887c5a6f-5d32-45ad-8096-cda1efae3172"
+        },
+        {
+          "id": "414eab4d-0312-4e48-b7fb-b7cf9de2be16"
+        },
+        {
+          "id": "540d0a51-07bb-420c-ae48-f50c3798a2b1"
+        },
+        {
+          "id": "53eed2bd-172d-40a6-adc9-484fa754e6cf"
+        }
+      ]
+    },
+    {
+      "iso3": "SWZ",
+      "old_slug": "geoboundaries-admin-boundaries-for-eswatini",
+      "new_slug": "swz-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "5808d2a8-c37e-4380-96eb-5e5d271d4b4e",
+      "resources": [
+        {
+          "id": "2c3b7613-1ec9-49e7-ab68-c5fadbf07eab"
+        },
+        {
+          "id": "001e282b-2e7b-4b7a-8db2-b2fe3f2cf1e9"
+        },
+        {
+          "id": "a15abdde-7dae-4112-b788-5177ba5dff1a"
+        },
+        {
+          "id": "fe73a108-7169-451f-bfef-43dbdb949010"
+        },
+        {
+          "id": "e1140b49-0c9f-4a23-9eff-6f7253c5986b"
+        },
+        {
+          "id": "5f7f3e57-28c6-497d-b48b-189e9df8f00f"
+        },
+        {
+          "id": "a64bbee0-66c6-48d2-983c-15a9ced032a1"
+        },
+        {
+          "id": "61b6e7ba-5843-4225-ad11-692e75bb3822"
+        },
+        {
+          "id": "232d06ae-40ce-471c-90b2-99430788d315"
+        },
+        {
+          "id": "9ee90c97-79db-454e-b06e-e95de5a7bf5c"
+        },
+        {
+          "id": "7e340325-7542-4bcf-9fec-f8c4831ccd4d"
+        },
+        {
+          "id": "9985f493-89e4-4542-b7f8-fa1a7a0011d8"
+        }
+      ]
+    },
+    {
+      "iso3": "SYR",
+      "old_slug": "geoboundaries-admin-boundaries-for-syrian-arab-republic",
+      "new_slug": "syr-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "1e7c5286-dd2b-4eaa-a8e0-af57dde463ac",
+      "resources": [
+        {
+          "id": "eafe924d-0657-4f52-b29a-7aba401192f3"
+        },
+        {
+          "id": "4dbdb4f2-be0a-47b4-9913-993d27bf90d3"
+        },
+        {
+          "id": "bd53a963-b8b3-467f-9220-09055e331e0e"
+        },
+        {
+          "id": "d7dcce1f-715d-4b01-8960-672867515265"
+        },
+        {
+          "id": "26ac9df8-025a-4f0a-a66a-8ea933d9a261"
+        },
+        {
+          "id": "cbdb2e70-24af-48b4-ba1d-e037fe5a78bf"
+        },
+        {
+          "id": "8e5a01d5-40bc-4bab-995f-0054b865ee09"
+        },
+        {
+          "id": "446b371e-8d9c-4f41-b6ac-c045ef2c2619"
+        },
+        {
+          "id": "92a5c63c-069b-4773-9b29-f9fad165799e"
+        },
+        {
+          "id": "76b23b00-a95b-44ca-9199-9c9d771bded6"
+        },
+        {
+          "id": "cda55663-07ac-4c39-ac9a-d46dacb7798f"
+        },
+        {
+          "id": "02e6144d-f8c3-4038-9a19-5f285ac04d2e"
+        },
+        {
+          "id": "0b393367-f982-47b6-8d4d-bd8296797dc3"
+        },
+        {
+          "id": "ebaaa128-08ed-4c45-98bb-e1a9ca5be31e"
+        },
+        {
+          "id": "d2b716e2-ae78-4e89-acba-423a5ac69929"
+        },
+        {
+          "id": "2883d613-86fb-46ac-8292-5a375138446d"
+        }
+      ]
+    },
+    {
+      "iso3": "TCD",
+      "old_slug": "geoboundaries-admin-boundaries-for-chad",
+      "new_slug": "tcd-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "12b96bab-11dc-456f-99c1-4a9af5455ca6",
+      "resources": [
+        {
+          "id": "590fc648-5082-47f7-a11e-ca2ceccda735"
+        },
+        {
+          "id": "cf8db239-085c-48b3-9850-7d339d49ef90"
+        },
+        {
+          "id": "238db568-2914-4ac0-8d85-9f01b5620725"
+        },
+        {
+          "id": "64093283-faf5-429f-b50e-c199593af39b"
+        },
+        {
+          "id": "dd792113-1ed6-46c7-8ee5-fa6a7f4ca2fb"
+        },
+        {
+          "id": "4df55016-c016-4dbe-9128-0b91f9e56ae7"
+        },
+        {
+          "id": "92557832-a7c3-47dd-8407-dd8c344b7e48"
+        },
+        {
+          "id": "9775c120-da0d-4a4e-8ce1-d6d95e984666"
+        },
+        {
+          "id": "3dabe96a-942f-4d5a-81e2-0f7910bb3a33"
+        },
+        {
+          "id": "f5de6f9b-901f-458d-a32d-0c8018a7cf97"
+        },
+        {
+          "id": "5c6be709-4866-4d1d-a683-071d330750c2"
+        },
+        {
+          "id": "105229f3-ce30-4feb-a54a-e9f50ca250b3"
+        }
+      ]
+    },
+    {
+      "iso3": "TGO",
+      "old_slug": "geoboundaries-admin-boundaries-for-togo",
+      "new_slug": "tgo-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "5244a937-e03f-486f-8bb2-7982dd9a2a0d",
+      "resources": [
+        {
+          "id": "d31d4ff4-c0cc-469a-8d67-260b40388d51"
+        },
+        {
+          "id": "5b8ae11d-83ea-40d4-a1a3-cb11dcf78986"
+        },
+        {
+          "id": "44fd23d7-cd10-49f0-88a6-d67a114fc3d3"
+        },
+        {
+          "id": "cfd53778-909b-443d-9653-63b653accfac"
+        },
+        {
+          "id": "c4ebd739-6b5c-4071-9f5a-6eae392d126a"
+        },
+        {
+          "id": "494bfde9-fad7-4e80-b7d0-2020cbb2fc4d"
+        },
+        {
+          "id": "c2d705e7-1e6b-4eae-b81f-8ce1a6a4363d"
+        },
+        {
+          "id": "5ea384f4-d7d3-4ee9-b4b4-2da6d7affafb"
+        },
+        {
+          "id": "c069f149-5bbc-4208-b283-f6ac215f1fad"
+        },
+        {
+          "id": "98c6886f-b9c9-4162-89ef-352bf5ed07ea"
+        },
+        {
+          "id": "7fffc82b-187c-4cae-9fae-be913cd54e51"
+        },
+        {
+          "id": "067a5ea6-694a-4403-8c4c-50cce56c0707"
+        }
+      ]
+    },
+    {
+      "iso3": "THA",
+      "old_slug": "geoboundaries-admin-boundaries-for-thailand",
+      "new_slug": "tha-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "e114948a-a774-4b49-a8ef-016b707e4a18",
+      "resources": [
+        {
+          "id": "d176ffa5-da29-41e0-8aa0-a84a65187b78"
+        },
+        {
+          "id": "be05f52c-3107-4a13-9900-1ae1c2a0157b"
+        },
+        {
+          "id": "150d3702-41bf-441b-954d-bb8080e6adcf"
+        },
+        {
+          "id": "4147c5aa-0534-4c1a-8e49-6333af5a52ac"
+        },
+        {
+          "id": "684582a2-4c10-43bd-8e8c-0d1d99a3397c"
+        },
+        {
+          "id": "e57e1e10-75ce-4730-b36a-329019ef159d"
+        },
+        {
+          "id": "6c0deadf-cd18-4b73-8c14-f752255e90cb"
+        },
+        {
+          "id": "37a05eb6-2b07-45cb-b36f-ea1442fd5ac7"
+        },
+        {
+          "id": "77f3eafd-fb68-4adf-92ee-4707b18464b6"
+        },
+        {
+          "id": "d2477927-b239-42da-8061-55926b6c5671"
+        },
+        {
+          "id": "e8bce181-a6f1-453d-8b34-172126d9022d"
+        },
+        {
+          "id": "9e6f32f5-59bd-4e7e-bac2-399333dcc964"
+        }
+      ]
+    },
+    {
+      "iso3": "TJK",
+      "old_slug": "geoboundaries-admin-boundaries-for-tajikistan",
+      "new_slug": "tjk-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "2f9fe3cb-1d57-43b8-8c0c-faeb861192ee",
+      "resources": [
+        {
+          "id": "0208937d-564d-4bb3-b336-91a8e266b06a"
+        },
+        {
+          "id": "59ee6557-1b02-483c-8ccf-f47f5badd40c"
+        },
+        {
+          "id": "5d4a246e-aea1-47a5-8229-67a3bd354bac"
+        },
+        {
+          "id": "e37f76df-d8d1-4b58-a1b8-ed8d0620215c"
+        },
+        {
+          "id": "e8575881-4cb7-4f9e-a5ff-00fd84fdc372"
+        },
+        {
+          "id": "325fe699-833e-4e4a-bec0-2a66fb3202b1"
+        },
+        {
+          "id": "bd244917-0d81-4c92-b687-31ece5fd149e"
+        },
+        {
+          "id": "6839d878-ab6d-4718-86e8-f588208a7fdf"
+        },
+        {
+          "id": "ced58682-236f-42d8-afd3-0f4e0dab63c6"
+        },
+        {
+          "id": "49f319e2-e950-40f7-8e17-5a6f1d16a345"
+        },
+        {
+          "id": "661829b9-5f31-4c66-98a2-019f04e09b95"
+        },
+        {
+          "id": "c980206f-6b32-4f34-84ae-3ba12fd19963"
+        }
+      ]
+    },
+    {
+      "iso3": "TKM",
+      "old_slug": "geoboundaries-admin-boundaries-for-turkmenistan",
+      "new_slug": "tkm-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "2351343f-fbf5-4533-b60b-3b345e1d8152",
+      "resources": [
+        {
+          "id": "1a3b1830-0136-4f59-baa1-9e813241b397"
+        },
+        {
+          "id": "1ddef23a-5dce-411b-bec8-3eff3416ef24"
+        },
+        {
+          "id": "25a0be49-90a4-48e6-860d-d28b0c4aedf4"
+        },
+        {
+          "id": "dd6acc5c-891a-490d-b722-ce7ebc2113bb"
+        },
+        {
+          "id": "2c44f8c1-4227-4499-9ee7-178f6dbe3280"
+        },
+        {
+          "id": "ab7de2ee-af32-437a-81fa-35f49867f871"
+        },
+        {
+          "id": "72abd409-31fb-4abf-8a93-758ab4c797dd"
+        },
+        {
+          "id": "85d44cf0-1a19-4e64-afba-1c9bd830d971"
+        },
+        {
+          "id": "c7fd8c79-7b3d-43d4-a1df-cda91f2f84d1"
+        },
+        {
+          "id": "0a0aa60a-b870-4337-9bed-8a5e2a6a5570"
+        },
+        {
+          "id": "47fc1aff-d8f7-4979-b634-de66ffde7dbf"
+        },
+        {
+          "id": "601d3292-f7d4-4973-bef2-4cd8fe293073"
+        }
+      ]
+    },
+    {
+      "iso3": "TLS",
+      "old_slug": "geoboundaries-admin-boundaries-for-timor-leste",
+      "new_slug": "tls-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "d8ad211d-5854-4de0-a8b8-9a143537035c",
+      "resources": [
+        {
+          "id": "da36cdd8-fc5f-42cb-8663-169b8f4427b1"
+        },
+        {
+          "id": "d0b5e7b5-18d9-47a7-a9cc-cf0ea8cfdac3"
+        },
+        {
+          "id": "ba802f14-4f13-4d9e-a075-0f326c69b052"
+        },
+        {
+          "id": "a3a64a24-6492-4d21-b4fd-49eba1313686"
+        },
+        {
+          "id": "1a313081-5356-4ca7-93d2-bdf3e8589c46"
+        },
+        {
+          "id": "c20b5ae6-6929-4958-9bba-d6bb1f30215a"
+        },
+        {
+          "id": "c22a84a7-257b-453e-88c0-0c883fa74770"
+        },
+        {
+          "id": "f63a1d32-0c9b-48bf-9621-4f627d8ee4b5"
+        },
+        {
+          "id": "5b8c539b-7ed0-420e-b38b-9ab62a8e382b"
+        },
+        {
+          "id": "dceec162-855e-4457-8385-111b6311fa71"
+        },
+        {
+          "id": "77d266e7-f4ab-4301-9de6-bae9ace8f3e9"
+        },
+        {
+          "id": "008857e3-d4dc-4ca0-bf77-cd1982b00a3a"
+        }
+      ]
+    },
+    {
+      "iso3": "TON",
+      "old_slug": "geoboundaries-admin-boundaries-for-tonga",
+      "new_slug": "ton-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "5aa22e45-de7e-42c5-8a59-23ec62ca3798",
+      "resources": [
+        {
+          "id": "9ab45971-8e16-4b8d-9944-b5db0260aa81"
+        },
+        {
+          "id": "e92469fa-76a1-490c-b500-19e45d47454e"
+        },
+        {
+          "id": "606c80f8-fddf-464b-9cf8-44845db87f24"
+        },
+        {
+          "id": "73db910e-90dd-4f9b-9b83-0938ee239c77"
+        },
+        {
+          "id": "fb6b07e9-77b2-4a52-85a0-b324a2debd76"
+        },
+        {
+          "id": "5ed6b265-108c-4efd-b8fe-105191791f23"
+        },
+        {
+          "id": "26f8457b-709f-46e9-a506-6819f0a88e19"
+        },
+        {
+          "id": "e3001f87-645b-4b35-a3c0-cf8bfaf9cc56"
+        },
+        {
+          "id": "96b572e8-dbde-4095-b0d5-d2cde2b5a762"
+        },
+        {
+          "id": "75d527cd-ba76-4672-9936-be4daca1d481"
+        },
+        {
+          "id": "3eeb9d2c-f689-45d0-b4b3-07498a35aa24"
+        },
+        {
+          "id": "3bb17441-a0b6-4a17-841b-66d0eb16cb4a"
+        }
+      ]
+    },
+    {
+      "iso3": "TUN",
+      "old_slug": "geoboundaries-admin-boundaries-for-tunisia",
+      "new_slug": "tun-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "bae8df70-b217-4d59-83a6-3a7f3ee8318c",
+      "resources": [
+        {
+          "id": "4c0dd396-3830-486a-9ac4-7ebf03ef4ae2"
+        },
+        {
+          "id": "137f1ea7-c7ed-4988-b264-b5a8229b6d9f"
+        },
+        {
+          "id": "b033b027-36b9-4855-a639-66e155d422a7"
+        },
+        {
+          "id": "ff98a4d8-5d58-4e43-803a-6e464d970763"
+        },
+        {
+          "id": "d51fa341-ac41-496b-a348-ea8221946e71"
+        },
+        {
+          "id": "a7f992db-6240-4f63-ac74-73a79cd5dd48"
+        },
+        {
+          "id": "ce3c00f3-6969-4f9c-8a0e-d71e9f21a304"
+        },
+        {
+          "id": "daa1f7be-d51a-40ac-b2e6-b49ba44ac67c"
+        },
+        {
+          "id": "35b8bd0e-e9fa-4dc7-b523-3eb2cfb6e1ec"
+        },
+        {
+          "id": "93ff27b1-dc1d-4ef9-bb29-804dad498407"
+        },
+        {
+          "id": "fa1ef638-f426-4735-8870-e81514b5cd97"
+        },
+        {
+          "id": "813e69c0-ca0b-43af-bd9c-9f48f86fdc25"
+        },
+        {
+          "id": "72896053-cdfa-44e4-bbb9-40d0e81536b1"
+        },
+        {
+          "id": "0b99f720-6276-4c3b-8e90-0d9620d55cef"
+        },
+        {
+          "id": "e2347712-4004-42ae-a142-b11f19c7b83f"
+        },
+        {
+          "id": "c4383f9f-d210-4568-9722-364c03d3d858"
+        }
+      ]
+    },
+    {
+      "iso3": "TUR",
+      "old_slug": "geoboundaries-admin-boundaries-for-turkiye",
+      "new_slug": "tur-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "beee0065-9b4e-4f09-9515-f29317364c9a",
+      "resources": [
+        {
+          "id": "7d1135e1-596c-4d13-bc6a-6429706f0828"
+        },
+        {
+          "id": "76e2bb97-b1ca-42eb-9939-f5edc30935d1"
+        },
+        {
+          "id": "bf88d5ee-0f4b-4eec-8fda-0355f6d28f36"
+        },
+        {
+          "id": "60f43c24-37f3-4064-ad40-1cdb3257c035"
+        },
+        {
+          "id": "74bec899-1868-4a90-9607-aebafbabea32"
+        },
+        {
+          "id": "ab5d13ba-fe4a-4f70-af36-2cf6502069f9"
+        },
+        {
+          "id": "c1e8803c-7321-4b8f-802e-322b715c1f87"
+        },
+        {
+          "id": "1505d44b-0214-4ff6-acfd-d59dbabb3389"
+        },
+        {
+          "id": "b57af71a-a44a-48ae-846d-112529e00165"
+        },
+        {
+          "id": "77c88134-4bf6-4ed2-9093-6876a19446ce"
+        },
+        {
+          "id": "5552ba34-232d-44f8-b172-1b45c3cf6175"
+        },
+        {
+          "id": "fe47c56d-0651-49b9-abd5-17108c6527a1"
+        }
+      ]
+    },
+    {
+      "iso3": "TUV",
+      "old_slug": "geoboundaries-admin-boundaries-for-tuvalu",
+      "new_slug": "tuv-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "200cb299-2914-4bca-8e5a-a9760096732e",
+      "resources": [
+        {
+          "id": "c2f27089-8530-44e6-9957-af0305004d0c"
+        },
+        {
+          "id": "93b3b22f-ae71-4588-88a3-148b36004b86"
+        },
+        {
+          "id": "2c93336f-2c40-48fa-b365-1011dca99990"
+        },
+        {
+          "id": "d212fef9-4bcc-4ca8-97ee-7ad7b1ee4cf1"
+        },
+        {
+          "id": "5ceb211c-dcfe-40f1-b14a-7b444b779f4d"
+        },
+        {
+          "id": "1fe33f6a-0cc6-4f0c-b0f8-53d67d4eb364"
+        },
+        {
+          "id": "94cf7f18-9330-482f-b197-660d144eb501"
+        },
+        {
+          "id": "8ffe9627-9ec4-4b8d-bf10-2578b882dfe7"
+        },
+        {
+          "id": "5eb79077-6738-4c7b-942a-bd4d0f36d2e1"
+        },
+        {
+          "id": "aa5f51d5-63e7-4d99-94ae-8cf07bf849ba"
+        },
+        {
+          "id": "d72db37b-ff67-490f-9e2c-664038a159df"
+        },
+        {
+          "id": "dfd63bc6-b2e2-48ff-b706-42f50e5060a5"
+        },
+        {
+          "id": "65d93d79-342d-4d8a-8878-ed8c43938343"
+        },
+        {
+          "id": "5e9929e3-de5b-4db9-bf7d-109755bfedd2"
+        },
+        {
+          "id": "c2bcee47-2246-4a0b-bb4f-f511f5146336"
+        },
+        {
+          "id": "9a2ef3da-2641-487d-91f9-c9bf8ff63498"
+        }
+      ]
+    },
+    {
+      "iso3": "TZA",
+      "old_slug": "geoboundaries-admin-boundaries-for-united-republic-of-tanzania",
+      "new_slug": "tza-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "1886c5e3-92f6-4e3d-b94e-3ecae3b38236",
+      "resources": [
+        {
+          "id": "bf8b416d-df80-4f0b-b2e5-256c820dc9ee"
+        },
+        {
+          "id": "042edc82-a9d7-4ee7-a9b9-ab750bbcee12"
+        },
+        {
+          "id": "594ac447-5fa4-4eec-8f7e-306267a833af"
+        },
+        {
+          "id": "0c98612d-7bcc-47d0-b9d4-1b4667d28f92"
+        },
+        {
+          "id": "f411e30d-5e96-43a3-9b3a-7cf1fa6e5bb0"
+        },
+        {
+          "id": "7f6b298c-31ed-486a-9f8e-38ac7da00226"
+        },
+        {
+          "id": "00f6b5de-0c1b-4aea-95dd-259f847e21c3"
+        },
+        {
+          "id": "52513458-7d72-4ff3-bfd2-b19e30797fac"
+        },
+        {
+          "id": "94678dc8-07e2-453b-a272-16c7e50633e8"
+        },
+        {
+          "id": "a01da861-1a85-4da9-bf62-535c0e2c5d1f"
+        },
+        {
+          "id": "6162e40a-b45a-4e5d-b192-1631bb6333d7"
+        },
+        {
+          "id": "ce1e6789-1073-4978-826d-ad6ca138b322"
+        },
+        {
+          "id": "713946da-5f22-4568-b409-2f69ea2400ac"
+        },
+        {
+          "id": "b478ea4e-a747-4885-9c93-86861481ca50"
+        },
+        {
+          "id": "1083e655-d5f8-413a-9486-e94ee9710b09"
+        },
+        {
+          "id": "3819e1f0-7d43-4955-9d93-24b5798f3af3"
+        }
+      ]
+    },
+    {
+      "iso3": "UGA",
+      "old_slug": "geoboundaries-admin-boundaries-for-uganda",
+      "new_slug": "uga-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "d514d1b8-5806-4551-ac05-34fd300f5dbd",
+      "resources": [
+        {
+          "id": "60c7aed2-8cba-4209-8dc5-ff23ba4648c8"
+        },
+        {
+          "id": "26fa4595-c049-431e-9c3c-8c39470dffda"
+        },
+        {
+          "id": "068dc405-562a-4b40-827c-a200aa2f89e5"
+        },
+        {
+          "id": "6152301d-924c-425b-9e45-e1d85f642ec5"
+        },
+        {
+          "id": "be031351-8943-4534-9349-c6adec35dfb2"
+        },
+        {
+          "id": "494d7faf-0ea2-40d6-bcc2-5922c92ade68"
+        },
+        {
+          "id": "966e9597-93d8-422d-a200-19666b69aba0"
+        },
+        {
+          "id": "9c177889-2d1e-4dea-9f8c-f2e51090e79b"
+        },
+        {
+          "id": "174d1a0e-5cd2-4ff3-b10f-0cc93874c370"
+        },
+        {
+          "id": "d6906ddf-5f20-4102-abb4-63e1ba3d2122"
+        },
+        {
+          "id": "3f472c9e-32ce-4380-8221-c9c01d712cbc"
+        },
+        {
+          "id": "06e6438e-66cc-4cb6-8a8c-00ff7b19aae8"
+        },
+        {
+          "id": "c3f57cb5-869d-4a01-840c-6b836e4f4993"
+        },
+        {
+          "id": "3a889738-b841-4ec8-8d6c-367a8755bc69"
+        },
+        {
+          "id": "becf2499-000a-4a8a-94c9-e42d11b6ab76"
+        },
+        {
+          "id": "457922e6-4dc5-4ee8-a9a7-ebc26e29d910"
+        },
+        {
+          "id": "3aefd43c-9276-49f5-987e-8177dedd4f3b"
+        },
+        {
+          "id": "9b4d64bf-b863-4389-9894-e58530b8209d"
+        },
+        {
+          "id": "448a8913-2394-4ba7-ab51-ea038dc6bf12"
+        },
+        {
+          "id": "6ac1d361-4502-4fd5-8529-983c05addb39"
+        }
+      ]
+    },
+    {
+      "iso3": "UKR",
+      "old_slug": "geoboundaries-admin-boundaries-for-ukraine",
+      "new_slug": "ukr-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "2bf91bb6-f6f6-4add-afd6-ab7f93a63f90",
+      "resources": [
+        {
+          "id": "60a5ca3e-9c58-43f9-99f4-5d035406db0c"
+        },
+        {
+          "id": "48fd28b5-4d7b-42b2-b251-ec9c82227e1f"
+        },
+        {
+          "id": "3dd3b0cb-65e4-4443-ac7a-410d34140599"
+        },
+        {
+          "id": "f6f1a4be-aabe-4ba5-a752-03c336d65421"
+        },
+        {
+          "id": "5cc15ee8-404a-40a4-b926-a310b5821465"
+        },
+        {
+          "id": "129fa96f-8515-4a4a-ba54-2a16c3697ea9"
+        },
+        {
+          "id": "0ff24871-a3fc-4523-b2a1-366636e761ef"
+        },
+        {
+          "id": "ec54c57e-03f3-48fe-8394-b777a1fedd58"
+        },
+        {
+          "id": "dab5548f-6f2d-4ab3-83ba-148f1bf01336"
+        },
+        {
+          "id": "2891beb0-2519-4cf6-a13a-247f5b5b52ff"
+        },
+        {
+          "id": "4325bfae-b3ce-48cd-916e-2eee650ec9eb"
+        },
+        {
+          "id": "7e1c0098-cdcf-4143-8bd7-20dfdf02f512"
+        },
+        {
+          "id": "2901cbf3-5d51-42f1-9f48-76e03da2d15e"
+        },
+        {
+          "id": "4cbfd74d-af31-4daf-91fe-9f9ce5123304"
+        },
+        {
+          "id": "33d11ed5-1818-40a7-8530-ef244db41e35"
+        },
+        {
+          "id": "0a719247-ff08-457d-800e-cb94b2f1b721"
+        }
+      ]
+    },
+    {
+      "iso3": "UZB",
+      "old_slug": "geoboundaries-admin-boundaries-for-uzbekistan",
+      "new_slug": "uzb-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "94bdc24f-bd78-4314-a102-2737651f9072",
+      "resources": [
+        {
+          "id": "a682587b-8841-446e-8bca-296f2dc56ebf"
+        },
+        {
+          "id": "33a6668a-bc4b-4e58-9d76-f6c6d048c5de"
+        },
+        {
+          "id": "37b5d723-c584-47ec-a3d5-a2caaa8a337a"
+        },
+        {
+          "id": "59c4eb3e-f9a6-4fef-bc5c-6b5f4eaffec4"
+        },
+        {
+          "id": "961792e2-1ced-4ae5-8cba-db47e67bd775"
+        },
+        {
+          "id": "7d2721f4-e596-4a7b-b743-3eaa33f6b7da"
+        },
+        {
+          "id": "bb510bb4-6962-48a6-96a4-c454c9dd0a33"
+        },
+        {
+          "id": "fe91b7d4-8458-4cd9-acc3-16ed2e99f00c"
+        },
+        {
+          "id": "4b514e0a-1fb1-45e8-97a8-15a46019ca6e"
+        },
+        {
+          "id": "82dfe132-abe9-4317-9eef-d2764ff46303"
+        },
+        {
+          "id": "f75eb61e-96c3-4c9d-916a-78730b70b187"
+        },
+        {
+          "id": "6592a7cf-96cf-4942-89ef-52553d0a2953"
+        }
+      ]
+    },
+    {
+      "iso3": "VCT",
+      "old_slug": "geoboundaries-admin-boundaries-for-saint-vincent-and-the-grenadines",
+      "new_slug": "vct-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "975f47d1-516a-454e-8223-259b24008520",
+      "resources": [
+        {
+          "id": "13889c96-5b2d-4f7b-a997-97079da62f74"
+        },
+        {
+          "id": "2667e1f9-e3a7-4fdc-8dbf-6cd4ea2fad53"
+        },
+        {
+          "id": "e8a55124-17df-4d37-8ddb-939a6976da02"
+        },
+        {
+          "id": "d386b877-3b12-4065-ac5e-d4419bdb53c0"
+        },
+        {
+          "id": "e694bb0f-67b9-44c2-8336-e0d58dae43f5"
+        },
+        {
+          "id": "971e89c2-89d5-4a3a-803c-c22623141604"
+        },
+        {
+          "id": "1c71d1a5-a225-42dc-81bb-a442eaf89156"
+        },
+        {
+          "id": "01b9e443-7d2d-40cf-930f-7990e995886e"
+        }
+      ]
+    },
+    {
+      "iso3": "VEN",
+      "old_slug": "geoboundaries-admin-boundaries-for-venezuela-bolivarian-republic-of",
+      "new_slug": "ven-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "2cdfd41c-e7d8-4787-8572-ec8e241b3482",
+      "resources": [
+        {
+          "id": "fe098516-554e-4b56-ab1b-171e7e437ca6"
+        },
+        {
+          "id": "95f2e3b6-f031-406e-976f-b64c703a4819"
+        },
+        {
+          "id": "9bcd771b-7298-4af1-bcb8-ce819a230613"
+        },
+        {
+          "id": "476976d0-0f7e-4cb1-97be-92e6fed72373"
+        },
+        {
+          "id": "d12d5ebd-b557-4cc6-864d-6a3b9da73587"
+        },
+        {
+          "id": "d143d2b8-4a32-4c17-ba59-768e600de99b"
+        },
+        {
+          "id": "851b3fbd-fcca-4f36-ab9e-36e6088d1225"
+        },
+        {
+          "id": "0ce1a06c-84a7-41d8-9198-d93ffb5a591f"
+        },
+        {
+          "id": "af009411-feb2-46ef-abda-b72586ef1198"
+        },
+        {
+          "id": "e18d3205-37a9-4aa8-b555-ea0e8929b9e2"
+        },
+        {
+          "id": "534add94-ce6f-47d6-92a1-ad68d9761114"
+        },
+        {
+          "id": "102c8012-448a-44bd-92fb-eea21634f5b2"
+        }
+      ]
+    },
+    {
+      "iso3": "VNM",
+      "old_slug": "geoboundaries-admin-boundaries-for-viet-nam",
+      "new_slug": "vnm-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "60e0c582-6633-4b59-bf5c-601d6e5ccc9c",
+      "resources": [
+        {
+          "id": "29b24d19-ad03-4ed0-b033-82656853e8bf"
+        },
+        {
+          "id": "333bd61d-2688-4f17-a122-8d755c964d14"
+        },
+        {
+          "id": "fbd2d8a3-937a-4f47-925b-4a2c265f7aa0"
+        },
+        {
+          "id": "7cc8547e-09db-4ba2-9728-58dfd0cdde31"
+        },
+        {
+          "id": "9173ae72-e608-4584-8ac8-ec06e0ef5d3a"
+        },
+        {
+          "id": "f5addec1-ac25-4748-973b-377935593fee"
+        },
+        {
+          "id": "aa994fbc-bc75-4f5a-b1df-f412a196cd41"
+        },
+        {
+          "id": "6e2c14dc-c474-496a-a97b-2a535dae2f30"
+        },
+        {
+          "id": "db243c55-c74e-430f-8a7b-72ab2eef2555"
+        },
+        {
+          "id": "22f48956-a360-485d-b99f-7e8e4214f9a4"
+        },
+        {
+          "id": "7bb5c7d0-d4ed-46d5-8ab2-f4f8b519b3b3"
+        },
+        {
+          "id": "6c67d8eb-1f1d-4cae-85d6-6aad94fff81b"
+        }
+      ]
+    },
+    {
+      "iso3": "VUT",
+      "old_slug": "geoboundaries-admin-boundaries-for-vanuatu",
+      "new_slug": "vut-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "e6f1076c-2e2c-4de1-8c75-5eea5bde5d28",
+      "resources": [
+        {
+          "id": "8247a933-41d7-42f5-aa09-958d2ea9e0a7"
+        },
+        {
+          "id": "b6eff3ee-f3a8-4739-b4cf-6912f566938b"
+        },
+        {
+          "id": "8899cda8-edb0-4417-9f7c-9383bd9f111e"
+        },
+        {
+          "id": "c4e6d2b0-1f02-4818-a5da-6b9de33b031c"
+        },
+        {
+          "id": "1d2b6a32-c54a-48a8-bc77-249b21313b11"
+        },
+        {
+          "id": "dead3a53-326c-4922-a224-f78fe487829f"
+        },
+        {
+          "id": "9946cb94-0270-4557-8f6f-ed5ecbfeefc8"
+        },
+        {
+          "id": "cd208564-9579-4f3f-983b-be4c95cef292"
+        },
+        {
+          "id": "3adb3c35-f658-4841-92f8-c2cca5ca52e3"
+        },
+        {
+          "id": "fc7e682b-4b4f-4cfb-bc18-ee9f51ef2bd1"
+        },
+        {
+          "id": "9f4027bf-57af-48dd-a6d5-9fa424ca7af5"
+        },
+        {
+          "id": "b8567d05-fcbb-498b-8c79-ffe28654541f"
+        },
+        {
+          "id": "a82ad46a-fcdc-471d-a1df-d3ca9d7c267e"
+        },
+        {
+          "id": "fc3f1083-3d37-4093-896d-1994c8a26330"
+        },
+        {
+          "id": "2d1f4d5f-712b-47c2-8025-84d1a22fd34e"
+        },
+        {
+          "id": "358ecfd0-b7fc-482c-8f6f-39d8e7f40610"
+        }
+      ]
+    },
+    {
+      "iso3": "WSM",
+      "old_slug": "geoboundaries-admin-boundaries-for-samoa",
+      "new_slug": "wsm-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "bdffdfb4-97c1-4145-a6ff-78fa5e48a1e6",
+      "resources": [
+        {
+          "id": "ba5d4bd3-ccc0-488d-be82-713d3fcb785e"
+        },
+        {
+          "id": "f2e010e1-d164-4944-a68d-00bb0427275a"
+        },
+        {
+          "id": "bcf68977-5710-436e-ab95-8afd5690692c"
+        },
+        {
+          "id": "381b2107-bb48-4ac1-b57b-ba64ec5561d9"
+        },
+        {
+          "id": "2f74dcd5-4fdc-4ec5-81bb-e04e4729b574"
+        },
+        {
+          "id": "b5840d37-3dcb-4583-9b6e-f84f48d72d33"
+        },
+        {
+          "id": "cee77674-1d9e-4a59-8496-6ae516a7bee0"
+        },
+        {
+          "id": "8ce021d8-4ba8-4384-b29d-cb95f1e4d858"
+        },
+        {
+          "id": "5825bc27-a587-4169-a876-06932a1accb4"
+        },
+        {
+          "id": "860c640e-4533-494e-82aa-6dd154e774da"
+        },
+        {
+          "id": "72041f76-7f61-4e73-9e58-b0f3aea5ea87"
+        },
+        {
+          "id": "4da0e796-4d2d-44e4-baa6-b709a790eb57"
+        }
+      ]
+    },
+    {
+      "iso3": "YEM",
+      "old_slug": "geoboundaries-admin-boundaries-for-yemen",
+      "new_slug": "yem-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "f3c48e5d-1883-4054-aa05-3bc521dda00c",
+      "resources": [
+        {
+          "id": "d1fdf71e-b3ed-4dd9-8a7e-554e055920fb"
+        },
+        {
+          "id": "aaf020a6-0469-4e98-967a-a5786acc0000"
+        },
+        {
+          "id": "85bfc52e-8392-4dde-b60a-d138a1bca9ac"
+        },
+        {
+          "id": "7afe1741-fef3-4ca1-a5fe-04d0fdb94143"
+        },
+        {
+          "id": "b4d631ca-6a15-4391-8d3a-719236219bd9"
+        },
+        {
+          "id": "0895bbd6-e44e-433a-a819-09bd8702c7b7"
+        },
+        {
+          "id": "3b287d35-49fb-44d9-9207-d5fc754e6234"
+        },
+        {
+          "id": "c96688de-5445-4ea3-a839-e892b8ef9732"
+        },
+        {
+          "id": "47d5634a-1ffc-4829-9672-b4564c8c244a"
+        },
+        {
+          "id": "9b2456b4-302a-43b7-b10f-0d4353e6f3b7"
+        },
+        {
+          "id": "082f08c9-7b9b-4cb0-b68e-a13fbdc9abe3"
+        },
+        {
+          "id": "cde09e48-0f48-4ef6-9b1b-1e92b66b593a"
+        }
+      ]
+    },
+    {
+      "iso3": "ZMB",
+      "old_slug": "geoboundaries-admin-boundaries-for-zambia",
+      "new_slug": "zmb-geoboundaries-subnational-administrative-boundaries",
+      "package_id": "076ec38a-fe38-4f70-ba3b-a39b8f1e595e",
+      "resources": [
+        {
+          "id": "80f23acf-04a5-4b49-a099-9249f283dd6d"
+        },
+        {
+          "id": "19e502c0-6e2e-4089-8846-3e095eb2907f"
+        },
+        {
+          "id": "5580d9f9-bf74-4369-a885-014709826ee3"
+        },
+        {
+          "id": "26f48225-3aea-4448-abe4-ecac17f98e4b"
+        },
+        {
+          "id": "40f4a1d4-758f-4016-8b74-2d1c8f3db542"
+        },
+        {
+          "id": "b4af2ab4-ba88-4966-a94a-c102b10dfb37"
+        },
+        {
+          "id": "1efae984-0dd9-447c-a5f6-88742ac2f046"
+        },
+        {
+          "id": "b656f97a-42a2-4e0c-b143-0a13f796a449"
+        },
+        {
+          "id": "e39cf0b9-b007-4558-8478-998212dceab2"
+        },
+        {
+          "id": "8b70167b-3630-4bf8-9e57-9e972f8c371b"
+        },
+        {
+          "id": "bfa3f659-010c-44f3-841e-ec067eb9ca60"
+        },
+        {
+          "id": "0bc6643b-43d4-4819-8fab-acabf8f408e5"
+        }
+      ]
+    }
+  ]
+}
