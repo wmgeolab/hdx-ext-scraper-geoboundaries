@@ -1,9 +1,8 @@
 name: geoBoundaries to HDX
 
 on:
-  # Enable the 00:00 UTC schedule after the production pilot and daily approval.
-  # schedule:
-  #   - cron: '0 0 * * *'
+  schedule:
+    - cron: '0 0 * * *'
   workflow_dispatch:
     inputs:
       mode:
