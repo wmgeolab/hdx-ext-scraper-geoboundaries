@@ -53,7 +53,7 @@ jobs:
           else
             if [[ -n "$ISO3" ]]; then args+=(--only "$ISO3"); fi
             if [[ "$HDX_SITE" == prod && -f .github/hdx-production-crosswalk.json ]]; then
-              args+=(--crosswalk .github/hdx-production-crosswalk.json)
+              args+=(--crosswalk .github/hdx-production-crosswalk.json --retirements .github/hdx-gb90-retirements.json)
             fi
           fi
           uv run --frozen python -m hdx.scraper.geoboundaries "${args[@]}"
@@ -113,10 +113,11 @@ jobs:
         env:
           HDX_SITE: prod
           HDX_LEGACY_WRITER_OFF: ${{ vars.HDX_LEGACY_WRITER_OFF }}
+          HDX_RETIREMENT_SNAPSHOT_APPROVED: ${{ vars.HDX_RETIREMENT_SNAPSHOT_APPROVED }}
           ISO3: ${{ inputs.iso3 }}
           HDX_KEY: ${{ secrets.HDXKEY }}
           UV_NO_DEV: '1'
         run: |
-          args=(--crosswalk .github/hdx-production-crosswalk.json --write)
+          args=(--crosswalk .github/hdx-production-crosswalk.json --retirements .github/hdx-gb90-retirements.json --write)
           if [[ -n "$ISO3" ]]; then args+=(--only "$ISO3"); fi
           uv run --frozen python -m hdx.scraper.geoboundaries "${args[@]}"

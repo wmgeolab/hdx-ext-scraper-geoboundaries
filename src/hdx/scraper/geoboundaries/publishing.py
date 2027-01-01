@@ -176,7 +176,7 @@ def show_new(iso3):
     return dataset
 
 
-def verify_migration(records, indexed):
+def verify_migration(records, indexed, retirements=None):
     legacy = [
         iso3
         for iso3, package in indexed.items()
@@ -199,7 +199,10 @@ def verify_migration(records, indexed):
             )
         if Dataset.read_from_hdx(row["old_slug"]) is not None:
             raise Blocked(f"{iso3}: old slug still resolves on HDX")
-        if not resource_ids(row["resources"]) <= resource_ids(dataset.get_resources()):
+        retired_ids = set(retirements.for_country(iso3)) if retirements else set()
+        if not resource_ids(row["resources"]) - retired_ids <= resource_ids(
+            dataset.get_resources()
+        ):
             raise Blocked(
                 f"{iso3}: inventoried resource IDs are missing after the rename"
             )
@@ -263,9 +266,11 @@ class Plan:
     update: dict | None = None
     match: dict | None = None
     resource_patches: dict | None = None
+    retired_ids: tuple = ()
 
 
-def plan_dataset(iso3, desired, existing):
+def plan_dataset(iso3, desired, existing, retirements=None, allow_retirement=False):
+    retirements = retirements or {}
     resources = {
         resource["name"].casefold(): dict(resource)
         for resource in desired.get_resources()
@@ -286,14 +291,35 @@ def plan_dataset(iso3, desired, existing):
     update = field_changes(existing.data, desired.data)
     update.pop("name", None)
     desired_names = set(resources)
+    retired_names = {resource["name"].casefold() for resource in retirements.values()}
     resource_patches = {}
+    retired_ids = []
+    seen_owned_names = set()
     for resource in existing.get_resources():
         name = (resource.get("name") or "").casefold()
+        approved = retirements.get(resource["id"]) if allow_retirement else None
+        if approved and (
+            not owned_link(resource, iso3)
+            or resource["name"] != approved["name"]
+            or resource["url"] != approved["url"]
+            or name in desired_names
+        ):
+            raise Blocked(
+                f"{iso3}: retirement resource identity or historical URL changed"
+            )
         if not owned_link(resource, iso3):
-            if name in desired_names:
+            if name in desired_names or name in retired_names:
                 raise Blocked(
                     f"{iso3}: a manually maintained resource uses a managed name"
                 )
+            continue
+        if name in seen_owned_names:
+            raise Blocked(
+                f"{iso3}: unexpected removal or duplicate managed resource {resource['name']}"
+            )
+        seen_owned_names.add(name)
+        if name not in resources and approved:
+            retired_ids.append(resource["id"])
             continue
         if name not in resources:
             raise Blocked(
@@ -308,7 +334,7 @@ def plan_dataset(iso3, desired, existing):
             resource | {"url_type": "api", "resource_type": "api"}
             for resource in resources.values()
         ]
-    if not update and not resource_patches:
+    if not update and not resource_patches and not retired_ids:
         return Plan(iso3, "skip", "managed metadata and resources unchanged")
     match = {
         "id": existing["id"],
@@ -319,10 +345,14 @@ def plan_dataset(iso3, desired, existing):
     return Plan(
         iso3,
         "update",
-        f"{len(update)} dataset fields, {changed_count} resource updates, {len(resources)} resource additions",
+        f"{len(update)} dataset fields, {changed_count} resource updates, {len(resources)} resource additions"
+        + (
+            f", {len(retired_ids)} approved resource retirements" if retired_ids else ""
+        ),
         update,
         match,
         resource_patches,
+        tuple(retired_ids),
     )
 
 
@@ -338,13 +368,18 @@ def apply_plan(plan, writer):
         revised = Dataset.revise(
             plan.match,
             update=payload,
-            filter=[f"-{key}" for key in ("tags", "groups") if key in payload],
+            filter=[f"-{key}" for key in ("tags", "groups") if key in payload]
+            + [f"-resources__{rid}" for rid in plan.retired_ids],
             configuration=writer,
             **plan.resource_patches,
         )
-        if revised["id"] != plan.match["id"] or not resource_ids(
-            plan.match["resources"]
-        ) <= resource_ids(revised.get_resources()):
+        returned_ids = resource_ids(revised.get_resources())
+        retired_ids = set(plan.retired_ids)
+        if (
+            revised["id"] != plan.match["id"]
+            or not resource_ids(plan.match["resources"]) - retired_ids <= returned_ids
+            or retired_ids & returned_ids
+        ):
             raise Blocked(
                 f"{plan.iso3}: HDX returned unexpected package or resource IDs after update"
             )
