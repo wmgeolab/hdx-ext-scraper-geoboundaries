@@ -34,6 +34,7 @@ from hdx.scraper.geoboundaries.publishing import (
     show_new,
     verify_migration,
 )
+from hdx.scraper.geoboundaries.retirements import load_retirements
 
 logger = logging.getLogger(__name__)
 CONFIG = Path(__file__).parent / "config"
@@ -94,7 +95,9 @@ def log_failure(subject, error):
                 logger.error("HDX stale match fields: %s", ", ".join(sorted(fields)))
 
 
-def build_plan(layers, release, indexed, verified, only="", start="RESET"):
+def build_plan(
+    layers, release, indexed, verified, only="", start="RESET", retirements=None
+):
     grouped = group_layers(layers)
     all_iso3 = sorted({layer["boundaryISO"] for layer in layers})
     if only and only not in all_iso3:
@@ -154,7 +157,13 @@ def build_plan(layers, release, indexed, verified, only="", start="RESET"):
                     is not None
                 ):
                     raise Blocked(f"{iso3}: legacy slug still exists")
-        yield plan_dataset(iso3, desired, existing)
+        yield plan_dataset(
+            iso3,
+            desired,
+            existing,
+            retirements.for_country(iso3) if retirements else None,
+            retirements.active if retirements else False,
+        )
 
 
 def run(args):
@@ -199,13 +208,22 @@ def run(args):
                 return
 
             verified = None
+            retirements = None
+            retirement_path = getattr(args, "retirements", None)
             if args.crosswalk:
-                verified = verify_migration(
-                    load_inventory(args.crosswalk, args.hdx_site), indexed
-                )
+                records = load_inventory(args.crosswalk, args.hdx_site)
+                if retirement_path:
+                    retirements = load_retirements(
+                        retirement_path, args.hdx_site, release, layers, records
+                    )
+                verified = verify_migration(records, indexed, retirements)
                 logger.info(
                     "Verified %d migrated package UUIDs and their resource IDs",
                     len(verified),
+                )
+            elif retirement_path:
+                raise Blocked(
+                    "Retirement manifest requires the verified production crosswalk"
                 )
             if writer and args.only and args.only not in verified:
                 raise Blocked(
@@ -214,13 +232,23 @@ def run(args):
 
             plans = []
             for plan in build_plan(
-                layers, release, indexed, verified, args.only, args.start
+                layers, release, indexed, verified, args.only, args.start, retirements
             ):
                 plans.append(plan)
                 planned[plan.action] += 1
                 logger.info("PLAN %s %s (%s)", plan.action, plan.iso3, plan.detail)
 
             require_same_release(downloader, configuration, release)
+            retirement_count = sum(len(plan.retired_ids) for plan in plans)
+            logger.info("Planned explicit resource retirements=%d", retirement_count)
+            if (
+                writer
+                and retirement_count
+                and environ.get("HDX_RETIREMENT_SNAPSHOT_APPROVED") != release.snapshot
+            ):
+                raise Blocked(
+                    "Production retirement requires explicit approval of the pinned target snapshot"
+                )
             for plan in plans:
                 subject = plan.iso3
                 if plan.action == "skip":
@@ -269,6 +297,11 @@ def main():
         help="Verify the saved pre-rename inventory before planning",
     )
     parser.add_argument(
+        "--retirements",
+        type=Path,
+        help="Explicit checked-in release-bound historical resource retirement manifest",
+    )
+    parser.add_argument(
         "--write", action="store_true", help="Apply a verified plan to HDX production"
     )
     args = parser.parse_args()
@@ -279,9 +312,15 @@ def main():
     ):
         parser.error("Country selectors must be three-letter ISO3 codes")
     if args.inventory and (
-        args.crosswalk or args.write or args.only or args.start != "RESET"
+        args.crosswalk
+        or args.retirements
+        or args.write
+        or args.only
+        or args.start != "RESET"
     ):
         parser.error("--inventory captures the complete site before migration")
+    if args.retirements and (not args.crosswalk or args.hdx_site != "prod"):
+        parser.error("Retirements require the production crosswalk")
     if args.write and args.start != "RESET":
         parser.error("--start is read-only")
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")

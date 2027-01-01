@@ -46,3 +46,45 @@ Review a fresh full production dry-run and obtain explicit W&M approval. After a
 ## Rollback
 
 Pause new writes by clearing `HDX_LEGACY_WRITER_OFF` and `HDX_PRODUCTION_DAILY_WRITES`. Cancel queued production deployments. Check the status of any running writer and reconcile any in-flight request. Compare current package UUIDs, resource IDs and managed metadata with the saved pre-rename inventory and the Actions results. Have HDX decide how to resolve any slug or identity conflict. Keep the legacy writer stopped while records have the migrated slugs. Resume only after the crosswalk, the production state and the approved cutover plan agree.
+
+## 9.0: explicit retirement of historical resources
+
+The 9.0 release deliberately removes 23 ODbL ADM3–5 source layers (source-data
+commit `6896048d7ea85b7e3fc0681bf3ae7e161d24d5ad`). Of those, 15 layers in
+13 production HDX packages have four managed gb80 links each (60 links).
+`.github/hdx-gb90-retirements.json` records the exact production package UUID,
+resource UUID, filename, and immutable historical URL for every link. No
+geoBoundaries archive or HDX dataset is deleted by this change; only these
+links are eligible for removal from active HDX packages. gb80 remains available
+on geoBoundaries for reproducible research.
+
+Run the full **read-only** production plan before any approval:
+
+```sh
+HDX_SITE=prod uv run --frozen python -m hdx.scraper.geoboundaries \
+  --crosswalk .github/hdx-production-crosswalk.json \
+  --retirements .github/hdx-gb90-retirements.json
+```
+
+Confirm the current number is 9.0 with snapshot
+`64c2d8ecd0fe8481558ab931dbeeb8a5f74353ee79406e3b10576d22fb4e03ed`,
+that preflight passes, and that the plan accounts for exactly the still-present
+approved resources (60 on the initial run). `--only ALB` is useful for a
+focused dry run but does not substitute for the complete check. Review the
+manifest and obtain explicit owner approval before setting the repository
+variable `HDX_RETIREMENT_SNAPSHOT_APPROVED` to that exact snapshot. The
+existing production workflow refuses all writes if it plans retirements and
+this variable does not equal the release snapshot. Keep the ordinary writer
+and migration gates in place.
+
+The crosswalk is immutable: only listed retired IDs may be absent on later
+numbered releases. Later releases cannot remove any remaining historical link
+using this manifest; a new reviewed manifest is required for further removals.
+A name collision, changed historical URL, wrong package, old/mismatched
+snapshot, missing format, or unlisted stale resource still stops preflight.
+A reintroduced level can be added normally after the old links are retired.
+The writer uses CKAN `package_revise` with full UUID filters, a checked package
+revision and resource list, then checks that retired IDs are absent and all
+other original IDs survive. If a write outcome is uncertain, reconcile the
+live package before retrying. Clear the approval variable after the release
+is verified; repeat the dry run to confirm zero retirements remain.

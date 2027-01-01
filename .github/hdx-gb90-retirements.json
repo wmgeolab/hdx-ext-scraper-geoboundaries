@@ -1,0 +1,390 @@
+{
+  "schema": 1,
+  "site": "prod",
+  "from_version": "8.0",
+  "from_snapshot": "1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc",
+  "target_version": "9.0",
+  "target_snapshot": "64c2d8ecd0fe8481558ab931dbeeb8a5f74353ee79406e3b10576d22fb4e03ed",
+  "source_withdrawal_commit": "6896048d7ea85b7e3fc0681bf3ae7e161d24d5ad",
+  "reason": "Owner-directed withdrawal of ODbL ADM3\u20135 source datasets on 2026-11-01. These HDX resources point to the historical gb80 snapshot; only retire the listed package/resource identities from the current HDX packages. The immutable gb80 archive is unchanged.",
+  "records": [
+    {
+      "iso3": "ALB",
+      "package_id": "dd26c5ab-0afc-439a-9e23-6cc75b60af6e",
+      "resources": [
+        {
+          "id": "7f0b8348-5d77-4a66-8623-4e13d617c31a",
+          "name": "geoBoundaries-ALB-ADM3_simplified.geojson",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/ALB/ADM3/geoBoundaries-ALB-ADM3_simplified.geojson"
+        },
+        {
+          "id": "2c00d587-8d20-46bc-bca4-5f540ecd96b2",
+          "name": "geoBoundaries-ALB-ADM3.geojson",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/ALB/ADM3/geoBoundaries-ALB-ADM3.geojson"
+        },
+        {
+          "id": "f9b70e4f-fb30-4ec9-8012-41dc382598da",
+          "name": "geoBoundaries-ALB-ADM3.topojson",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/ALB/ADM3/geoBoundaries-ALB-ADM3.topojson"
+        },
+        {
+          "id": "0e2184eb-a785-4eaa-8517-fe9bf319cdbd",
+          "name": "geoBoundaries-ALB-ADM3-all.zip",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/ALB/ADM3/geoBoundaries-ALB-ADM3-all.zip"
+        }
+      ]
+    },
+    {
+      "iso3": "BEN",
+      "package_id": "3fe08fc8-f4ac-4aa2-981c-7faa39ef343e",
+      "resources": [
+        {
+          "id": "c627f8b6-2bba-4c26-b1bc-f7f05bb5e515",
+          "name": "geoBoundaries-BEN-ADM3_simplified.geojson",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/BEN/ADM3/geoBoundaries-BEN-ADM3_simplified.geojson"
+        },
+        {
+          "id": "aa26e871-81fb-4907-a48b-0729b73f9ac9",
+          "name": "geoBoundaries-BEN-ADM3.geojson",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/BEN/ADM3/geoBoundaries-BEN-ADM3.geojson"
+        },
+        {
+          "id": "e1bbc59e-0e3e-4c3b-bc6a-99e52cb03042",
+          "name": "geoBoundaries-BEN-ADM3.topojson",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/BEN/ADM3/geoBoundaries-BEN-ADM3.topojson"
+        },
+        {
+          "id": "00fa1795-1bc7-4a88-99a2-a99c9d340b67",
+          "name": "geoBoundaries-BEN-ADM3-all.zip",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/BEN/ADM3/geoBoundaries-BEN-ADM3-all.zip"
+        }
+      ]
+    },
+    {
+      "iso3": "CHN",
+      "package_id": "70e47c80-9dd7-4786-bb23-dddf710d792f",
+      "resources": [
+        {
+          "id": "bb2bb8b4-c882-4eb0-93e8-f0ed0e26b740",
+          "name": "geoBoundaries-CHN-ADM3_simplified.geojson",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/CHN/ADM3/geoBoundaries-CHN-ADM3_simplified.geojson"
+        },
+        {
+          "id": "7fb5d16a-2c30-4e7c-a67f-8f099f4d8263",
+          "name": "geoBoundaries-CHN-ADM3.geojson",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/CHN/ADM3/geoBoundaries-CHN-ADM3.geojson"
+        },
+        {
+          "id": "70af7f61-c7ed-4bd4-b8c7-9e23f7ce3fb2",
+          "name": "geoBoundaries-CHN-ADM3.topojson",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/CHN/ADM3/geoBoundaries-CHN-ADM3.topojson"
+        },
+        {
+          "id": "4f59ec80-a31f-45bd-b927-0700d30bdf14",
+          "name": "geoBoundaries-CHN-ADM3-all.zip",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/CHN/ADM3/geoBoundaries-CHN-ADM3-all.zip"
+        }
+      ]
+    },
+    {
+      "iso3": "CMR",
+      "package_id": "59c145a6-7ede-4021-96b0-6aff58296d34",
+      "resources": [
+        {
+          "id": "9a8db59f-9011-4dde-9586-02f5bc27c93f",
+          "name": "geoBoundaries-CMR-ADM3_simplified.geojson",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/CMR/ADM3/geoBoundaries-CMR-ADM3_simplified.geojson"
+        },
+        {
+          "id": "3104e70e-5085-4bb6-ad26-f1420479aa6c",
+          "name": "geoBoundaries-CMR-ADM3.geojson",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/CMR/ADM3/geoBoundaries-CMR-ADM3.geojson"
+        },
+        {
+          "id": "55d72e7d-65ba-444e-bbe0-c86a3a3d482d",
+          "name": "geoBoundaries-CMR-ADM3.topojson",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/CMR/ADM3/geoBoundaries-CMR-ADM3.topojson"
+        },
+        {
+          "id": "991d0575-c5a8-45d9-bbe8-480da33b2ae8",
+          "name": "geoBoundaries-CMR-ADM3-all.zip",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/CMR/ADM3/geoBoundaries-CMR-ADM3-all.zip"
+        }
+      ]
+    },
+    {
+      "iso3": "ETH",
+      "package_id": "8c280ef9-b61a-431d-a617-0004ee288cf0",
+      "resources": [
+        {
+          "id": "106453f2-6930-4141-a26e-3726ab9e8382",
+          "name": "geoBoundaries-ETH-ADM3_simplified.geojson",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/ETH/ADM3/geoBoundaries-ETH-ADM3_simplified.geojson"
+        },
+        {
+          "id": "431f35ee-6d3e-4720-9166-5133ac51e31f",
+          "name": "geoBoundaries-ETH-ADM3.geojson",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/ETH/ADM3/geoBoundaries-ETH-ADM3.geojson"
+        },
+        {
+          "id": "80dde446-548e-43bd-8d7b-fecb28391b7e",
+          "name": "geoBoundaries-ETH-ADM3.topojson",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/ETH/ADM3/geoBoundaries-ETH-ADM3.topojson"
+        },
+        {
+          "id": "eb56103b-7b91-4934-89d9-e0954afb230b",
+          "name": "geoBoundaries-ETH-ADM3-all.zip",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/ETH/ADM3/geoBoundaries-ETH-ADM3-all.zip"
+        }
+      ]
+    },
+    {
+      "iso3": "FJI",
+      "package_id": "2bab4673-7e0b-48d2-86b2-5c0aa8e7160a",
+      "resources": [
+        {
+          "id": "8750933b-20d2-4715-a093-199d33f4de63",
+          "name": "geoBoundaries-FJI-ADM3_simplified.geojson",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/FJI/ADM3/geoBoundaries-FJI-ADM3_simplified.geojson"
+        },
+        {
+          "id": "0f8000ec-1626-4701-a434-d1a3f41d747e",
+          "name": "geoBoundaries-FJI-ADM3.geojson",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/FJI/ADM3/geoBoundaries-FJI-ADM3.geojson"
+        },
+        {
+          "id": "23e066e9-fda8-4990-81c8-3b0ced8e0794",
+          "name": "geoBoundaries-FJI-ADM3.topojson",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/FJI/ADM3/geoBoundaries-FJI-ADM3.topojson"
+        },
+        {
+          "id": "13c4bc9a-ee61-48c9-b166-f56e28e76482",
+          "name": "geoBoundaries-FJI-ADM3-all.zip",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/FJI/ADM3/geoBoundaries-FJI-ADM3-all.zip"
+        }
+      ]
+    },
+    {
+      "iso3": "IND",
+      "package_id": "ce3efcd6-7a23-41c1-b463-5a46125b0bc5",
+      "resources": [
+        {
+          "id": "03135ee5-fc16-411c-b804-8bfc8fd25d4c",
+          "name": "geoBoundaries-IND-ADM3_simplified.geojson",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/IND/ADM3/geoBoundaries-IND-ADM3_simplified.geojson"
+        },
+        {
+          "id": "d7544927-005f-42b2-8eaf-f2b4c370619d",
+          "name": "geoBoundaries-IND-ADM3.geojson",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/IND/ADM3/geoBoundaries-IND-ADM3.geojson"
+        },
+        {
+          "id": "f8716822-a2ed-47a1-b16f-a28c54072be0",
+          "name": "geoBoundaries-IND-ADM3.topojson",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/IND/ADM3/geoBoundaries-IND-ADM3.topojson"
+        },
+        {
+          "id": "70937a2f-8010-40de-b223-7c3c0264bd66",
+          "name": "geoBoundaries-IND-ADM3-all.zip",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/IND/ADM3/geoBoundaries-IND-ADM3-all.zip"
+        },
+        {
+          "id": "7a787fcc-9df9-461b-8812-6342e7bc0625",
+          "name": "geoBoundaries-IND-ADM4_simplified.geojson",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/IND/ADM4/geoBoundaries-IND-ADM4_simplified.geojson"
+        },
+        {
+          "id": "f1ee4637-ae4b-4189-942e-730a0e42463d",
+          "name": "geoBoundaries-IND-ADM4.geojson",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/IND/ADM4/geoBoundaries-IND-ADM4.geojson"
+        },
+        {
+          "id": "29d06a78-676f-4aaa-af39-5607f227e021",
+          "name": "geoBoundaries-IND-ADM4.topojson",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/IND/ADM4/geoBoundaries-IND-ADM4.topojson"
+        },
+        {
+          "id": "44c0a651-40d6-4238-983c-48489b318e10",
+          "name": "geoBoundaries-IND-ADM4-all.zip",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/IND/ADM4/geoBoundaries-IND-ADM4-all.zip"
+        },
+        {
+          "id": "1564a450-e60c-48ab-bfbf-83c98d226177",
+          "name": "geoBoundaries-IND-ADM5_simplified.geojson",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/IND/ADM5/geoBoundaries-IND-ADM5_simplified.geojson"
+        },
+        {
+          "id": "35fb637b-3196-4471-a366-7146e580d800",
+          "name": "geoBoundaries-IND-ADM5.geojson",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/IND/ADM5/geoBoundaries-IND-ADM5.geojson"
+        },
+        {
+          "id": "d2e14d2a-6f4c-45de-9f3e-f3e61eb045eb",
+          "name": "geoBoundaries-IND-ADM5.topojson",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/IND/ADM5/geoBoundaries-IND-ADM5.topojson"
+        },
+        {
+          "id": "68a09941-b015-424b-b3d1-4b7c9b4c4a98",
+          "name": "geoBoundaries-IND-ADM5-all.zip",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/IND/ADM5/geoBoundaries-IND-ADM5-all.zip"
+        }
+      ]
+    },
+    {
+      "iso3": "IRN",
+      "package_id": "09c2c869-44c5-4e92-8252-d1215b4e85c8",
+      "resources": [
+        {
+          "id": "82bf4b06-afc2-4299-87d6-e69598b662a7",
+          "name": "geoBoundaries-IRN-ADM3_simplified.geojson",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/IRN/ADM3/geoBoundaries-IRN-ADM3_simplified.geojson"
+        },
+        {
+          "id": "5fee8b20-c9c5-4e59-8a75-b6df330a34de",
+          "name": "geoBoundaries-IRN-ADM3.geojson",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/IRN/ADM3/geoBoundaries-IRN-ADM3.geojson"
+        },
+        {
+          "id": "e70839a1-94ee-430d-a0b4-6420b080bc1f",
+          "name": "geoBoundaries-IRN-ADM3.topojson",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/IRN/ADM3/geoBoundaries-IRN-ADM3.topojson"
+        },
+        {
+          "id": "6c7fdc41-df41-4d32-b856-46f71b9f2909",
+          "name": "geoBoundaries-IRN-ADM3-all.zip",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/IRN/ADM3/geoBoundaries-IRN-ADM3-all.zip"
+        }
+      ]
+    },
+    {
+      "iso3": "JAM",
+      "package_id": "176f5287-34ae-44a7-9246-653185f293ff",
+      "resources": [
+        {
+          "id": "fa57b8c1-cedb-4c38-beb6-4fd4beac88d3",
+          "name": "geoBoundaries-JAM-ADM3_simplified.geojson",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/JAM/ADM3/geoBoundaries-JAM-ADM3_simplified.geojson"
+        },
+        {
+          "id": "2a73ca59-2157-4a14-aefb-7d693e09beb6",
+          "name": "geoBoundaries-JAM-ADM3.geojson",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/JAM/ADM3/geoBoundaries-JAM-ADM3.geojson"
+        },
+        {
+          "id": "3e99274e-5992-448a-ab4a-44e4c7eb6177",
+          "name": "geoBoundaries-JAM-ADM3.topojson",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/JAM/ADM3/geoBoundaries-JAM-ADM3.topojson"
+        },
+        {
+          "id": "f72d92ef-7ed2-41d6-9125-0d7359d440bf",
+          "name": "geoBoundaries-JAM-ADM3-all.zip",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/JAM/ADM3/geoBoundaries-JAM-ADM3-all.zip"
+        }
+      ]
+    },
+    {
+      "iso3": "MWI",
+      "package_id": "bc9d9984-c980-4b45-b275-b1e637a017a3",
+      "resources": [
+        {
+          "id": "297017dc-9085-436b-968f-0e3538044d1b",
+          "name": "geoBoundaries-MWI-ADM3_simplified.geojson",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/MWI/ADM3/geoBoundaries-MWI-ADM3_simplified.geojson"
+        },
+        {
+          "id": "dea74fed-cd78-4b6f-8def-fd5f05536511",
+          "name": "geoBoundaries-MWI-ADM3.geojson",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/MWI/ADM3/geoBoundaries-MWI-ADM3.geojson"
+        },
+        {
+          "id": "cfd57ba1-3d2f-4b9e-b4f3-e1fe81c29eef",
+          "name": "geoBoundaries-MWI-ADM3.topojson",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/MWI/ADM3/geoBoundaries-MWI-ADM3.topojson"
+        },
+        {
+          "id": "daaba2e9-6760-44c3-9960-ec8b5af0d2b9",
+          "name": "geoBoundaries-MWI-ADM3-all.zip",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/MWI/ADM3/geoBoundaries-MWI-ADM3-all.zip"
+        }
+      ]
+    },
+    {
+      "iso3": "PAK",
+      "package_id": "89718b94-b1a0-43c8-80a2-6244c3923f4b",
+      "resources": [
+        {
+          "id": "d9a39c4d-8af8-40da-904d-ff0d2ce5336f",
+          "name": "geoBoundaries-PAK-ADM3_simplified.geojson",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PAK/ADM3/geoBoundaries-PAK-ADM3_simplified.geojson"
+        },
+        {
+          "id": "57ae9f20-f600-42d3-92d7-ac409097bc92",
+          "name": "geoBoundaries-PAK-ADM3.geojson",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PAK/ADM3/geoBoundaries-PAK-ADM3.geojson"
+        },
+        {
+          "id": "c54d2365-9671-48d0-b6fe-878d12e6bbfc",
+          "name": "geoBoundaries-PAK-ADM3.topojson",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PAK/ADM3/geoBoundaries-PAK-ADM3.topojson"
+        },
+        {
+          "id": "d4a81a04-0089-4f71-ae72-4da4395afb87",
+          "name": "geoBoundaries-PAK-ADM3-all.zip",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PAK/ADM3/geoBoundaries-PAK-ADM3-all.zip"
+        }
+      ]
+    },
+    {
+      "iso3": "TUN",
+      "package_id": "bae8df70-b217-4d59-83a6-3a7f3ee8318c",
+      "resources": [
+        {
+          "id": "72896053-cdfa-44e4-bbb9-40d0e81536b1",
+          "name": "geoBoundaries-TUN-ADM3_simplified.geojson",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/TUN/ADM3/geoBoundaries-TUN-ADM3_simplified.geojson"
+        },
+        {
+          "id": "0b99f720-6276-4c3b-8e90-0d9620d55cef",
+          "name": "geoBoundaries-TUN-ADM3.geojson",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/TUN/ADM3/geoBoundaries-TUN-ADM3.geojson"
+        },
+        {
+          "id": "e2347712-4004-42ae-a142-b11f19c7b83f",
+          "name": "geoBoundaries-TUN-ADM3.topojson",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/TUN/ADM3/geoBoundaries-TUN-ADM3.topojson"
+        },
+        {
+          "id": "c4383f9f-d210-4568-9722-364c03d3d858",
+          "name": "geoBoundaries-TUN-ADM3-all.zip",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/TUN/ADM3/geoBoundaries-TUN-ADM3-all.zip"
+        }
+      ]
+    },
+    {
+      "iso3": "TZA",
+      "package_id": "1886c5e3-92f6-4e3d-b94e-3ecae3b38236",
+      "resources": [
+        {
+          "id": "713946da-5f22-4568-b409-2f69ea2400ac",
+          "name": "geoBoundaries-TZA-ADM3_simplified.geojson",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/TZA/ADM3/geoBoundaries-TZA-ADM3_simplified.geojson"
+        },
+        {
+          "id": "b478ea4e-a747-4885-9c93-86861481ca50",
+          "name": "geoBoundaries-TZA-ADM3.geojson",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/TZA/ADM3/geoBoundaries-TZA-ADM3.geojson"
+        },
+        {
+          "id": "1083e655-d5f8-413a-9486-e94ee9710b09",
+          "name": "geoBoundaries-TZA-ADM3.topojson",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/TZA/ADM3/geoBoundaries-TZA-ADM3.topojson"
+        },
+        {
+          "id": "3819e1f0-7d43-4955-9d93-24b5798f3af3",
+          "name": "geoBoundaries-TZA-ADM3-all.zip",
+          "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/TZA/ADM3/geoBoundaries-TZA-ADM3-all.zip"
+        }
+      ]
+    }
+  ]
+}

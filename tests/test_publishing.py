@@ -24,6 +24,7 @@ from hdx.scraper.geoboundaries.publishing import (
     save_inventory,
     verify_migration,
 )
+from hdx.scraper.geoboundaries.retirements import load_retirements
 
 PERU = json.loads((Path(__file__).parent / "fixtures/peru.json").read_text())
 SNAPSHOT = PERU[0]["gjDownloadURL"].split("/")[5]
@@ -147,6 +148,13 @@ class FakeHDX:
         update = json.loads(data["update"])
         assert "resources" not in update
         self.package.update(update, metadata_modified="updated")
+        for pattern in json.loads(data.get("filter", "[]")):
+            if pattern.startswith("-resources__"):
+                rid = pattern.removeprefix("-resources__")
+                assert sum(r["id"] == rid for r in self.package["resources"]) == 1
+                self.package["resources"] = [
+                    r for r in self.package["resources"] if r["id"] != rid
+                ]
         for key, value in data.items():
             if key == "update__resources__extend":
                 for index, resource in enumerate(json.loads(value), start=200):
@@ -431,3 +439,276 @@ def test_fixture_pilot_repeat_and_final_catalog_gate(
     assert hdx.writes == ["package_revise"]
     assert "Actual create=0, update=0, skip=1, failure=0" in caplog.text
     assert "fixture-key" not in caplog.text
+
+
+@pytest.fixture
+def retirement_case(tmp_path, desired, existing):
+    retired = {}
+    for idx, original in enumerate(desired.get_resources()[:4], 500):
+        resource = dict(original)
+        resource.update(
+            id=str(UUID(int=idx)),
+            name=resource["name"].replace("ADM0", "ADM5"),
+            url=resource["url"].replace("ADM0", "ADM5"),
+            url_type="api",
+        )
+        existing["resources"].append(resource)
+        retired[resource["id"]] = {key: resource[key] for key in ("id", "name", "url")}
+    path = tmp_path / "retirements.json"
+    target = replace(RELEASE, version="9.0", alias="gb90", snapshot="a" * 64)
+    manifest = {
+        "schema": 1,
+        "site": "prod",
+        "from_version": RELEASE.version,
+        "from_snapshot": SNAPSHOT,
+        "target_version": target.version,
+        "target_snapshot": target.snapshot,
+        "records": [
+            {
+                "iso3": "PER",
+                "package_id": PACKAGE_ID,
+                "resources": list(retired.values()),
+            }
+        ],
+    }
+    path.write_text(json.dumps(manifest))
+    inventory = tmp_path / "crosswalk.json"
+    save_inventory(inventory, "prod", RELEASE, {"PER": existing | {"name": OLD_SLUG}})
+    records = load_inventory(inventory, "prod")
+    return SimpleNamespace(
+        path=path,
+        release=target,
+        manifest=manifest,
+        records=records,
+        retired=retired,
+        inventory=inventory,
+    )
+
+
+def test_explicit_retirement_preserves_current_and_manual_ids(
+    desired, existing, retirement_case
+):
+    case = retirement_case
+    manifest = load_retirements(case.path, "prod", case.release, PERU, case.records)
+    assert manifest.active
+    hdx = FakeHDX(existing)
+    existing_ids = {r["id"] for r in existing["resources"]}
+    plan = plan_dataset(
+        "PER", desired, Dataset(existing), manifest.for_country("PER"), manifest.active
+    )
+    assert set(plan.retired_ids) == set(case.retired)
+    # A write can remove only the four explicitly matched IDs via CKAN's revise filters.
+    apply_plan(plan, hdx)
+    assert {r["id"] for r in hdx.package["resources"]} == existing_ids - set(
+        case.retired
+    )
+    assert hdx.package["resources"][1] == existing["resources"][1]
+    assert (
+        plan_dataset(
+            "PER",
+            desired,
+            Dataset(hdx.package),
+            manifest.for_country("PER"),
+            manifest.active,
+        ).action
+        == "skip"
+    )
+
+
+@pytest.mark.parametrize(
+    "change", ["id", "name", "url", "upload", "duplicate", "unapproved"]
+)
+def test_unexpected_retirement_still_blocks(desired, existing, retirement_case, change):
+    retired = retirement_case.retired
+    extra = existing["resources"][-1]
+    if change == "id":
+        extra["id"] = str(UUID(int=999))
+    elif change == "name":
+        extra["name"] = "Human guidance"
+    elif change == "url":
+        extra["url"] = extra["url"].replace(SNAPSHOT, "b" * 64)
+    elif change == "upload":
+        extra["url_type"] = "upload"
+    elif change == "duplicate":
+        existing["resources"].append(extra | {"id": str(UUID(int=999))})
+    else:
+        retired = {}
+    with pytest.raises(Blocked):
+        plan_dataset("PER", desired, Dataset(existing), retired, True)
+
+
+@pytest.mark.parametrize(
+    "change",
+    [
+        "wrong snapshot",
+        "current layer",
+        "wrong package",
+        "missing format",
+        "wrong site",
+        "duplicate resource",
+        "wrong URL",
+        "unknown ID",
+    ],
+)
+def test_invalid_manifest_blocks(retirement_case, change):
+    case = retirement_case
+    release, layers = case.release, deepcopy(PERU)
+    site = "prod"
+    row = case.manifest["records"][0]
+    if change == "wrong snapshot":
+        release = replace(release, snapshot="b" * 64)
+    elif change == "current layer":
+        layers.append(PERU[0] | {"boundaryType": "ADM5"})
+    elif change == "wrong package":
+        row["package_id"] = str(UUID(int=999))
+    elif change == "missing format":
+        row["resources"].pop()
+    elif change == "wrong site":
+        site = "demo"
+    elif change == "duplicate resource":
+        row["resources"].append(row["resources"][0])
+    elif change == "wrong URL":
+        row["resources"][0]["url"] = "https://example.org/unrelated"
+    else:
+        row["resources"][0]["id"] = str(UUID(int=999))
+    case.path.write_text(json.dumps(case.manifest))
+    with pytest.raises(Blocked):
+        load_retirements(case.path, site, release, layers, case.records)
+
+
+def test_future_release_allows_only_already_retired_crosswalk_ids(
+    monkeypatch, desired, existing, retirement_case
+):
+    case = retirement_case
+    future = replace(case.release, version="9.1", snapshot="c" * 64)
+    manifest = load_retirements(case.path, "prod", future, PERU, case.records)
+    assert not manifest.active
+    with pytest.raises(Blocked, match="unexpected removal"):
+        plan_dataset(
+            "PER",
+            desired,
+            Dataset(existing),
+            manifest.for_country("PER"),
+            manifest.active,
+        )
+    existing["resources"] = [
+        r for r in existing["resources"] if r["id"] not in case.retired
+    ]
+    monkeypatch.setattr(
+        Dataset,
+        "read_from_hdx",
+        lambda slug: Dataset(deepcopy(existing)) if slug == existing["name"] else None,
+    )
+    assert (
+        verify_migration(case.records, {"PER": existing}, manifest)["PER"]["id"]
+        == PACKAGE_ID
+    )
+    existing["resources"].pop()
+    with pytest.raises(Blocked, match="inventoried resource IDs"):
+        verify_migration(case.records, {"PER": existing}, manifest)
+
+
+def test_prior_release_does_not_waive_crosswalk_ids(retirement_case):
+    case = retirement_case
+    manifest = load_retirements(case.path, "prod", RELEASE, PERU, case.records)
+    assert not manifest.active
+    assert manifest.for_country("PER") == {}
+
+
+def test_checked_in_manifest_is_exact_complete_and_matches_crosswalk():
+    path = Path(__file__).resolve().parents[1] / ".github"
+    raw = json.loads((path / "hdx-gb90-retirements.json").read_text())
+    release = Release(raw["target_version"], raw["target_snapshot"], "gb90", 0, 692)
+    manifest = load_retirements(
+        path / "hdx-gb90-retirements.json",
+        "prod",
+        release,
+        [],
+        load_inventory(path / "hdx-production-crosswalk.json", "prod"),
+    )
+    assert manifest.active
+    assert len(manifest.records) == 13
+    assert sum(map(len, manifest.records.values())) == 60
+
+
+def test_production_retirement_needs_snapshot_approval(
+    monkeypatch, caplog, configuration, existing, desired, retirement_case
+):
+    case = retirement_case
+    hdx = FakeHDX(existing)
+    hdx.setup_session_remoteckan = lambda: None
+    hdx.remoteckan = lambda: SimpleNamespace(
+        session=SimpleNamespace(hooks={"response": []})
+    )
+
+    class Config:
+        create = staticmethod(lambda **options: None)
+        read = staticmethod(lambda: configuration)
+
+        def __new__(cls, **options):
+            return hdx
+
+    monkeypatch.setattr(connector, "Configuration", Config)
+    configuration.update(url="layers", availability_url="catalog")
+    # Use the real release-header and validation guards on a new numbered snapshot.
+    layers = deepcopy(PERU)
+    for layer in layers:
+        for field in RESOURCE_FIELDS:
+            layer[field] = layer[field].replace(SNAPSHOT, case.release.snapshot)
+    monkeypatch.setattr(
+        connector,
+        "Download",
+        lambda **options: ReleaseFeed(release=case.release, layers=layers),
+    )
+    monkeypatch.setattr(
+        connector, "index_packages", lambda config: {"PER": deepcopy(hdx.package)}
+    )
+    monkeypatch.setattr(
+        Dataset,
+        "read_from_hdx",
+        lambda identifier: (
+            Dataset(deepcopy(hdx.package)) if identifier == existing["name"] else None
+        ),
+    )
+    monkeypatch.setenv("HDX_SITE", "prod")
+    monkeypatch.setenv("HDX_LEGACY_WRITER_OFF", "true")
+    monkeypatch.setenv("HDX_KEY", "fixture-key")
+    monkeypatch.delenv("HDX_RETIREMENT_SNAPSHOT_APPROVED", raising=False)
+    args = SimpleNamespace(
+        hdx_site="prod",
+        write=True,
+        inventory=None,
+        crosswalk=case.inventory,
+        retirements=case.path,
+        only="PER",
+        start="RESET",
+    )
+    caplog.set_level("INFO")
+    with pytest.raises(SystemExit, match="1"):
+        connector.run(args)
+    assert hdx.writes == []
+    assert "Planned explicit resource retirements=4" in caplog.text
+    assert "requires explicit approval of the pinned target snapshot" in caplog.text
+    monkeypatch.setenv("HDX_RETIREMENT_SNAPSHOT_APPROVED", case.release.snapshot)
+    connector.run(args)
+    assert hdx.writes == ["package_revise"]
+    assert not set(case.retired) & {r["id"] for r in hdx.package["resources"]}
+    monkeypatch.delenv("HDX_RETIREMENT_SNAPSHOT_APPROVED")
+    connector.run(args)
+    assert hdx.writes == ["package_revise"]
+
+
+@pytest.mark.parametrize("bad_response", ["kept retired", "lost current"])
+def test_retirement_verifies_exact_result(
+    monkeypatch, desired, existing, retirement_case, bad_response
+):
+    case = retirement_case
+    plan = plan_dataset("PER", desired, Dataset(existing), case.retired, True)
+    revised = deepcopy(existing)
+    if bad_response == "lost current":
+        revised["resources"] = [
+            r for r in revised["resources"] if r["id"] not in case.retired
+        ][1:]
+    monkeypatch.setattr(Dataset, "revise", lambda *args, **kwargs: Dataset(revised))
+    with pytest.raises(Blocked, match="unexpected package or resource IDs"):
+        apply_plan(plan, FakeHDX(existing))
